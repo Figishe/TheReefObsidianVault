@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"9b7a7adbbd25e7b1","type":"file","file":"Story/Долг перед Бароном.md","x":0,"y":0,"width":340,"height":180},
+		{"id":"924b3c70bc486275","type":"file","file":"Story/Путь из бухты.md","x":40,"y":300,"width":400,"height":340},
+		{"id":"0a1bb8bf7407fab2","x":240,"y":1760,"width":400,"height":240,"type":"file","file":"Путь над пропастью.md"},
+		{"id":"cf0fbf47b03e839e","x":288,"y":1580,"width":250,"height":60,"type":"text","text":"[[Канат]] завершает верёвочный мост"},
+		{"id":"056131c9e9b1d546","type":"file","file":"Story/Обрушенный мост.md","x":138,"y":780,"width":400,"height":400},
+		{"id":"8f033596b3eebca0","x":160,"y":1280,"width":400,"height":240,"type":"file","file":"Жрать охота.md"}
+	],
+	"edges":[
+		{"id":"c5fcaa1857a4fb79","fromNode":"9b7a7adbbd25e7b1","fromSide":"bottom","toNode":"924b3c70bc486275","toSide":"top"},
+		{"id":"d977798eaa506a95","fromNode":"924b3c70bc486275","fromSide":"bottom","toNode":"056131c9e9b1d546","toSide":"top"},
+		{"id":"df77a3cde7cf522e","fromNode":"056131c9e9b1d546","fromSide":"bottom","toNode":"8f033596b3eebca0","toSide":"top"},
+		{"id":"d62d0fba87ad7e2b","fromNode":"8f033596b3eebca0","fromSide":"bottom","toNode":"cf0fbf47b03e839e","toSide":"top"},
+		{"id":"4f959e204a210b91","fromNode":"cf0fbf47b03e839e","fromSide":"bottom","toNode":"0a1bb8bf7407fab2","toSide":"top"}
+	]
+}
