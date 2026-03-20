@@ -10,8 +10,9 @@
 		{"id":"e34c229d161605a1","type":"text","text":"### Глава I: Дикая Бухта","x":91,"y":180,"width":299,"height":50,"color":"6"},
 		{"id":"7fef9a2b7b6a16da","type":"text","text":"### Глава II: Корабль на рифе","x":255,"y":2140,"width":320,"height":60,"color":"6"},
 		{"id":"007cb34db5a99f7a","type":"text","text":"**Герои впервые видят корабль, но он выше чем все думали**","x":160,"y":2260,"width":510,"height":60,"color":"2"},
-		{"id":"ed7d61b3e806bd33","x":40,"y":2460,"width":400,"height":400,"type":"file","file":"Story/Корабль на рифе.md"},
-		{"id":"0a1bb8bf7407fab2","type":"file","file":"Story/Путь над пропастью.md","x":188,"y":1680,"width":455,"height":340}
+		{"id":"ed7d61b3e806bd33","type":"file","file":"Story/Корабль на рифе.md","x":40,"y":2460,"width":400,"height":400},
+		{"id":"0a1bb8bf7407fab2","type":"file","file":"Story/Путь над пропастью.md","x":188,"y":1680,"width":455,"height":340},
+		{"id":"64d478a5388e12af","x":780,"y":1926,"width":487,"height":667,"type":"file","file":"Story/Забрать и поделить.md"}
 	],
 	"edges":[
 		{"id":"d62d0fba87ad7e2b","fromNode":"8f033596b3eebca0","fromSide":"bottom","toNode":"cf0fbf47b03e839e","toSide":"top"},
@@ -23,6 +24,7 @@
 		{"id":"1565946b792e3046","fromNode":"cf0fbf47b03e839e","fromSide":"bottom","toNode":"0a1bb8bf7407fab2","toSide":"top"},
 		{"id":"6a0af05f8744a395","fromNode":"0a1bb8bf7407fab2","fromSide":"bottom","toNode":"7fef9a2b7b6a16da","toSide":"top"},
 		{"id":"b789f03bdb2f2e4b","fromNode":"7fef9a2b7b6a16da","fromSide":"bottom","toNode":"007cb34db5a99f7a","toSide":"top"},
-		{"id":"e2982357ccda576a","fromNode":"007cb34db5a99f7a","fromSide":"bottom","toNode":"ed7d61b3e806bd33","toSide":"top"}
+		{"id":"e2982357ccda576a","fromNode":"007cb34db5a99f7a","fromSide":"bottom","toNode":"ed7d61b3e806bd33","toSide":"top"},
+		{"id":"61e1fa5d6fa96fce","fromNode":"0a1bb8bf7407fab2","fromSide":"right","toNode":"64d478a5388e12af","toSide":"top"}
 	]
 }
