@@ -12,12 +12,14 @@
 		{"id":"ed7d61b3e806bd33","type":"file","file":"Story/Корабль на рифе.md","x":-22,"y":2380,"width":400,"height":326},
 		{"id":"64d478a5388e12af","type":"file","file":"Story/Забрать и поделить.md","x":800,"y":1954,"width":527,"height":566},
 		{"id":"deb7d5b0fbed7f38","type":"file","file":"Story/Долг перед Морем.md","x":480,"y":2620,"width":400,"height":400},
-		{"id":"a69187aac94cf6b5","type":"file","file":"Story/Корабельная лебёдка.md","x":-560,"y":3060,"width":660,"height":760},
+		{"id":"a69187aac94cf6b5","type":"file","file":"Story/Артефакт на цепи.md","x":-560,"y":3060,"width":660,"height":980},
 		{"id":"96966148cfdeba2d","type":"text","text":"**[[Канат]] прокладывает путь вверх на риф**","x":-47,"y":2740,"width":450,"height":50,"color":"4"},
 		{"id":"1271ac8811c8b1b0","type":"text","text":"### Глава III: Долг","x":18,"y":2820,"width":320,"height":60,"color":"6"},
 		{"id":"06329d6e35453970","type":"file","file":"Story/Пещерный спуск.md","x":182,"y":3140,"width":443,"height":440},
 		{"id":"54051b1726864467","type":"text","text":"**Дорога обрывается на обрушенном мосту**","x":-238,"y":860,"width":397,"height":50,"color":"2"},
-		{"id":"0a1bb8bf7407fab2","type":"file","file":"Story/Путь над пропастью.md","x":123,"y":1600,"width":509,"height":440}
+		{"id":"0a1bb8bf7407fab2","type":"file","file":"Story/Путь над пропастью.md","x":123,"y":1600,"width":509,"height":440},
+		{"id":"4578ef026f180396","type":"file","file":"Story/Ремонт лебёдки.md","x":-1140,"y":3560,"width":451,"height":400},
+		{"id":"a0f89fccee56a37c","type":"text","text":"#❔ Нужен ли отдельный квест на ремонт лебёдки?\n- пожалуй, да, так можно задействовать отшельника в помощи с жиром и погонять героя по локации, если он сам ещё её недоисследовал.","x":-1165,"y":3381,"width":502,"height":129}
 	],
 	"edges":[
 		{"id":"d62d0fba87ad7e2b","fromNode":"8f033596b3eebca0","fromSide":"bottom","toNode":"cf0fbf47b03e839e","toSide":"top"},
@@ -36,6 +38,7 @@
 		{"id":"4d6cd218de8f885f","fromNode":"1271ac8811c8b1b0","fromSide":"bottom","toNode":"a69187aac94cf6b5","toSide":"top"},
 		{"id":"6247357bfcc58789","fromNode":"ed7d61b3e806bd33","fromSide":"bottom","toNode":"96966148cfdeba2d","toSide":"top"},
 		{"id":"5ea9ebb5c26e2fe6","fromNode":"96966148cfdeba2d","fromSide":"bottom","toNode":"1271ac8811c8b1b0","toSide":"top"},
-		{"id":"de9e95c5c7fd2f42","fromNode":"a69187aac94cf6b5","fromSide":"right","toNode":"06329d6e35453970","toSide":"left"}
+		{"id":"de9e95c5c7fd2f42","fromNode":"a69187aac94cf6b5","fromSide":"right","toNode":"06329d6e35453970","toSide":"left"},
+		{"id":"77c5400867bfc1f1","fromNode":"a69187aac94cf6b5","fromSide":"left","toNode":"4578ef026f180396","toSide":"right"}
 	]
 }
