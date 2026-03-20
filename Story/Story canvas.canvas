@@ -1,5 +1,6 @@
 {
 	"nodes":[
+		{"id":"06329d6e35453970","x":157,"y":3049,"width":400,"height":400,"type":"file","file":"Story/Пещерный спуск.md"},
 		{"id":"924b3c70bc486275","type":"file","file":"Story/Путь из бухты.md","x":40,"y":300,"width":400,"height":340},
 		{"id":"056131c9e9b1d546","type":"file","file":"Story/Обрушенный мост.md","x":-140,"y":960,"width":400,"height":400},
 		{"id":"8f033596b3eebca0","type":"file","file":"Story/Жрать охота.md","x":338,"y":1120,"width":400,"height":240},
@@ -9,12 +10,14 @@
 		{"id":"e34c229d161605a1","type":"text","text":"### Глава I: Дикая Бухта","x":91,"y":180,"width":299,"height":50,"color":"6"},
 		{"id":"cf0fbf47b03e839e","type":"text","text":"**[[Канат]] завершает верёвочный мост**","x":153,"y":1480,"width":450,"height":60,"color":"4"},
 		{"id":"7fef9a2b7b6a16da","type":"text","text":"### Глава II: Корабль на рифе","x":218,"y":2080,"width":320,"height":60,"color":"6"},
-		{"id":"007cb34db5a99f7a","type":"text","text":"**Герои впервые видят корабль, но он выше чем все думали**","x":123,"y":2200,"width":510,"height":60,"color":"2"},
+		{"id":"007cb34db5a99f7a","type":"text","text":"**Герои впервые видят корабль, но он выше чем они думали**","x":123,"y":2200,"width":510,"height":60,"color":"2"},
 		{"id":"0a1bb8bf7407fab2","type":"file","file":"Story/Путь над пропастью.md","x":151,"y":1620,"width":455,"height":340},
-		{"id":"ed7d61b3e806bd33","type":"file","file":"Story/Корабль на рифе.md","x":-22,"y":2380,"width":400,"height":280},
+		{"id":"ed7d61b3e806bd33","type":"file","file":"Story/Корабль на рифе.md","x":-22,"y":2380,"width":400,"height":326},
 		{"id":"64d478a5388e12af","type":"file","file":"Story/Забрать и поделить.md","x":800,"y":1954,"width":527,"height":566},
-		{"id":"deb7d5b0fbed7f38","type":"file","file":"Долг перед Морем.md","x":480,"y":2620,"width":400,"height":400},
-		{"id":"1271ac8811c8b1b0","type":"text","text":"### Глава III: Долг","x":18,"y":2760,"width":320,"height":60,"color":"6"}
+		{"id":"deb7d5b0fbed7f38","type":"file","file":"Story/Долг перед Морем.md","x":480,"y":2620,"width":400,"height":400},
+		{"id":"a69187aac94cf6b5","x":-340,"y":3060,"width":400,"height":400,"type":"file","file":"Story/Корабельная лебёдка.md"},
+		{"id":"96966148cfdeba2d","type":"text","text":"**[[Канат]] прокладывает путь вверх на риф**","x":-47,"y":2740,"width":450,"height":50,"color":"4"},
+		{"id":"1271ac8811c8b1b0","type":"text","text":"### Глава III: Долг","x":18,"y":2820,"width":320,"height":60,"color":"6"}
 	],
 	"edges":[
 		{"id":"d62d0fba87ad7e2b","fromNode":"8f033596b3eebca0","fromSide":"bottom","toNode":"cf0fbf47b03e839e","toSide":"top"},
@@ -29,7 +32,10 @@
 		{"id":"e2982357ccda576a","fromNode":"007cb34db5a99f7a","fromSide":"bottom","toNode":"ed7d61b3e806bd33","toSide":"top"},
 		{"id":"61e1fa5d6fa96fce","fromNode":"0a1bb8bf7407fab2","fromSide":"right","toNode":"64d478a5388e12af","toSide":"top"},
 		{"id":"eb4285df843af088","fromNode":"007cb34db5a99f7a","fromSide":"bottom","toNode":"deb7d5b0fbed7f38","toSide":"top"},
-		{"id":"ef16c48a45dd86bc","fromNode":"ed7d61b3e806bd33","fromSide":"bottom","toNode":"1271ac8811c8b1b0","toSide":"top"},
-		{"id":"a67424f9429fba28","fromNode":"64d478a5388e12af","fromSide":"bottom","toNode":"deb7d5b0fbed7f38","toSide":"top"}
+		{"id":"a67424f9429fba28","fromNode":"64d478a5388e12af","fromSide":"bottom","toNode":"deb7d5b0fbed7f38","toSide":"top"},
+		{"id":"4d6cd218de8f885f","fromNode":"1271ac8811c8b1b0","fromSide":"bottom","toNode":"a69187aac94cf6b5","toSide":"top"},
+		{"id":"6247357bfcc58789","fromNode":"ed7d61b3e806bd33","fromSide":"bottom","toNode":"96966148cfdeba2d","toSide":"top"},
+		{"id":"5ea9ebb5c26e2fe6","fromNode":"96966148cfdeba2d","fromSide":"bottom","toNode":"1271ac8811c8b1b0","toSide":"top"},
+		{"id":"de9e95c5c7fd2f42","fromNode":"a69187aac94cf6b5","fromSide":"right","toNode":"06329d6e35453970","toSide":"left"}
 	]
 }
