@@ -12,24 +12,23 @@
 		{"id":"0a1bb8bf7407fab2","type":"file","file":"Story/Quests/Путь над пропастью.md","x":123,"y":1600,"width":509,"height":440},
 		{"id":"8f033596b3eebca0","type":"file","file":"Story/Quests/Жрать охота.md","x":338,"y":1040,"width":400,"height":320},
 		{"id":"f715505a0140202b","type":"file","file":"Story/Quests/Сцена крушения.md","x":920,"y":2540,"width":540,"height":480},
-		{"id":"a69187aac94cf6b5","type":"file","file":"Story/Quests/Артефакт на цепи.md","x":-537,"y":3470,"width":660,"height":980},
-		{"id":"06329d6e35453970","type":"file","file":"Story/Quests/Пещерный спуск.md","x":218,"y":3540,"width":443,"height":440},
-		{"id":"4578ef026f180396","type":"file","file":"Story/Quests/Ремонт лебёдки.md","x":-1120,"y":4050,"width":451,"height":400},
-		{"id":"96966148cfdeba2d","type":"text","text":"**[[Канат]] прокладывает путь вверх на риф**","x":-47,"y":3080,"width":450,"height":50,"color":"4"},
-		{"id":"1271ac8811c8b1b0","type":"text","text":"### Глава III: Долг","x":-367,"y":3280,"width":320,"height":60,"color":"6"},
-		{"id":"bb878b7d8e614104","type":"file","file":"Story/Quests/Охота на шершней.md","x":600,"y":3080,"width":400,"height":400},
 		{"id":"7fef9a2b7b6a16da","type":"text","text":"### Глава II: Корабль на рифе","x":218,"y":2080,"width":320,"height":60,"color":"6"},
 		{"id":"64d478a5388e12af","type":"file","file":"Story/Quests/Забрать и поделить.md","x":690,"y":1922,"width":500,"height":446},
-		{"id":"4f70f1d6a1cc67f8","type":"text","text":"#❔ Обломки \\ тела - как связать с квестами главы?","x":563,"y":2380,"width":234,"height":96,"color":"1"},
 		{"id":"9b7a7adbbd25e7b1","type":"file","file":"Story/Quests/Долг перед Бароном.md","x":0,"y":-170,"width":340,"height":180},
-		{"id":"883e3cf113229d51","x":-89,"y":60,"width":479,"height":80,"color":"4","type":"text","text":"[[Боцман]] освобождён из камеры и герои направляются на лодке к месту крушения "}
+		{"id":"883e3cf113229d51","type":"text","text":"[[Боцман]] освобождён из камеры и герои направляются на лодке к месту крушения ","x":-70,"y":40,"width":479,"height":80,"color":"4"},
+		{"id":"4f70f1d6a1cc67f8","type":"text","text":"#❔ Обломки \\ тела - как связать с квестами главы?","x":1300,"y":2492,"width":234,"height":96,"color":"1"},
+		{"id":"a69187aac94cf6b5","type":"file","file":"Story/Quests/Артефакт на цепи.md","x":-152,"y":3790,"width":660,"height":980},
+		{"id":"06329d6e35453970","type":"file","file":"Story/Quests/Пещерный спуск.md","x":603,"y":3860,"width":443,"height":440},
+		{"id":"4578ef026f180396","type":"file","file":"Story/Quests/Ремонт лебёдки.md","x":-735,"y":4370,"width":451,"height":400},
+		{"id":"1271ac8811c8b1b0","type":"text","text":"### Глава III: Долг","x":18,"y":3600,"width":320,"height":60,"color":"6"},
+		{"id":"96966148cfdeba2d","type":"text","text":"**[[Канат]] прокладывает путь вверх на риф**","x":-47,"y":3480,"width":450,"height":50,"color":"4"},
+		{"id":"bb878b7d8e614104","type":"file","file":"Story/Quests/Охота на шершней.md","x":603,"y":3130,"width":400,"height":400}
 	],
 	"edges":[
 		{"id":"d62d0fba87ad7e2b","fromNode":"8f033596b3eebca0","fromSide":"bottom","toNode":"cf0fbf47b03e839e","toSide":"top"},
 		{"id":"c2f5e66efc99f7f7","fromNode":"924b3c70bc486275","fromSide":"bottom","toNode":"54051b1726864467","toSide":"top"},
 		{"id":"fbcac6bc36737e6e","fromNode":"54051b1726864467","fromSide":"bottom","toNode":"056131c9e9b1d546","toSide":"top"},
 		{"id":"ab9211ee1d20871a","fromNode":"056131c9e9b1d546","fromSide":"right","toNode":"8f033596b3eebca0","toSide":"left"},
-		{"id":"b5c4a873a7f33269","fromNode":"9b7a7adbbd25e7b1","fromSide":"bottom","toNode":"e34c229d161605a1","toSide":"top"},
 		{"id":"aaa3952588247628","fromNode":"e34c229d161605a1","fromSide":"bottom","toNode":"924b3c70bc486275","toSide":"top"},
 		{"id":"1565946b792e3046","fromNode":"cf0fbf47b03e839e","fromSide":"bottom","toNode":"0a1bb8bf7407fab2","toSide":"top"},
 		{"id":"6a0af05f8744a395","fromNode":"0a1bb8bf7407fab2","fromSide":"bottom","toNode":"7fef9a2b7b6a16da","toSide":"top"},
@@ -42,6 +41,10 @@
 		{"id":"6247357bfcc58789","fromNode":"ed7d61b3e806bd33","fromSide":"bottom","toNode":"96966148cfdeba2d","toSide":"top"},
 		{"id":"5ea9ebb5c26e2fe6","fromNode":"96966148cfdeba2d","fromSide":"bottom","toNode":"1271ac8811c8b1b0","toSide":"top"},
 		{"id":"de9e95c5c7fd2f42","fromNode":"a69187aac94cf6b5","fromSide":"right","toNode":"06329d6e35453970","toSide":"left"},
-		{"id":"77c5400867bfc1f1","fromNode":"a69187aac94cf6b5","fromSide":"left","toNode":"4578ef026f180396","toSide":"right"}
+		{"id":"77c5400867bfc1f1","fromNode":"a69187aac94cf6b5","fromSide":"left","toNode":"4578ef026f180396","toSide":"right"},
+		{"id":"c127cff0f70d2219","fromNode":"9b7a7adbbd25e7b1","fromSide":"bottom","toNode":"883e3cf113229d51","toSide":"top"},
+		{"id":"efa785211ab8c9f7","fromNode":"883e3cf113229d51","fromSide":"bottom","toNode":"e34c229d161605a1","toSide":"top"},
+		{"id":"2b33dec2f6f23f7e","fromNode":"007cb34db5a99f7a","fromSide":"bottom","toNode":"f715505a0140202b","toSide":"top"},
+		{"id":"30378f834fd8a919","fromNode":"deb7d5b0fbed7f38","fromSide":"bottom","toNode":"bb878b7d8e614104","toSide":"top"}
 	]
 }
