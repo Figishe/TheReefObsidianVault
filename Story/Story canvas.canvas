@@ -1,27 +1,28 @@
 {
 	"nodes":[
 		{"id":"056131c9e9b1d546","type":"file","file":"Story/Quests/Через обрушенный мост.md","x":-340,"y":960,"width":600,"height":480},
-		{"id":"e34c229d161605a1","type":"text","text":"# Глава I: Дикая Бухта","x":91,"y":180,"width":299,"height":50,"color":"6"},
 		{"id":"cf0fbf47b03e839e","type":"text","text":"**[[Канат]] завершает верёвочный мост**","x":153,"y":1480,"width":450,"height":60,"color":"4"},
 		{"id":"54051b1726864467","type":"text","text":"**Дорога обрывается на обрушенном мосту**","x":-238,"y":860,"width":397,"height":50,"color":"2"},
-		{"id":"0a1bb8bf7407fab2","type":"file","file":"Story/Quests/Путь над пропастью.md","x":123,"y":1600,"width":509,"height":440},
+		{"id":"0a1bb8bf7407fab2","type":"file","file":"Story/Quests/Путь над пропастью.md","x":123,"y":1640,"width":509,"height":480},
 		{"id":"8f033596b3eebca0","type":"file","file":"Story/Quests/Жрать охота.md","x":338,"y":1040,"width":400,"height":320},
-		{"id":"883e3cf113229d51","type":"text","text":"[[Боцман]] освобождён из камеры и герои направляются на лодке к месту крушения ","x":-70,"y":40,"width":479,"height":80,"color":"4"},
-		{"id":"a69187aac94cf6b5","type":"file","file":"Story/Quests/Артефакт на цепи.md","x":-152,"y":3790,"width":660,"height":980},
-		{"id":"06329d6e35453970","type":"file","file":"Story/Quests/Пещерный спуск.md","x":603,"y":3860,"width":443,"height":440},
-		{"id":"4578ef026f180396","type":"file","file":"Story/Quests/Ремонт лебёдки.md","x":-735,"y":4370,"width":451,"height":400},
-		{"id":"1271ac8811c8b1b0","type":"text","text":"# Глава III: Долг","x":18,"y":3600,"width":320,"height":60,"color":"6"},
-		{"id":"96966148cfdeba2d","type":"text","text":"**[[Канат]] прокладывает путь вверх на риф**","x":-47,"y":3480,"width":450,"height":50,"color":"4"},
-		{"id":"deb7d5b0fbed7f38","type":"file","file":"Story/Quests/Долг перед Морем.md","x":-520,"y":2620,"width":440,"height":620},
 		{"id":"007cb34db5a99f7a","type":"text","text":"**Герои впервые видят корабль, но он выше чем они думали**","x":123,"y":2363,"width":510,"height":60,"color":"4"},
-		{"id":"bb878b7d8e614104","type":"file","file":"Story/Quests/Охота на шершней.md","x":-1120,"y":2620,"width":520,"height":340},
-		{"id":"9b7a7adbbd25e7b1","type":"file","file":"Story/Quests/Долг перед Бароном.md","x":-25,"y":-260,"width":390,"height":250,"color":"3"},
-		{"id":"924b3c70bc486275","type":"file","file":"Story/Quests/Путь из бухты.md","x":-128,"y":290,"width":738,"height":480},
-		{"id":"b285d1211ec52f73","type":"file","file":"Story/Сюжет.md","x":-1160,"y":-165,"width":820,"height":765,"color":"#3e86f9"},
 		{"id":"7fef9a2b7b6a16da","type":"text","text":"# Глава II: Место крушения","x":185,"y":2200,"width":385,"height":63,"color":"6"},
 		{"id":"f715505a0140202b","type":"file","file":"Story/Quests/Сцена крушения.md","x":108,"y":2690,"width":540,"height":480},
 		{"id":"ed7d61b3e806bd33","type":"file","file":"Story/Quests/Корабль на рифе.md","x":717,"y":2690,"width":425,"height":640},
-		{"id":"64d478a5388e12af","type":"file","file":"Story/Quests/Забрать и поделить.md","x":680,"y":1947,"width":500,"height":446}
+		{"id":"64d478a5388e12af","type":"file","file":"Story/Quests/Забрать и поделить.md","x":680,"y":1947,"width":500,"height":446},
+		{"id":"e34c229d161605a1","type":"text","text":"# Глава I: Дикая Бухта","x":49,"y":-120,"width":299,"height":50,"color":"6"},
+		{"id":"924b3c70bc486275","type":"file","file":"Story/Quests/Путь из бухты.md","x":-170,"y":-10,"width":738,"height":700},
+		{"id":"883e3cf113229d51","type":"text","text":"[[Боцман]] освобождён из камеры и герои направляются на лодке к месту крушения ","x":-41,"y":-245,"width":479,"height":80,"color":"4"},
+		{"id":"9b7a7adbbd25e7b1","type":"file","file":"Story/Quests/Долг перед Бароном.md","x":3,"y":-600,"width":390,"height":250,"color":"3"},
+		{"id":"bb878b7d8e614104","type":"file","file":"Story/Quests/Охота на шершней.md","x":-1000,"y":2620,"width":520,"height":340},
+		{"id":"deb7d5b0fbed7f38","type":"file","file":"Story/Quests/Долг перед Морем.md","x":-400,"y":2620,"width":440,"height":620},
+		{"id":"a69187aac94cf6b5","type":"file","file":"Story/Quests/Артефакт на цепи.md","x":403,"y":3790,"width":660,"height":980},
+		{"id":"06329d6e35453970","type":"file","file":"Story/Quests/Пещерный спуск.md","x":1158,"y":3860,"width":443,"height":440},
+		{"id":"4578ef026f180396","type":"file","file":"Story/Quests/Ремонт лебёдки.md","x":-180,"y":4370,"width":451,"height":400},
+		{"id":"1271ac8811c8b1b0","type":"text","text":"# Глава III: Долг","x":573,"y":3600,"width":320,"height":60,"color":"6"},
+		{"id":"96966148cfdeba2d","type":"text","text":"**[[Канат]] прокладывает путь вверх на риф**","x":508,"y":3480,"width":450,"height":50,"color":"4"},
+		{"id":"b285d1211ec52f73","type":"file","file":"Story/Сюжет.md","x":-1760,"y":-2000,"width":1240,"height":4480,"color":"#3e86f9"},
+		{"id":"7d87e9370ea6347d","type":"text","text":"**Дорога за мостом завалена**","x":179,"y":1560,"width":397,"height":50,"color":"2"}
 	],
 	"edges":[
 		{"id":"d62d0fba87ad7e2b","fromNode":"8f033596b3eebca0","fromSide":"bottom","toNode":"cf0fbf47b03e839e","toSide":"top"},
@@ -29,7 +30,6 @@
 		{"id":"fbcac6bc36737e6e","fromNode":"54051b1726864467","fromSide":"bottom","toNode":"056131c9e9b1d546","toSide":"top"},
 		{"id":"ab9211ee1d20871a","fromNode":"056131c9e9b1d546","fromSide":"right","toNode":"8f033596b3eebca0","toSide":"left"},
 		{"id":"aaa3952588247628","fromNode":"e34c229d161605a1","fromSide":"bottom","toNode":"924b3c70bc486275","toSide":"top"},
-		{"id":"1565946b792e3046","fromNode":"cf0fbf47b03e839e","fromSide":"bottom","toNode":"0a1bb8bf7407fab2","toSide":"top"},
 		{"id":"6a0af05f8744a395","fromNode":"0a1bb8bf7407fab2","fromSide":"bottom","toNode":"7fef9a2b7b6a16da","toSide":"top"},
 		{"id":"b789f03bdb2f2e4b","fromNode":"7fef9a2b7b6a16da","fromSide":"bottom","toNode":"007cb34db5a99f7a","toSide":"top"},
 		{"id":"e2982357ccda576a","fromNode":"007cb34db5a99f7a","fromSide":"bottom","toNode":"ed7d61b3e806bd33","toSide":"top"},
@@ -45,6 +45,8 @@
 		{"id":"58b2a72d59a24998","fromNode":"64d478a5388e12af","fromSide":"bottom","toNode":"f715505a0140202b","toSide":"top"},
 		{"id":"c127cff0f70d2219","fromNode":"9b7a7adbbd25e7b1","fromSide":"bottom","toNode":"883e3cf113229d51","toSide":"top"},
 		{"id":"3cd775390b54ac2b","fromNode":"deb7d5b0fbed7f38","fromSide":"left","toNode":"bb878b7d8e614104","toSide":"right"},
-		{"id":"e0d490096d4c68b1","fromNode":"f715505a0140202b","fromSide":"left","toNode":"deb7d5b0fbed7f38","toSide":"right"}
+		{"id":"e0d490096d4c68b1","fromNode":"f715505a0140202b","fromSide":"left","toNode":"deb7d5b0fbed7f38","toSide":"right"},
+		{"id":"368bf14c1998af43","fromNode":"cf0fbf47b03e839e","fromSide":"bottom","toNode":"7d87e9370ea6347d","toSide":"top"},
+		{"id":"fd2eb8bf78237f68","fromNode":"7d87e9370ea6347d","fromSide":"bottom","toNode":"0a1bb8bf7407fab2","toSide":"top"}
 	]
 }
