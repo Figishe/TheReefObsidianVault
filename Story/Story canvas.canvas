@@ -8,8 +8,6 @@
 		{"id":"e34c229d161605a1","type":"text","text":"# Глава I: Дикая Бухта","x":49,"y":-120,"width":299,"height":50,"color":"6"},
 		{"id":"883e3cf113229d51","type":"text","text":"[[Боцман]] освобождён из камеры и герои направляются на лодке к месту крушения ","x":-41,"y":-245,"width":479,"height":80,"color":"4"},
 		{"id":"9b7a7adbbd25e7b1","type":"file","file":"Story/Quests/Долг перед Бароном.md","x":3,"y":-600,"width":390,"height":250,"color":"3"},
-		{"id":"bb878b7d8e614104","type":"file","file":"Story/Quests/Охота на шершней.md","x":-1000,"y":2620,"width":520,"height":340},
-		{"id":"deb7d5b0fbed7f38","type":"file","file":"Story/Quests/Долг перед Морем.md","x":-400,"y":2620,"width":440,"height":620},
 		{"id":"a69187aac94cf6b5","type":"file","file":"Story/Quests/Артефакт на цепи.md","x":403,"y":3790,"width":660,"height":980},
 		{"id":"06329d6e35453970","type":"file","file":"Story/Quests/Пещерный спуск.md","x":1158,"y":3860,"width":443,"height":440},
 		{"id":"4578ef026f180396","type":"file","file":"Story/Quests/Ремонт лебёдки.md","x":-180,"y":4370,"width":451,"height":400},
@@ -23,7 +21,9 @@
 		{"id":"64d478a5388e12af","type":"file","file":"Story/Quests/Забрать и поделить.md","x":-1040,"y":1139,"width":500,"height":446},
 		{"id":"54051b1726864467","type":"text","text":"**Дорога обрывается на обрушенном мосту**","x":-375,"y":799,"width":397,"height":50,"color":"2"},
 		{"id":"056131c9e9b1d546","type":"file","file":"Story/Quests/Через обрушенный мост.md","x":-477,"y":899,"width":600,"height":480},
-		{"id":"92e20ffd0c364f44","x":73,"y":-760,"width":250,"height":60,"color":"6","type":"text","text":"# Начало игры"}
+		{"id":"92e20ffd0c364f44","x":73,"y":-760,"width":250,"height":60,"color":"6","type":"text","text":"# Начало игры"},
+		{"id":"bb878b7d8e614104","type":"file","file":"Story/Quests/Охота на шершней.md","x":-520,"y":2580,"width":520,"height":380},
+		{"id":"deb7d5b0fbed7f38","type":"file","file":"Story/Quests/Долг перед Морем.md","x":-600,"y":3040,"width":560,"height":620}
 	],
 	"edges":[
 		{"id":"d62d0fba87ad7e2b","fromNode":"8f033596b3eebca0","fromSide":"bottom","toNode":"cf0fbf47b03e839e","toSide":"top"},
@@ -34,7 +34,6 @@
 		{"id":"6a0af05f8744a395","fromNode":"0a1bb8bf7407fab2","fromSide":"bottom","toNode":"7fef9a2b7b6a16da","toSide":"top"},
 		{"id":"b789f03bdb2f2e4b","fromNode":"7fef9a2b7b6a16da","fromSide":"bottom","toNode":"007cb34db5a99f7a","toSide":"top"},
 		{"id":"e2982357ccda576a","fromNode":"007cb34db5a99f7a","fromSide":"bottom","toNode":"ed7d61b3e806bd33","toSide":"top"},
-		{"id":"eb4285df843af088","fromNode":"007cb34db5a99f7a","fromSide":"bottom","toNode":"deb7d5b0fbed7f38","toSide":"top"},
 		{"id":"4d6cd218de8f885f","fromNode":"1271ac8811c8b1b0","fromSide":"bottom","toNode":"a69187aac94cf6b5","toSide":"top"},
 		{"id":"6247357bfcc58789","fromNode":"ed7d61b3e806bd33","fromSide":"bottom","toNode":"96966148cfdeba2d","toSide":"top"},
 		{"id":"5ea9ebb5c26e2fe6","fromNode":"96966148cfdeba2d","fromSide":"bottom","toNode":"1271ac8811c8b1b0","toSide":"top"},
@@ -43,12 +42,13 @@
 		{"id":"efa785211ab8c9f7","fromNode":"883e3cf113229d51","fromSide":"bottom","toNode":"e34c229d161605a1","toSide":"top"},
 		{"id":"2b33dec2f6f23f7e","fromNode":"007cb34db5a99f7a","fromSide":"bottom","toNode":"f715505a0140202b","toSide":"top"},
 		{"id":"c127cff0f70d2219","fromNode":"9b7a7adbbd25e7b1","fromSide":"bottom","toNode":"883e3cf113229d51","toSide":"top"},
-		{"id":"3cd775390b54ac2b","fromNode":"deb7d5b0fbed7f38","fromSide":"left","toNode":"bb878b7d8e614104","toSide":"right"},
-		{"id":"e0d490096d4c68b1","fromNode":"f715505a0140202b","fromSide":"left","toNode":"deb7d5b0fbed7f38","toSide":"right"},
 		{"id":"368bf14c1998af43","fromNode":"cf0fbf47b03e839e","fromSide":"bottom","toNode":"7d87e9370ea6347d","toSide":"top"},
 		{"id":"fd2eb8bf78237f68","fromNode":"7d87e9370ea6347d","fromSide":"bottom","toNode":"0a1bb8bf7407fab2","toSide":"top"},
 		{"id":"4fbe94f97573ca5e","fromNode":"056131c9e9b1d546","fromSide":"left","toNode":"64d478a5388e12af","toSide":"right"},
 		{"id":"e5f6fdd8ccb8b95b","fromNode":"056131c9e9b1d546","fromSide":"bottom","toNode":"cf0fbf47b03e839e","toSide":"top"},
-		{"id":"d1e4e7398bab8ee7","fromNode":"92e20ffd0c364f44","fromSide":"bottom","toNode":"9b7a7adbbd25e7b1","toSide":"top"}
+		{"id":"d1e4e7398bab8ee7","fromNode":"92e20ffd0c364f44","fromSide":"bottom","toNode":"9b7a7adbbd25e7b1","toSide":"top"},
+		{"id":"225a89215f4694d6","fromNode":"007cb34db5a99f7a","fromSide":"bottom","toNode":"bb878b7d8e614104","toSide":"top"},
+		{"id":"db1490494dd35b83","fromNode":"deb7d5b0fbed7f38","fromSide":"right","toNode":"f715505a0140202b","toSide":"left"},
+		{"id":"55416cb2012acf57","fromNode":"bb878b7d8e614104","fromSide":"bottom","toNode":"deb7d5b0fbed7f38","toSide":"top"}
 	]
 }

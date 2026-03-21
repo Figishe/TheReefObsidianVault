@@ -1,26 +1,36 @@
 {
 	"nodes":[
-		{"id":"d2c09768d86815a7","type":"file","file":"Story/World/Лес.md","x":-735,"y":-580,"width":400,"height":157},
 		{"id":"da908f8f6a38c6c5","type":"file","file":"Story/World/Бухта.md","x":-160,"y":-20,"width":291,"height":141},
 		{"id":"61d4da2dfcadd871","type":"file","file":"Story/World/Оползень.md","x":180,"y":-386,"width":380,"height":146},
 		{"id":"dad031c6c6d78011","type":"file","file":"Story/World/Придорожная лачуга.md","x":-260,"y":-396,"width":374,"height":167},
-		{"id":"7d6fc70a4716f307","type":"file","file":"Story/World/Обломки корабля у мыса.md","x":-860,"y":180,"width":407,"height":160},
-		{"id":"acf4f25826ce0082","type":"file","file":"Story/World/Мыс.md","x":-763,"y":0,"width":213,"height":100},
 		{"id":"491757017e739ecc","type":"file","file":"Story/World/Обрушенный мост.md","x":-1000,"y":-229,"width":389,"height":141},
-		{"id":"4cdc2eea1d33ef66","type":"file","file":"Story/World/Завал на дороге.md","x":-1720,"y":-338,"width":300,"height":109},
-		{"id":"980888fafcd4f97c","type":"file","file":"Story/World/Обзор на корабль.md","x":-2290,"y":-146,"width":327,"height":98},
-		{"id":"c5d86ae24709e0dc","type":"file","file":"Story/World/Крутая тропа.md","x":-1873,"y":-165,"width":303,"height":117},
-		{"id":"3ab62e0270e0abe1","type":"file","file":"Story/World/Лагерь.md","x":-2212,"y":-425,"width":249,"height":121},
 		{"id":"47ad430576de91f3","type":"file","file":"Story/World/Корабль на рифе.md","x":-2720,"y":-304,"width":307,"height":139},
-		{"id":"7fff27675cfb8ace","type":"file","file":"Story/World/Грот под рифом.md","x":-2840,"y":-480,"width":300,"height":100},
-		{"id":"53a86c1eaea3eced","type":"file","file":"Story/World/Хижина отшельника.md","x":-2487,"y":-680,"width":400,"height":123},
 		{"id":"2648fd6201f4f6cb","type":"text","text":"Роскошный вид на побережье","x":-3338,"y":-503,"width":250,"height":60},
-		{"id":"2be1135a69b0788f","type":"text","text":"#❔ Что блокирует дорогу?","x":-2790,"y":-740,"width":250,"height":60}
+		{"id":"2be1135a69b0788f","type":"text","text":"#❔ Что блокирует дорогу?","x":-2790,"y":-740,"width":250,"height":60},
+		{"id":"7fff27675cfb8ace","type":"file","file":"Story/World/Грот под рифом.md","x":-2900,"y":-473,"width":300,"height":100},
+		{"id":"53a86c1eaea3eced","type":"file","file":"Story/World/Хижина отшельника.md","x":-2487,"y":-680,"width":400,"height":123},
+		{"id":"4cdc2eea1d33ef66","type":"file","file":"Story/World/Завал на дороге.md","x":-1567,"y":-396,"width":300,"height":109},
+		{"id":"980888fafcd4f97c","type":"file","file":"Story/World/Обзор на корабль.md","x":-2212,"y":-186,"width":327,"height":98},
+		{"id":"c5d86ae24709e0dc","type":"file","file":"Story/World/Крутая тропа.md","x":-1760,"y":-223,"width":303,"height":117},
+		{"id":"3ab62e0270e0abe1","type":"file","file":"Story/World/Лагерь.md","x":-2134,"y":-473,"width":249,"height":121},
+		{"id":"7d6fc70a4716f307","type":"file","file":"Story/World/Обломки корабля у мыса.md","x":-976,"y":290,"width":407,"height":160},
+		{"id":"acf4f25826ce0082","type":"file","file":"Story/World/Мыс.md","x":-934,"y":121,"width":323,"height":100},
+		{"id":"d2c09768d86815a7","type":"file","file":"Story/World/Лес.md","x":-805,"y":-580,"width":400,"height":157}
 	],
 	"edges":[
 		{"id":"027fa8099c892e7f","fromNode":"da908f8f6a38c6c5","fromSide":"left","toNode":"491757017e739ecc","toSide":"right"},
 		{"id":"93f2246e08b70dd3","fromNode":"491757017e739ecc","fromSide":"top","toNode":"d2c09768d86815a7","toSide":"bottom"},
 		{"id":"3d4a47569ab03f0e","fromNode":"491757017e739ecc","fromSide":"top","toNode":"dad031c6c6d78011","toSide":"left"},
-		{"id":"22d582da0a6806ff","fromNode":"dad031c6c6d78011","fromSide":"right","toNode":"61d4da2dfcadd871","toSide":"left"}
+		{"id":"22d582da0a6806ff","fromNode":"dad031c6c6d78011","fromSide":"right","toNode":"61d4da2dfcadd871","toSide":"left"},
+		{"id":"2d18ac522c43cee5","fromNode":"491757017e739ecc","fromSide":"left","toNode":"4cdc2eea1d33ef66","toSide":"right"},
+		{"id":"7e9a13b391ad9e81","fromNode":"4cdc2eea1d33ef66","fromSide":"bottom","toNode":"c5d86ae24709e0dc","toSide":"right"},
+		{"id":"393ae360ba499a78","fromNode":"c5d86ae24709e0dc","fromSide":"left","toNode":"980888fafcd4f97c","toSide":"right"},
+		{"id":"1f0dcc30a5e78974","fromNode":"980888fafcd4f97c","fromSide":"top","toNode":"3ab62e0270e0abe1","toSide":"bottom"},
+		{"id":"31a7bc8bad57b568","fromNode":"47ad430576de91f3","fromSide":"left","toNode":"7fff27675cfb8ace","toSide":"bottom"},
+		{"id":"b7c515cfa8e96f2e","fromNode":"3ab62e0270e0abe1","fromSide":"left","toNode":"47ad430576de91f3","toSide":"top"},
+		{"id":"7c37dc53dfc2c3ec","fromNode":"3ab62e0270e0abe1","fromSide":"left","toNode":"53a86c1eaea3eced","toSide":"bottom"},
+		{"id":"1b88435706517ee5","fromNode":"3ab62e0270e0abe1","fromSide":"right","toNode":"4cdc2eea1d33ef66","toSide":"left"},
+		{"id":"472789893f287127","fromNode":"491757017e739ecc","fromSide":"bottom","toNode":"acf4f25826ce0082","toSide":"top"},
+		{"id":"d5f62680b1583d7c","fromNode":"acf4f25826ce0082","fromSide":"bottom","toNode":"7d6fc70a4716f307","toSide":"top"}
 	]
 }
