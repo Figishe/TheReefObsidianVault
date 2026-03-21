@@ -18,7 +18,7 @@
 		{"id":"7d87e9370ea6347d","type":"text","text":"**Дорога за мостом завалена**","x":179,"y":1560,"width":397,"height":50,"color":"2"},
 		{"id":"8f033596b3eebca0","type":"file","file":"Story/Quests/Жрать охота.md","x":179,"y":1040,"width":400,"height":320},
 		{"id":"924b3c70bc486275","type":"file","file":"Story/Quests/Путь из бухты.md","x":-171,"y":0,"width":738,"height":700},
-		{"id":"f715505a0140202b","type":"file","file":"Story/Quests/Сцена крушения.md","x":107,"y":2580,"width":540,"height":480},
+		{"id":"f715505a0140202b","type":"file","file":"Story/Quests/Сцена крушения.md","x":107,"y":2580,"width":540,"height":600},
 		{"id":"b285d1211ec52f73","type":"file","file":"Story/Сюжет.md","x":-2580,"y":-1960,"width":1240,"height":4480,"color":"#3e86f9"},
 		{"id":"64d478a5388e12af","type":"file","file":"Story/Quests/Забрать и поделить.md","x":-1040,"y":1139,"width":500,"height":446},
 		{"id":"54051b1726864467","type":"text","text":"**Дорога обрывается на обрушенном мосту**","x":-375,"y":799,"width":397,"height":50,"color":"2"},
