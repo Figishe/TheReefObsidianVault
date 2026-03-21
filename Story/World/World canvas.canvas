@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"491757017e739ecc","type":"file","file":"Обрушенный мост.md","x":-800,"y":-240,"width":389,"height":141},
+		{"id":"d2c09768d86815a7","x":-735,"y":-580,"width":400,"height":157,"type":"file","file":"Лес.md"},
+		{"id":"7d6fc70a4716f307","x":-860,"y":100,"width":407,"height":160,"type":"file","file":"Обломки корабля у мыса.md"},
+		{"id":"da908f8f6a38c6c5","type":"file","file":"Бухта.md","x":-160,"y":-20,"width":291,"height":141},
+		{"id":"61d4da2dfcadd871","x":180,"y":-386,"width":380,"height":146,"type":"file","file":"Оползень.md"},
+		{"id":"dad031c6c6d78011","x":-260,"y":-396,"width":374,"height":167,"type":"file","file":"Придорожная лачуга.md"}
+	],
+	"edges":[
+		{"id":"027fa8099c892e7f","fromNode":"da908f8f6a38c6c5","fromSide":"left","toNode":"491757017e739ecc","toSide":"right"},
+		{"id":"745ea99f786e85df","fromNode":"491757017e739ecc","fromSide":"bottom","toNode":"7d6fc70a4716f307","toSide":"top"},
+		{"id":"93f2246e08b70dd3","fromNode":"491757017e739ecc","fromSide":"top","toNode":"d2c09768d86815a7","toSide":"bottom"},
+		{"id":"3d4a47569ab03f0e","fromNode":"491757017e739ecc","fromSide":"top","toNode":"dad031c6c6d78011","toSide":"left"},
+		{"id":"22d582da0a6806ff","fromNode":"dad031c6c6d78011","fromSide":"right","toNode":"61d4da2dfcadd871","toSide":"left"}
+	]
+}
