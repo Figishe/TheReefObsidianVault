@@ -2,7 +2,6 @@
 	"nodes":[
 		{"id":"924b3c70bc486275","type":"file","file":"Story/Quests/Путь из бухты.md","x":0,"y":300,"width":600,"height":480},
 		{"id":"056131c9e9b1d546","type":"file","file":"Story/Quests/Через обрушенный мост.md","x":-340,"y":960,"width":600,"height":480},
-		{"id":"9b7a7adbbd25e7b1","type":"file","file":"Story/Quests/Долг перед Бароном.md","x":0,"y":-80,"width":340,"height":180},
 		{"id":"b285d1211ec52f73","type":"file","file":"Story/Сюжет.md","x":-840,"y":-80,"width":680,"height":740},
 		{"id":"e34c229d161605a1","type":"text","text":"### Глава I: Дикая Бухта","x":91,"y":180,"width":299,"height":50,"color":"6"},
 		{"id":"cf0fbf47b03e839e","type":"text","text":"**[[Канат]] завершает верёвочный мост**","x":153,"y":1480,"width":450,"height":60,"color":"4"},
@@ -18,10 +17,12 @@
 		{"id":"4578ef026f180396","type":"file","file":"Story/Quests/Ремонт лебёдки.md","x":-1120,"y":4050,"width":451,"height":400},
 		{"id":"96966148cfdeba2d","type":"text","text":"**[[Канат]] прокладывает путь вверх на риф**","x":-47,"y":3080,"width":450,"height":50,"color":"4"},
 		{"id":"1271ac8811c8b1b0","type":"text","text":"### Глава III: Долг","x":-367,"y":3280,"width":320,"height":60,"color":"6"},
-		{"id":"bb878b7d8e614104","x":600,"y":3080,"width":400,"height":400,"type":"file","file":"Охота на шершней.md"},
+		{"id":"bb878b7d8e614104","type":"file","file":"Охота на шершней.md","x":600,"y":3080,"width":400,"height":400},
 		{"id":"7fef9a2b7b6a16da","type":"text","text":"### Глава II: Корабль на рифе","x":218,"y":2080,"width":320,"height":60,"color":"6"},
 		{"id":"64d478a5388e12af","type":"file","file":"Story/Quests/Забрать и поделить.md","x":690,"y":1922,"width":500,"height":446},
-		{"id":"4f70f1d6a1cc67f8","type":"text","text":"#❔ Обломки \\ тела - как связать с квестами главы?","x":563,"y":2380,"width":234,"height":96,"color":"1"}
+		{"id":"4f70f1d6a1cc67f8","type":"text","text":"#❔ Обломки \\ тела - как связать с квестами главы?","x":563,"y":2380,"width":234,"height":96,"color":"1"},
+		{"id":"9b7a7adbbd25e7b1","type":"file","file":"Story/Quests/Долг перед Бароном.md","x":0,"y":-170,"width":340,"height":180},
+		{"id":"883e3cf113229d51","x":-89,"y":60,"width":479,"height":80,"color":"4","type":"text","text":"[[Боцман]] освобождён из камеры и герои направляются на лодке к месту крушения "}
 	],
 	"edges":[
 		{"id":"d62d0fba87ad7e2b","fromNode":"8f033596b3eebca0","fromSide":"bottom","toNode":"cf0fbf47b03e839e","toSide":"top"},
