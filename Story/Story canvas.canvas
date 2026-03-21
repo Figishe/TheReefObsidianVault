@@ -17,7 +17,7 @@
 		{"id":"4578ef026f180396","type":"file","file":"Story/Quests/Ремонт лебёдки.md","x":-1120,"y":4050,"width":451,"height":400},
 		{"id":"96966148cfdeba2d","type":"text","text":"**[[Канат]] прокладывает путь вверх на риф**","x":-47,"y":3080,"width":450,"height":50,"color":"4"},
 		{"id":"1271ac8811c8b1b0","type":"text","text":"### Глава III: Долг","x":-367,"y":3280,"width":320,"height":60,"color":"6"},
-		{"id":"bb878b7d8e614104","type":"file","file":"Охота на шершней.md","x":600,"y":3080,"width":400,"height":400},
+		{"id":"bb878b7d8e614104","type":"file","file":"Story/Quests/Охота на шершней.md","x":600,"y":3080,"width":400,"height":400},
 		{"id":"7fef9a2b7b6a16da","type":"text","text":"### Глава II: Корабль на рифе","x":218,"y":2080,"width":320,"height":60,"color":"6"},
 		{"id":"64d478a5388e12af","type":"file","file":"Story/Quests/Забрать и поделить.md","x":690,"y":1922,"width":500,"height":446},
 		{"id":"4f70f1d6a1cc67f8","type":"text","text":"#❔ Обломки \\ тела - как связать с квестами главы?","x":563,"y":2380,"width":234,"height":96,"color":"1"},
