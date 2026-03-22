@@ -6,7 +6,7 @@
 		{"id":"491757017e739ecc","type":"file","file":"Story/World/Обрушенный мост.md","x":-1000,"y":-229,"width":389,"height":141},
 		{"id":"47ad430576de91f3","type":"file","file":"Story/World/Корабль на рифе.md","x":-2720,"y":-304,"width":307,"height":139},
 		{"id":"2648fd6201f4f6cb","type":"text","text":"Роскошный вид на побережье","x":-3338,"y":-503,"width":250,"height":60},
-		{"id":"2be1135a69b0788f","type":"text","text":"#❔ Что блокирует дорогу?","x":-2790,"y":-740,"width":250,"height":60},
+		{"id":"2be1135a69b0788f","type":"text","text":"#❓ Что блокирует дорогу?","x":-2790,"y":-740,"width":250,"height":60},
 		{"id":"7fff27675cfb8ace","type":"file","file":"Story/World/Грот под рифом.md","x":-2900,"y":-473,"width":300,"height":100},
 		{"id":"53a86c1eaea3eced","type":"file","file":"Story/World/Хижина отшельника.md","x":-2487,"y":-680,"width":400,"height":123},
 		{"id":"4cdc2eea1d33ef66","type":"file","file":"Story/World/Завал на дороге.md","x":-1567,"y":-396,"width":300,"height":109},

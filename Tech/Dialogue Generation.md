@@ -2,5 +2,5 @@
 
 Плюс все равно надо автоматизировать [[TTS]] для диалогов. Можно как-то совместить. Или это уже поверх…
 
-#❔ https://forum.worldofplayers.de/forum/threads/644695-G1-The-Gothic-NPC-script-generator-Plus%21 — что делает тула?
-#❔ https://worldofplayers.ru/threads/19101/ - или эта лучше?
+#❓  https://forum.worldofplayers.de/forum/threads/644695-G1-The-Gothic-NPC-script-generator-Plus%21 — что делает тула?
+#❓  https://worldofplayers.ru/threads/19101/ - или эта лучше?

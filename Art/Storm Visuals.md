@@ -5,13 +5,13 @@ ref: https://www.youtube.com/watch?v=-i8IMw5WeXc
 В `zCParticleFX` есть готовые пресеты для вставки, в частности `GROUNDFOG` подойдёт для рендера тумана вблизи бухты. А `HUMAN_WASHSELF2` и `WATERSPLASH` похожи на всплески воды о скалы. 
 
 GPT утверждает что можно и кастомные эффекты писать: https://chatgpt.com/g/g-p-69afd8e439ec81919687b9867968aa37-gothic-the-reef/c/69b72333-e600-8329-b657-dc5e3be80832
-#❔ Поможет ли тул https://wiki.worldofgothic.de/doku.php?id=effects_editor_for_gothic_2 ? 
+#❓  Поможет ли тул https://wiki.worldofgothic.de/doku.php?id=effects_editor_for_gothic_2 ? 
 
 По задумке игрок будет видеть волны в основном с высоты, а не вблизи. Поэтому важно показать общую картину реалистично. Нужны:
 - барашки на гребнях волн идущие к берегу
 - всплески пены от ударов о скалы
 
-#❔ А как это в Risen сделано? Можно ли взять оттуда?
+#✅  А как это в Risen сделано? Можно ли взять оттуда?
 - конвертер: http://www.bendlins.de/nico/risen/ - **risendds**
 
 ![[risen_foam_bursts.jpg]]
