@@ -17,13 +17,19 @@
 		{"id":"8f033596b3eebca0","type":"file","file":"Story/Quests/Жрать охота.md","x":179,"y":1040,"width":400,"height":320},
 		{"id":"924b3c70bc486275","type":"file","file":"Story/Quests/Путь из бухты.md","x":-171,"y":0,"width":738,"height":700},
 		{"id":"f715505a0140202b","type":"file","file":"Story/Quests/Сцена крушения.md","x":107,"y":2580,"width":540,"height":580},
-		{"id":"b285d1211ec52f73","type":"file","file":"Story/Сюжет.md","x":-2580,"y":-1960,"width":1240,"height":4480,"color":"#3e86f9"},
+		{"id":"b285d1211ec52f73","type":"file","file":"Story/Сюжет.md","x":-2580,"y":-1920,"width":980,"height":4440,"color":"#3e86f9"},
 		{"id":"64d478a5388e12af","type":"file","file":"Story/Quests/Забрать и поделить.md","x":-1040,"y":1139,"width":500,"height":446},
 		{"id":"54051b1726864467","type":"text","text":"**Дорога обрывается на обрушенном мосту**","x":-375,"y":799,"width":397,"height":50,"color":"2"},
 		{"id":"056131c9e9b1d546","type":"file","file":"Story/Quests/Через обрушенный мост.md","x":-477,"y":899,"width":600,"height":480},
-		{"id":"92e20ffd0c364f44","type":"text","text":"# Начало игры","x":73,"y":-760,"width":250,"height":60,"color":"6"},
 		{"id":"bb878b7d8e614104","type":"file","file":"Story/Quests/Охота на шершней.md","x":-600,"y":2540,"width":620,"height":420},
-		{"id":"deb7d5b0fbed7f38","type":"file","file":"Story/Quests/Долг перед Морем.md","x":-540,"y":3060,"width":560,"height":620,"color":"#8fc4e6"}
+		{"id":"deb7d5b0fbed7f38","type":"file","file":"Story/Quests/Долг перед Морем.md","x":-540,"y":3060,"width":560,"height":620,"color":"#8fc4e6"},
+		{"id":"92e20ffd0c364f44","type":"text","text":"# Начало игры","x":74,"y":-1200,"width":250,"height":60,"color":"6"},
+		{"id":"ce77946e0695ab0c","type":"file","file":"Интро.md","x":-1,"y":-1080,"width":400,"height":400},
+		{"id":"5f3990bd89a878db","type":"file","file":"Подбор команды.md","x":3,"y":-1700,"width":400,"height":400},
+		{"id":"5df76e3131c63327","type":"file","file":"Второй шанс Барона.md","x":0,"y":-2240,"width":400,"height":400},
+		{"id":"3fd5e3d5e5dfb1dd","type":"file","file":"Портовые слухи.md","x":-440,"y":-2240,"width":400,"height":400},
+		{"id":"e0659a72ddb2ca52","x":0,"y":-2720,"width":400,"height":400,"type":"file","file":"Крушение корабля.md"},
+		{"id":"7f27895dcf1a82ea","x":0,"y":-3160,"width":400,"height":400,"type":"file","file":"Тайная доставка артефакта.md"}
 	],
 	"edges":[
 		{"id":"d62d0fba87ad7e2b","fromNode":"8f033596b3eebca0","fromSide":"bottom","toNode":"cf0fbf47b03e839e","toSide":"top"},
@@ -46,7 +52,6 @@
 		{"id":"fd2eb8bf78237f68","fromNode":"7d87e9370ea6347d","fromSide":"bottom","toNode":"0a1bb8bf7407fab2","toSide":"top"},
 		{"id":"4fbe94f97573ca5e","fromNode":"056131c9e9b1d546","fromSide":"left","toNode":"64d478a5388e12af","toSide":"right"},
 		{"id":"e5f6fdd8ccb8b95b","fromNode":"056131c9e9b1d546","fromSide":"bottom","toNode":"cf0fbf47b03e839e","toSide":"top"},
-		{"id":"d1e4e7398bab8ee7","fromNode":"92e20ffd0c364f44","fromSide":"bottom","toNode":"9b7a7adbbd25e7b1","toSide":"top"},
 		{"id":"225a89215f4694d6","fromNode":"007cb34db5a99f7a","fromSide":"bottom","toNode":"bb878b7d8e614104","toSide":"top"},
 		{"id":"55416cb2012acf57","fromNode":"bb878b7d8e614104","fromSide":"bottom","toNode":"deb7d5b0fbed7f38","toSide":"top"}
 	]
