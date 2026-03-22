@@ -2,7 +2,7 @@
 	"nodes":[
 		{"id":"cf0fbf47b03e839e","type":"text","text":"**[[Канат]] завершает верёвочный мост**","x":153,"y":1480,"width":450,"height":60,"color":"4"},
 		{"id":"0a1bb8bf7407fab2","type":"file","file":"Story/Quests/Путь над пропастью.md","x":123,"y":1640,"width":509,"height":480},
-		{"id":"007cb34db5a99f7a","type":"text","text":"**Герои впервые видят корабль, но он выше чем они думали**","x":123,"y":2363,"width":510,"height":60,"color":"4"},
+		{"id":"007cb34db5a99f7a","type":"text","text":"**Герои впервые видят корабль, но он выше чем они думали**","x":123,"y":2363,"width":510,"height":60,"color":"3"},
 		{"id":"7fef9a2b7b6a16da","type":"text","text":"# Глава II: Место крушения","x":185,"y":2200,"width":385,"height":63,"color":"6"},
 		{"id":"ed7d61b3e806bd33","type":"file","file":"Story/Quests/Корабль на рифе.md","x":717,"y":2690,"width":483,"height":640},
 		{"id":"e34c229d161605a1","type":"text","text":"# Глава I: Дикая Бухта","x":49,"y":-120,"width":299,"height":50,"color":"6"},
@@ -10,7 +10,6 @@
 		{"id":"9b7a7adbbd25e7b1","type":"file","file":"Story/Quests/Долг перед Бароном.md","x":3,"y":-600,"width":390,"height":250,"color":"3"},
 		{"id":"a69187aac94cf6b5","type":"file","file":"Story/Quests/Артефакт на цепи.md","x":403,"y":3790,"width":660,"height":980},
 		{"id":"06329d6e35453970","type":"file","file":"Story/Quests/Пещерный спуск.md","x":1158,"y":3860,"width":443,"height":440},
-		{"id":"4578ef026f180396","type":"file","file":"Story/Quests/Ремонт лебёдки.md","x":-180,"y":4370,"width":451,"height":400},
 		{"id":"1271ac8811c8b1b0","type":"text","text":"# Глава III: Долг","x":573,"y":3600,"width":320,"height":60,"color":"6"},
 		{"id":"96966148cfdeba2d","type":"text","text":"**[[Канат]] прокладывает путь вверх на риф**","x":508,"y":3480,"width":450,"height":50,"color":"4"},
 		{"id":"7d87e9370ea6347d","type":"text","text":"**Дорога за мостом завалена**","x":179,"y":1560,"width":397,"height":50,"color":"2"},
@@ -28,8 +27,20 @@
 		{"id":"5f3990bd89a878db","type":"file","file":"Подбор команды.md","x":3,"y":-1700,"width":400,"height":400},
 		{"id":"5df76e3131c63327","type":"file","file":"Второй шанс Барона.md","x":0,"y":-2240,"width":400,"height":400},
 		{"id":"3fd5e3d5e5dfb1dd","type":"file","file":"Портовые слухи.md","x":-440,"y":-2240,"width":400,"height":400},
-		{"id":"e0659a72ddb2ca52","x":0,"y":-2720,"width":400,"height":400,"type":"file","file":"Крушение корабля.md"},
-		{"id":"7f27895dcf1a82ea","x":0,"y":-3160,"width":400,"height":400,"type":"file","file":"Тайная доставка артефакта.md"}
+		{"id":"e0659a72ddb2ca52","type":"file","file":"Крушение корабля.md","x":0,"y":-2720,"width":400,"height":400},
+		{"id":"7f27895dcf1a82ea","type":"file","file":"Тайная доставка артефакта.md","x":0,"y":-3160,"width":400,"height":400},
+		{"id":"4578ef026f180396","type":"file","file":"Story/Quests/Ремонт лебёдки.md","x":-120,"y":4280,"width":400,"height":530},
+		{"id":"0767f0fe24cc950e","type":"file","file":"Предать Барона.md","x":-40,"y":4920,"width":400,"height":340},
+		{"id":"db61559f108b5f9e","type":"file","file":"Долг перед Морем (цепь отпущена, Барон жив).md","x":280,"y":5366,"width":400,"height":594},
+		{"id":"b7041ea80e897389","x":-160,"y":5366,"width":400,"height":400,"type":"file","file":"Долг перед Морем (цепь отпущена, Канат жив).md"},
+		{"id":"3bb63c694b1137cb","x":-85,"y":5900,"width":250,"height":60,"color":"4","type":"text","text":"Концовка Каната"},
+		{"id":"2fd8fd9f648363da","x":1306,"y":6200,"width":250,"height":60,"color":"4","type":"text","text":"Концовка Барона"},
+		{"id":"f240292e85600f8d","type":"file","file":"Перевозка артефакта лодкой.md","x":1222,"y":5713,"width":419,"height":434},
+		{"id":"a025bf0df5b219d1","type":"file","file":"Месть за Каната.md","x":734,"y":5707,"width":386,"height":473},
+		{"id":"f94dd8aa96cc5ac9","type":"file","file":"Долг перед Бароном (цепь спущена).md","x":960,"y":5189,"width":417,"height":354},
+		{"id":"110568c8fc06e32a","x":660,"y":4987,"width":338,"height":53,"color":"3","type":"text","text":"**[[Барон]] сталкивает [[Канат|Каната]] со скалы**"},
+		{"id":"1b407a67667c453a","x":355,"y":6000,"width":250,"height":60,"color":"4","type":"text","text":"Концовка Боцмана"},
+		{"id":"e1503175c71b62b7","x":803,"y":6220,"width":250,"height":60,"color":"4","type":"text","text":"Концовка Отшельника"}
 	],
 	"edges":[
 		{"id":"d62d0fba87ad7e2b","fromNode":"8f033596b3eebca0","fromSide":"bottom","toNode":"cf0fbf47b03e839e","toSide":"top"},
@@ -53,6 +64,17 @@
 		{"id":"4fbe94f97573ca5e","fromNode":"056131c9e9b1d546","fromSide":"left","toNode":"64d478a5388e12af","toSide":"right"},
 		{"id":"e5f6fdd8ccb8b95b","fromNode":"056131c9e9b1d546","fromSide":"bottom","toNode":"cf0fbf47b03e839e","toSide":"top"},
 		{"id":"225a89215f4694d6","fromNode":"007cb34db5a99f7a","fromSide":"bottom","toNode":"bb878b7d8e614104","toSide":"top"},
-		{"id":"55416cb2012acf57","fromNode":"bb878b7d8e614104","fromSide":"bottom","toNode":"deb7d5b0fbed7f38","toSide":"top"}
+		{"id":"55416cb2012acf57","fromNode":"bb878b7d8e614104","fromSide":"bottom","toNode":"deb7d5b0fbed7f38","toSide":"top"},
+		{"id":"8faf100260617dc7","fromNode":"0767f0fe24cc950e","fromSide":"bottom","toNode":"b7041ea80e897389","toSide":"top"},
+		{"id":"a010bb72e63b899f","fromNode":"b7041ea80e897389","fromSide":"bottom","toNode":"3bb63c694b1137cb","toSide":"top"},
+		{"id":"6bad493415fc677e","fromNode":"db61559f108b5f9e","fromSide":"bottom","toNode":"1b407a67667c453a","toSide":"top"},
+		{"id":"0e88ee6925e5103a","fromNode":"a025bf0df5b219d1","fromSide":"bottom","toNode":"e1503175c71b62b7","toSide":"top"},
+		{"id":"deaddd71f9a792b7","fromNode":"f240292e85600f8d","fromSide":"bottom","toNode":"2fd8fd9f648363da","toSide":"top"},
+		{"id":"014fbacd66bd4161","fromNode":"f94dd8aa96cc5ac9","fromSide":"bottom","toNode":"a025bf0df5b219d1","toSide":"top"},
+		{"id":"a860152df9b8d7f3","fromNode":"f94dd8aa96cc5ac9","fromSide":"bottom","toNode":"f240292e85600f8d","toSide":"top"},
+		{"id":"6e12bb5ed8a00bef","fromNode":"a69187aac94cf6b5","fromSide":"bottom","toNode":"0767f0fe24cc950e","toSide":"top"},
+		{"id":"2dc9a24590c8b232","fromNode":"a69187aac94cf6b5","fromSide":"bottom","toNode":"110568c8fc06e32a","toSide":"top"},
+		{"id":"dcb3bd06e6a5243c","fromNode":"110568c8fc06e32a","fromSide":"bottom","toNode":"db61559f108b5f9e","toSide":"top"},
+		{"id":"cd351e32618f9709","fromNode":"110568c8fc06e32a","fromSide":"bottom","toNode":"f94dd8aa96cc5ac9","toSide":"top"}
 	]
 }
