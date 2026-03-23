@@ -10,7 +10,6 @@
 		{"id":"8f033596b3eebca0","type":"file","file":"Story/Quests/Жрать охота.md","x":179,"y":1040,"width":400,"height":320},
 		{"id":"924b3c70bc486275","type":"file","file":"Story/Quests/Путь из бухты.md","x":-171,"y":0,"width":738,"height":700},
 		{"id":"b285d1211ec52f73","type":"file","file":"Story/Сюжет.md","x":-2580,"y":-1920,"width":980,"height":4440,"color":"#3e86f9"},
-		{"id":"64d478a5388e12af","type":"file","file":"Story/Quests/Забрать и поделить.md","x":-1040,"y":1139,"width":500,"height":446},
 		{"id":"54051b1726864467","type":"text","text":"**Дорога обрывается на обрушенном мосту**","x":-375,"y":799,"width":397,"height":50,"color":"2"},
 		{"id":"056131c9e9b1d546","type":"file","file":"Story/Quests/Через обрушенный мост.md","x":-477,"y":899,"width":600,"height":480},
 		{"id":"bb878b7d8e614104","type":"file","file":"Story/Quests/Охота на шершней.md","x":-600,"y":2540,"width":680,"height":420},
@@ -43,7 +42,8 @@
 		{"id":"007cb34db5a99f7a","type":"text","text":"**Герои впервые видят корабль, но он выше чем они думали**","x":124,"y":2300,"width":510,"height":60,"color":"3"},
 		{"id":"e34c229d161605a1","type":"text","text":"# Глава I: Дикая Бухта","x":3,"y":-120,"width":389,"height":50,"color":"6"},
 		{"id":"ed7d61b3e806bd33","type":"file","file":"Story/Quests/Корабль на рифе.md","x":136,"y":2540,"width":483,"height":640},
-		{"id":"f715505a0140202b","type":"file","file":"Story/Quests/Сцена крушения.md","x":688,"y":2600,"width":472,"height":720}
+		{"id":"8cef85095b15c879","x":-1140,"y":1129,"width":523,"height":463,"type":"file","file":"Забрать и поделить (первые намёки).md"},
+		{"id":"f715505a0140202b","type":"file","file":"Story/Quests/Сцена крушения.md","x":-1220,"y":2500,"width":472,"height":720}
 	],
 	"edges":[
 		{"id":"d62d0fba87ad7e2b","fromNode":"8f033596b3eebca0","fromSide":"bottom","toNode":"cf0fbf47b03e839e","toSide":"top"},
@@ -64,7 +64,6 @@
 		{"id":"c127cff0f70d2219","fromNode":"9b7a7adbbd25e7b1","fromSide":"bottom","toNode":"883e3cf113229d51","toSide":"top"},
 		{"id":"368bf14c1998af43","fromNode":"cf0fbf47b03e839e","fromSide":"bottom","toNode":"7d87e9370ea6347d","toSide":"top"},
 		{"id":"fd2eb8bf78237f68","fromNode":"7d87e9370ea6347d","fromSide":"bottom","toNode":"0a1bb8bf7407fab2","toSide":"top"},
-		{"id":"4fbe94f97573ca5e","fromNode":"056131c9e9b1d546","fromSide":"left","toNode":"64d478a5388e12af","toSide":"right"},
 		{"id":"e5f6fdd8ccb8b95b","fromNode":"056131c9e9b1d546","fromSide":"bottom","toNode":"cf0fbf47b03e839e","toSide":"top"},
 		{"id":"225a89215f4694d6","fromNode":"007cb34db5a99f7a","fromSide":"bottom","toNode":"bb878b7d8e614104","toSide":"top"},
 		{"id":"55416cb2012acf57","fromNode":"bb878b7d8e614104","fromSide":"bottom","toNode":"deb7d5b0fbed7f38","toSide":"top"},
@@ -78,6 +77,7 @@
 		{"id":"6e12bb5ed8a00bef","fromNode":"a69187aac94cf6b5","fromSide":"bottom","toNode":"0767f0fe24cc950e","toSide":"top"},
 		{"id":"2dc9a24590c8b232","fromNode":"a69187aac94cf6b5","fromSide":"bottom","toNode":"110568c8fc06e32a","toSide":"top"},
 		{"id":"dcb3bd06e6a5243c","fromNode":"110568c8fc06e32a","fromSide":"bottom","toNode":"db61559f108b5f9e","toSide":"top"},
-		{"id":"cd351e32618f9709","fromNode":"110568c8fc06e32a","fromSide":"bottom","toNode":"f94dd8aa96cc5ac9","toSide":"top"}
+		{"id":"cd351e32618f9709","fromNode":"110568c8fc06e32a","fromSide":"bottom","toNode":"f94dd8aa96cc5ac9","toSide":"top"},
+		{"id":"0de93ad79f565187","fromNode":"056131c9e9b1d546","fromSide":"left","toNode":"8cef85095b15c879","toSide":"right"}
 	]
 }
