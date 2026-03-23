@@ -4,18 +4,6 @@
 		{"id":"f62c86470c99fc42","type":"group","x":-1520,"y":-5840,"width":3840,"height":3480,"label":"Пролог","background":"Terrain refs/2026-03-10 205130.jpg"},
 		{"id":"05dfc2db432a17fb","type":"group","x":-1120,"y":5760,"width":3741,"height":3461,"label":"Глава III","background":"Terrain refs/2026-03-10 20_49_35.jpg"},
 		{"id":"04ffb4e11892d12e","type":"group","x":-1280,"y":2720,"width":3901,"height":2855,"label":"Глава II","background":"Terrain refs/2026-03-10 20_57_37.jpg"},
-		{"id":"f240292e85600f8d","type":"file","file":"Долг перед Бароном (перевозка артефакта лодкой).md","x":1771,"y":8492,"width":419,"height":434},
-		{"id":"b7041ea80e897389","type":"file","file":"Долг перед Морем (цепь отпущена, Канат жив).md","x":339,"y":8392,"width":400,"height":434},
-		{"id":"a025bf0df5b219d1","type":"file","file":"Долг перед Морем (месть за Каната).md","x":1283,"y":8486,"width":386,"height":473},
-		{"id":"3bb63c694b1137cb","type":"text","text":"Концовка Каната","x":414,"y":8926,"width":250,"height":60,"color":"4"},
-		{"id":"2fd8fd9f648363da","type":"text","text":"Концовка Барона","x":1855,"y":8979,"width":250,"height":60,"color":"4"},
-		{"id":"1b407a67667c453a","type":"text","text":"Концовка Боцмана","x":924,"y":8999,"width":250,"height":60,"color":"4"},
-		{"id":"e1503175c71b62b7","type":"text","text":"Концовка Отшельника","x":1352,"y":8999,"width":250,"height":60,"color":"4"},
-		{"id":"7f27895dcf1a82ea","type":"file","file":"Тайная доставка артефакта.md","x":40,"y":-5480,"width":540,"height":460},
-		{"id":"7b6dcb641a0e26c0","type":"file","file":"Работа для матросов.md","x":110,"y":-4880,"width":400,"height":410},
-		{"id":"e0659a72ddb2ca52","type":"file","file":"Крушение корабля.md","x":310,"y":-4320,"width":560,"height":440},
-		{"id":"3fd5e3d5e5dfb1dd","type":"file","file":"Портовые слухи.md","x":-120,"y":-4140,"width":400,"height":300},
-		{"id":"5df76e3131c63327","type":"file","file":"Второй шанс Барона.md","x":220,"y":-3760,"width":539,"height":480},
 		{"id":"7fef9a2b7b6a16da","type":"text","text":"# Глава II: Место крушения","x":863,"y":2763,"width":415,"height":60,"color":"6"},
 		{"id":"bac7c9006c614002","type":"file","file":"Долг перед Морем (страх отшельника).md","x":263,"y":3272,"width":420,"height":450},
 		{"id":"dff2453c0e191972","type":"text","text":"**[[Боцман]] находит отшельника**","x":337,"y":3135,"width":272,"height":60,"color":"4"},
@@ -43,7 +31,6 @@
 		{"id":"6cad7731ba874628","type":"file","file":"Путь из бухты (путь наверх).md","x":265,"y":623,"width":500,"height":360},
 		{"id":"06329d6e35453970","type":"file","file":"Story/Quests/Пещерный спуск.md","x":1435,"y":6576,"width":443,"height":440},
 		{"id":"a69187aac94cf6b5","type":"file","file":"Story/Quests/Артефакт на цепи.md","x":852,"y":6496,"width":490,"height":1100},
-		{"id":"17788dbd044e885c","type":"text","text":"#❓ Как обработать кейс, когда герой просто возвращается к лодке и пытается уплыть назад? \n- можно запретить спуск по лестнице назад","x":457,"y":6676,"width":352,"height":177,"color":"1"},
 		{"id":"4578ef026f180396","type":"file","file":"Story/Quests/Ремонт лебёдки.md","x":337,"y":6876,"width":400,"height":660},
 		{"id":"2e615a8a57dff149","type":"file","file":"Путь из бухты (диалог с Бароном).md","x":481,"y":-200,"width":479,"height":602},
 		{"id":"eea1a28680aee0d8","type":"file","file":"Путь из бухты (диалог с Канатом).md","x":-13,"y":-49,"width":457,"height":300},
@@ -58,7 +45,20 @@
 		{"id":"883e3cf113229d51","type":"text","text":"**[[Боцман]] освобождён из камеры и герои направляются на лодке к месту крушения** ","x":261,"y":-1160,"width":479,"height":80,"color":"4"},
 		{"id":"ce77946e0695ab0c","type":"file","file":"Интро.md","x":280,"y":-1720,"width":441,"height":480},
 		{"id":"92e20ffd0c364f44","type":"text","text":"# Начало игры","x":376,"y":-1960,"width":250,"height":60,"color":"6"},
-		{"id":"5f3990bd89a878db","type":"file","file":"Подбор команды.md","x":139,"y":-3200,"width":561,"height":780}
+		{"id":"5f3990bd89a878db","type":"file","file":"Подбор команды.md","x":139,"y":-3200,"width":561,"height":780},
+		{"id":"5df76e3131c63327","type":"file","file":"Второй шанс Барона.md","x":220,"y":-3760,"width":539,"height":480},
+		{"id":"e0659a72ddb2ca52","type":"file","file":"Крушение корабля.md","x":310,"y":-4320,"width":560,"height":440},
+		{"id":"3fd5e3d5e5dfb1dd","type":"file","file":"Портовые слухи.md","x":-120,"y":-4140,"width":400,"height":300},
+		{"id":"7b6dcb641a0e26c0","type":"file","file":"Работа для матросов.md","x":110,"y":-4880,"width":400,"height":410},
+		{"id":"7f27895dcf1a82ea","type":"file","file":"Тайная доставка артефакта.md","x":40,"y":-5480,"width":540,"height":460},
+		{"id":"b7041ea80e897389","type":"file","file":"Долг перед Морем (цепь отпущена, Канат жив).md","x":339,"y":8392,"width":400,"height":434},
+		{"id":"f240292e85600f8d","type":"file","file":"Долг перед Бароном (перевозка артефакта лодкой).md","x":1771,"y":8492,"width":419,"height":434},
+		{"id":"a025bf0df5b219d1","type":"file","file":"Долг перед Морем (месть за Каната).md","x":1283,"y":8486,"width":386,"height":473},
+		{"id":"3bb63c694b1137cb","type":"text","text":"Концовка Каната","x":414,"y":8926,"width":250,"height":60,"color":"4"},
+		{"id":"2fd8fd9f648363da","type":"text","text":"Концовка Барона","x":1855,"y":8979,"width":250,"height":60,"color":"4"},
+		{"id":"1b407a67667c453a","type":"text","text":"Концовка Боцмана","x":924,"y":8999,"width":250,"height":60,"color":"4"},
+		{"id":"e1503175c71b62b7","type":"text","text":"Концовка Отшельника","x":1352,"y":8999,"width":250,"height":60,"color":"4"},
+		{"id":"67c55e3d4783eaff","x":223,"y":-5680,"width":175,"height":50,"color":"4","type":"text","text":"# Пролог"}
 	],
 	"edges":[
 		{"id":"d62d0fba87ad7e2b","fromNode":"8f033596b3eebca0","fromSide":"bottom","toNode":"cf0fbf47b03e839e","toSide":"top"},
@@ -112,6 +112,7 @@
 		{"id":"1588146bf278f438","fromNode":"7fef9a2b7b6a16da","fromSide":"bottom","toNode":"ed7d61b3e806bd33","toSide":"top"},
 		{"id":"38c3c3f07454c58a","fromNode":"7fef9a2b7b6a16da","fromSide":"bottom","toNode":"dff2453c0e191972","toSide":"top"},
 		{"id":"f26ce5b8c5a4fcf4","fromNode":"007cb34db5a99f7a","fromSide":"bottom","toNode":"7fef9a2b7b6a16da","toSide":"top"},
-		{"id":"4de104f1893abcea","fromNode":"0a1bb8bf7407fab2","fromSide":"bottom","toNode":"007cb34db5a99f7a","toSide":"top"}
+		{"id":"4de104f1893abcea","fromNode":"0a1bb8bf7407fab2","fromSide":"bottom","toNode":"007cb34db5a99f7a","toSide":"top"},
+		{"id":"23457f31117422a6","fromNode":"67c55e3d4783eaff","fromSide":"bottom","toNode":"7f27895dcf1a82ea","toSide":"top"}
 	]
 }
