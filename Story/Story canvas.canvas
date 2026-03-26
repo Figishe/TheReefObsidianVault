@@ -67,7 +67,7 @@
 		{"id":"808279742dbc4e50","type":"file","file":"Story/Quests/Забрать и поделить (происходит чертовщина).md","x":-497,"y":5682,"width":415,"height":358},
 		{"id":"0a8e6ab98acf07c1","type":"file","file":"Story/Quests/Корабль на рифе (комментарии Барона).md","x":1440,"y":5233,"width":400,"height":447},
 		{"id":"00233bc0619cfe05","type":"text","text":"### Фолиант больше не у игрока","x":1465,"y":5729,"width":350,"height":50,"color":"1"},
-		{"id":"02ebc0f17a42e677","type":"file","file":"Story/Quests/Корабль на рифе (мотивация для Каната).md","x":954,"y":5754,"width":400,"height":357},
+		{"id":"02ebc0f17a42e677","type":"file","file":"Story/Quests/Корабль на рифе (мотивация для Каната).md","x":954,"y":5754,"width":400,"height":466},
 		{"id":"96966148cfdeba2d","type":"text","text":"### [[Канат]] прокладывает путь вверх на риф","x":904,"y":6480,"width":500,"height":50,"color":"4"},
 		{"id":"1271ac8811c8b1b0","type":"text","text":"# Глава III: Долг","x":994,"y":6600,"width":320,"height":60,"color":"6"}
 	],
