@@ -116,4 +116,4 @@ for mat in materials:
         print("! Unknown:", mat)
 ```
 
-
+Иногда вылезает проблема с дубликатами материалов, методом тыка получилось починить на основе этих советов: https://gemini.google.com/u/2/app/21f1a5157a76b81a?pli=1
