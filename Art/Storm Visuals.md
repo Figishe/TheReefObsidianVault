@@ -18,3 +18,8 @@ GPT утверждает что можно и кастомные эффекты 
 
 - Прибой из пены в Risen движением текстуры туда-сюда, в Gothic аналогично можно ту же текстуру двигать через zcMover
 - Для удара волны о камни анимации нет — это эффект с частицами. Эффекты можно добавлять, делается по аналогии с PFX.d, и далее в Spacer на вкладке special vobs (иконка ноги). Близкие по вижуалу — `SOAPFOAM`, `PFX_WATERSPLASH`.
+
+
+Новый VFX брызг: `WAVE_FOAM_IMPACT_2`
+Новая текстура моря: `RfOdSeaStormy`
+Эффект прибоя: `zCMover` + 2 keyframes + `RF_SEASHORE_FOAM_2.3DS`+ move speed 0.1, curve, `SEG_SLOW_START_END`
