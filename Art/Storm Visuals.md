@@ -25,4 +25,20 @@ GPT утверждает что можно и кастомные эффекты 
 - Сама поверхность воды эффективнее будет смотреться более тёмной, текстура грозового неба из оригинала идеальна. Надо ее материал превратить в воду. 
 - Нужны красивые ассеты мокрых острых рифов. 
 
-Также можно попробовать собрать blendshape анимацию morph mesh. В Maya делается через Deform > Blend Shape на наборе копий меша. Каждый меш представляет одну из вариаций shape. Далее можно настраивать параметры в Windows > Animation Editors > Shape Editor и устанавливать keyframes.
+## Blendshape Waves
+
+Также можно попробовать собрать blendshape анимацию morph mesh. В Maya делается через Deform > Blend Shape на наборе копий меша. Каждый меш представляет одну из вариаций shape. Далее можно настраивать параметры в Windows > Animation Editors > Shape Editor и устанавливать keyframes. 
+
+Пример `.MMS` скрипта который работает и зацикливает анимацию лука:
+```
+morphMesh ("Itrw_Bow_War_04_LOOP")
+{
+	morphRef ("ITRW_BOW_WAR_04_LOOP.ASC")
+	morphAni ("S_NORMAL" 1 0.1 -1 0.1 L "ITRW_BOW_WAR_04_LOOP_SHOOT.ASC" 1 40 SPD:25)
+}
+```
+
+Синтаксис:
+`morphAni ("ANIM_NAME" Layer BlendIn Hold BlendOut Flags "FILE.ASC" FRAME_START FRAME_END FPS)`
+
+В готике анимация компилируется при указании `.MMS` файла в visual к zCVobAnimate.
