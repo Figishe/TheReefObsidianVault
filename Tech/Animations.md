@@ -3,6 +3,8 @@
 
 В Maya делается через Deform > Blend Shape на наборе копий меша. Каждый меш представляет одну из вариаций shape. Далее можно настраивать параметры в Windows > Animation Editors > Shape Editor и устанавливать keyframes. 
 
+Из maya можно экспортировать как FBX (ver. 2014/2015 binary - blender 2.7 такую поддерживает).
+
 В Gothic такая анимация собирается из `.ASC` (Blender export: `Kerrax ASCII Model`) + `.MMS` описания.
 
 Пример `.MMS` скрипта который работает и зацикливает анимацию лука:
