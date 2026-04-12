@@ -3,6 +3,8 @@
 
 В Maya делается через Deform > Blend Shape на наборе копий меша. Каждый меш представляет одну из вариаций shape. Далее можно настраивать параметры в Windows > Animation Editors > Shape Editor и устанавливать keyframes. 
 
+В Gothic такая анимация собирается из `.ASC` (Blender export: `Kerrax ASCII Model`) + `.MMS` описания.
+
 Пример `.MMS` скрипта который работает и зацикливает анимацию лука:
 ```
 morphMesh ("Itrw_Bow_War_04_LOOP")
