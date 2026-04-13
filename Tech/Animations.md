@@ -47,3 +47,4 @@ morphMesh ("Itrw_Bow_War_04_LOOP")
 ## Spacer
 
 В готике анимация компилируется при указании `.MMS` файла в visual к `zCVobAnimate`.
+Почему-то после экспорта оси корёжит и они на 90 градусов повернуты, вот заклинание поворота для trafoOSToWSRot: `99fd693f949acebee0e1293d304233bdf4dc683b98c07f3fc27acebef33a6abf9e1e6cbc`
