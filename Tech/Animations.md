@@ -1,11 +1,36 @@
 
 # Blendshape / Morph mesh
 
+В Gothic такая анимация собирается из `.ASC` (Blender export: `Kerrax ASCII Model`) + `.MMS` описания.
+
+## Maya
+
 В Maya делается через Deform > Blend Shape на наборе копий меша. Каждый меш представляет одну из вариаций shape. Далее можно настраивать параметры в Windows > Animation Editors > Shape Editor и устанавливать keyframes. 
 
-Из maya можно экспортировать как FBX (ver. 2014/2015 binary - blender 2.7 такую поддерживает).
+Из maya можно экспортировать как FBX. Параметры:
+- **Bake Animation**
+- **Resample All**
+- Deformed Models
+- Skins
+- Blend Shapes
+- **ver. 2014/2015 binary** - blender 2.7 такую поддерживает
 
-В Gothic такая анимация собирается из `.ASC` (Blender export: `Kerrax ASCII Model`) + `.MMS` описания.
+## Blender
+
+В Blender импортируется fbx. В структуре нужно соблюсти нэйминги и иерархию:
+- zm_Morph
+- zm_Morph
+- Key
+- Animation
+- zm_MorphAction
+
+![[zm_Morph_hier.png|400]]
+
+Далее анимация экспортируется в 2 этапа:
+- Model (с базовым именем `.ASC`)
+- Animation (с базовым именем `.ASC` + постфикс анимации)
+
+## MMS Script
 
 Пример `.MMS` скрипта который работает и зацикливает анимацию лука:
 ```
@@ -18,5 +43,7 @@ morphMesh ("Itrw_Bow_War_04_LOOP")
 
 Синтаксис:
 `morphAni ("ANIM_NAME" Layer BlendIn Hold BlendOut Flags "FILE.ASC" FRAME_START FRAME_END FPS)`
+
+## Spacer
 
 В готике анимация компилируется при указании `.MMS` файла в visual к `zCVobAnimate`.

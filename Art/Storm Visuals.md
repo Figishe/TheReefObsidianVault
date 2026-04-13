@@ -2,9 +2,9 @@
 ![[storm_ref.jpg]]
 ref: https://www.youtube.com/watch?v=-i8IMw5WeXc
 
-![[Pasted image 20260405221818.jpg]]
+![[storm_landscape.jpg]]
 
-![[Pasted image 20260406000117.png]]
+![[storm_landscape_stylized.png]]
 
 В `zCParticleFX` есть готовые пресеты для вставки, в частности `GROUNDFOG` подойдёт для рендера тумана вблизи бухты. А `HUMAN_WASHSELF2` и `WATERSPLASH` похожи на всплески воды о скалы. 
 
