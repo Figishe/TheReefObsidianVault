@@ -1,9 +1,9 @@
 {
 	"nodes":[
-		{"id":"05dfc2db432a17fb","type":"group","x":-960,"y":7440,"width":3900,"height":7020,"label":"Глава III","background":"Terrain refs/2026-03-10 20_49_35.jpg"},
-		{"id":"3f2a877fb1b19445","type":"group","x":-1520,"y":-2033,"width":3840,"height":4593,"label":"Глава I","background":"Terrain refs/2026-03-10 20_47_26.jpg"},
-		{"id":"04ffb4e11892d12e","type":"group","x":-1280,"y":2720,"width":3901,"height":4280,"label":"Глава II","background":"Terrain refs/2026-03-10 20_57_37.jpg"},
-		{"id":"f62c86470c99fc42","type":"group","x":-1520,"y":-5840,"width":3840,"height":3480,"label":"Пролог","background":"Terrain refs/2026-03-10 205130.jpg"},
+		{"id":"05dfc2db432a17fb","type":"group","x":-960,"y":7440,"width":3900,"height":7020,"label":"Глава III","background":"Art/Terrain refs/2026-03-10 20_49_35.jpg"},
+		{"id":"3f2a877fb1b19445","type":"group","x":-1520,"y":-2033,"width":3840,"height":4593,"label":"Глава I","background":"Art/Terrain refs/2026-03-10 20_47_26.jpg"},
+		{"id":"04ffb4e11892d12e","type":"group","x":-1280,"y":2720,"width":3901,"height":4280,"label":"Глава II","background":"Art/Terrain refs/2026-03-10 20_57_37.jpg"},
+		{"id":"f62c86470c99fc42","type":"group","x":-1520,"y":-5840,"width":3840,"height":3480,"label":"Пролог","background":"Art/Terrain refs/2026-03-10 205130.jpg"},
 		{"id":"e0659a72ddb2ca52","type":"file","file":"Story/Prologue/Крушение корабля.md","x":310,"y":-4320,"width":560,"height":440},
 		{"id":"3fd5e3d5e5dfb1dd","type":"file","file":"Story/Prologue/Портовые слухи.md","x":-120,"y":-4140,"width":400,"height":300},
 		{"id":"7b6dcb641a0e26c0","type":"file","file":"Story/Prologue/Работа для матросов.md","x":110,"y":-4880,"width":400,"height":410},
