@@ -12,7 +12,6 @@
 		{"id":"c4fcbfdb06bb2184","type":"text","text":"Польская локализация оригинальных скриптов","x":-415,"y":249,"width":250,"height":60},
 		{"id":"f498ab4b8bcc11fe","type":"text","text":"Урезать паузы в начале фраз ГГ\n","x":-412,"y":-620,"width":250,"height":60},
 		{"id":"8ee645a7d3114bc9","type":"text","text":"Записки пирата","x":-443,"y":-461,"width":250,"height":60},
-		{"id":"76fb457e2cfe8163","type":"text","text":"Фикс убегания вперед для GuidePC","x":-40,"y":-340,"width":250,"height":60,"color":"3"},
 		{"id":"fbe823c2aae3311d","type":"text","text":"Комментарии о дохлых рыбах","x":440,"y":-480,"width":250,"height":60},
 		{"id":"e56605d7dc2e92cd","type":"text","text":"Стрельба из арбалета вместо мили","x":860,"y":-650,"width":250,"height":60},
 		{"id":"47c4a038a9da9368","type":"text","text":"Поведение FollowBaron для Rigger (чтобы из бухты шел за ним а не вел героя)","x":804,"y":-562,"width":306,"height":112},
@@ -20,12 +19,14 @@
 		{"id":"560954bcf3987760","type":"text","text":"Ветка с поиском досок в бухте","x":-40,"y":-409,"width":250,"height":60},
 		{"id":"45803a03035cdf87","type":"text","text":"Отключение барьера","x":440,"y":-620,"width":250,"height":60},
 		{"id":"96f6662a0dfaeccc","type":"text","text":"сломанные материалы в zen","x":-40,"y":-620,"width":250,"height":60,"color":"1"},
-		{"id":"7db334dfd6c67fcc","x":-403,"y":-369,"width":250,"height":60,"color":"1","type":"text","text":"Барон попадает стрелами в firewaran trigger"},
 		{"id":"04ce1dba35f84a6d","x":-403,"y":-536,"width":250,"height":60,"type":"text","text":"Тайминги фразы каната про дохлых рыб"},
-		{"id":"386e79da87267321","x":0,"y":-180,"width":250,"height":100,"color":"1","type":"text","text":"Застревание героя если сложно подбежать к телу зверя"},
 		{"id":"5e48f3ef4848fc87","type":"text","text":"Выманивание мракориса","x":440,"y":-390,"width":250,"height":60},
 		{"id":"f9052b7f081a0f28","type":"text","text":"Бесконечная отмычка","x":440,"y":-310,"width":250,"height":60},
-		{"id":"8c3b1e210fbeb6ac","type":"text","text":"Комментарии о найденной одежде","x":160,"y":-521,"width":250,"height":60}
+		{"id":"8c3b1e210fbeb6ac","type":"text","text":"Комментарии о найденной одежде","x":160,"y":-521,"width":250,"height":60},
+		{"id":"7db334dfd6c67fcc","x":35,"y":-50,"width":250,"height":60,"color":"1","type":"text","text":"Барон попадает стрелами в триггеры"},
+		{"id":"386e79da87267321","x":440,"y":-230,"width":250,"height":100,"color":"1","type":"text","text":"Застревание героя если сложно подбежать к телу зверя"},
+		{"id":"76fb457e2cfe8163","type":"text","text":"Фикс убегания вперед для GuidePC","x":440,"y":-110,"width":250,"height":60,"color":"3"},
+		{"id":"27f8e356b86d6e5c","x":-384,"y":-379,"width":250,"height":69,"color":"1","type":"text","text":"Падение Каната с моста"}
 	],
 	"edges":[]
 }
