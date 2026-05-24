@@ -28,7 +28,9 @@
 		{"id":"9c35c0577f2d2674","x":35,"y":50,"width":250,"height":60,"type":"text","text":"Мясо с охоты"},
 		{"id":"27f8e356b86d6e5c","x":35,"y":-299,"width":250,"height":69,"color":"1","type":"text","text":"Падение Каната с моста"},
 		{"id":"04ce1dba35f84a6d","x":-134,"y":-521,"width":250,"height":60,"type":"text","text":"Тайминги фразы каната про дохлых рыб"},
-		{"id":"c4fcbfdb06bb2184","type":"text","text":"Польская локализация оригинальных скриптов","x":-509,"y":280,"width":250,"height":60}
+		{"id":"c4fcbfdb06bb2184","type":"text","text":"Польская локализация оригинальных скриптов","x":-509,"y":280,"width":250,"height":60},
+		{"id":"5645d72bb6ae8253","x":-463,"y":-378,"width":250,"height":60,"color":"1","type":"text","text":"braindead после butcher end"},
+		{"id":"fb21f3ab01266cc8","x":-441,"y":110,"width":250,"height":54,"type":"text","text":"Опасные уступы на мысу"}
 	],
 	"edges":[]
 }
