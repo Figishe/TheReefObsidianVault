@@ -10,7 +10,7 @@
 		{"id":"acf4f25826ce0082","type":"file","file":"Story/World/Мыс.md","x":-934,"y":40,"width":323,"height":181},
 		{"id":"d2c09768d86815a7","type":"file","file":"Story/World/Лес.md","x":-805,"y":-580,"width":400,"height":157},
 		{"id":"da908f8f6a38c6c5","type":"file","file":"Story/World/Бухта.md","x":-260,"y":20,"width":420,"height":260},
-		{"id":"dad031c6c6d78011","type":"file","file":"Story/World/Придорожная лачуга.md","x":-280,"y":-433,"width":374,"height":167},
+		{"id":"dad031c6c6d78011","type":"file","file":"Story/World/Придорожный сарай.md","x":-280,"y":-433,"width":374,"height":167},
 		{"id":"61d4da2dfcadd871","type":"file","file":"Story/World/Оползень.md","x":160,"y":-423,"width":380,"height":146},
 		{"id":"5828701a16e28ea5","x":-227,"y":-217,"width":321,"height":160,"type":"text","text":"# Скала над бухтой\nВершина мыса над начальной бухтой. В скалах есть пещера, населенная гоблинами.\n"},
 		{"id":"5e52a4e418f233f9","x":-1792,"y":-643,"width":368,"height":170,"type":"file","file":"Старый форт.md"},
