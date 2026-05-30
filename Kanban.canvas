@@ -34,7 +34,8 @@
 		{"id":"5645d72bb6ae8253","type":"text","text":"braindead после butcher end","x":885,"y":-210,"width":250,"height":60,"color":"1"},
 		{"id":"fb21f3ab01266cc8","type":"text","text":"Опасные уступы на мысу","x":510,"y":246,"width":250,"height":54},
 		{"id":"5a2a8fe6d0fff384","x":-404,"y":-208,"width":250,"height":60,"type":"text","text":"Веревочная лестница"},
-		{"id":"8a7c3d54ae0c41ec","x":-426,"y":-348,"width":250,"height":60,"type":"text","text":"скамейки для чилла"}
+		{"id":"8a7c3d54ae0c41ec","x":-426,"y":-348,"width":250,"height":60,"type":"text","text":"скамейки для чилла"},
+		{"id":"aa2a18d8f699d67f","x":-360,"y":107,"width":250,"height":60,"type":"text","text":"Корабль"}
 	],
 	"edges":[]
 }
