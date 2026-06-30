@@ -1,4 +1,6 @@
 
+Story checkpoints and the contract for mission-local debug functions are documented in [[Story Debug API]].
+
 Enabling `PrintDebugNpc` logs:
 - `toggle debug`
 - `set debugfocus` when NPC focused
