@@ -70,8 +70,8 @@ MIS_Debug_Finish_<Mission>()
 Допустимы scenario-specific варианты полного завершения:
 
 ```text
-MIS_Debug_Finish_DestroyedBridge_Barn()
-MIS_Debug_Finish_DestroyedBridge_Grotto()
+MIS_Debug_Apply_DestroyedBridge_BarnPlanks()
+MIS_Debug_Apply_DestroyedBridge_GrottoPlanks()
 ```
 
 Основная `MIS_Debug_Finish_DestroyedBridge()` выбирает канонический вариант. Префикс `Finish` не используется для промежуточных стадий вроде `BridgeReached` или `WreckReached`.
