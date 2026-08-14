@@ -2,6 +2,7 @@
 Refs:
 - https://www.365.tours/activities/595
 - https://www.cgtrader.com/free-3d-models/watercraft/historic-watercraft/pirate-brigantine-the-fearsome-seafaring-raider
+- https://www.shipmodeling.ru/phpbb/viewtopic.php?t=7477&start=315
 
 ![[IMG_6228.jpeg]]
 
