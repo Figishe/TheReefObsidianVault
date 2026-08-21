@@ -33,9 +33,8 @@
 | Ка  | Всё это не просто так.                                                      |     |
 |     |                                                                             |     |
 #☑️ аналог fool baron agree развилки но на страхе
-## agree
-
-## disagree
+agree
+disagree
 
 
 # fool_baron
