@@ -2,8 +2,8 @@
 	"nodes":[
 		{"id":"05dfc2db432a17fb","type":"group","x":-960,"y":7440,"width":3900,"height":7020,"label":"Глава III","background":"Art/Terrain refs/2026-03-10 20_49_35.jpg"},
 		{"id":"3f2a877fb1b19445","type":"group","x":-1520,"y":-2240,"width":3840,"height":4800,"label":"Глава I","background":"Art/Terrain refs/2026-03-10 20_47_26.jpg"},
-		{"id":"04ffb4e11892d12e","type":"group","x":-1280,"y":2720,"width":3901,"height":4280,"label":"Глава II","background":"Art/Terrain refs/2026-03-10 20_57_37.jpg"},
 		{"id":"f62c86470c99fc42","type":"group","x":-1520,"y":-6880,"width":3840,"height":4520,"label":"Пролог","background":"Art/Terrain refs/2026-03-10 205130.jpg"},
+		{"id":"04ffb4e11892d12e","type":"group","x":-1280,"y":2720,"width":3901,"height":4280,"label":"Глава II","background":"Art/Terrain refs/2026-03-10 20_57_37.jpg"},
 		{"id":"8fa9922ab1782909","type":"text","text":"### Цепь сброшена","x":1322,"y":12987,"width":250,"height":60,"color":"4"},
 		{"id":"e1503175c71b62b7","type":"text","text":"**Концовка Отшельника**","x":1795,"y":13997,"width":250,"height":60,"color":"4"},
 		{"id":"f240292e85600f8d","type":"file","file":"Story/Quests/Долг перед Бароном (перевозка артефакта лодкой).md","x":2211,"y":13381,"width":419,"height":433},
@@ -15,8 +15,7 @@
 		{"id":"5863647e71bfec7d","type":"text","text":"**Концовка алчного Каната**","x":-86,"y":12161,"width":265,"height":60,"color":"4"},
 		{"id":"3bb63c694b1137cb","type":"text","text":"**Альтруистичная концовка Каната**","x":715,"y":12185,"width":285,"height":60,"color":"4"},
 		{"id":"110568c8fc06e32a","type":"text","text":"### [[Барон]] сталкивает [[Канат|Каната]] со скалы","x":1572,"y":12877,"width":423,"height":53,"color":"3"},
-		{"id":"3503ddaaca04b664","type":"file","file":"Story/Quests/Ремонт лебёдки (корабельный дёготь).md","x":1518,"y":11661,"width":400,"height":400},
-		{"id":"bf37e35c5286bcf2","type":"file","file":"Story/Quests/Ремонт лебёдки (слизь ползунов).md","x":1146,"y":11734,"width":334,"height":254},
+		{"id":"3503ddaaca04b664","type":"file","file":"Story/Quests/Ремонт лебёдки (корабельный трюм).md","x":1518,"y":11661,"width":400,"height":327},
 		{"id":"d320dd786e559242","type":"file","file":"Story/Quests/Ремонт лебёдки (жир кротокрыса).md","x":1959,"y":11721,"width":381,"height":280},
 		{"id":"3f4fcec037b62b0f","type":"file","file":"Story/Quests/Ремонт лебёдки (механизм смазан).md","x":1594,"y":12245,"width":418,"height":253},
 		{"id":"8c88001b8fc3578a","type":"file","file":"Story/Quests/Артефакт на цепи (смерть Каната).md","x":1545,"y":12541,"width":477,"height":280},
@@ -104,7 +103,8 @@
 		{"id":"e3120cc22162dfd5","type":"file","file":"Story/Quests/Забрать и поделить.md","x":-3590,"y":1940,"width":460,"height":603,"color":"2"},
 		{"id":"9b7a7adbbd25e7b1","type":"file","file":"Story/Quests/Долг перед Бароном.md","x":-2570,"y":1940,"width":480,"height":603,"color":"4"},
 		{"id":"6cad7731ba874628","type":"file","file":"Story/Quests/Путь из бухты (путь наверх).md","x":265,"y":623,"width":500,"height":360},
-		{"id":"007cb34db5a99f7a","type":"text","text":"### Горная тропа выводит к сцене крушения","x":947,"y":2402,"width":511,"height":80,"color":"4"}
+		{"id":"007cb34db5a99f7a","type":"text","text":"### Горная тропа выводит к сцене крушения","x":947,"y":2402,"width":511,"height":80,"color":"4"},
+		{"id":"bf37e35c5286bcf2","type":"file","file":"Story/Quests/Ремонт лебёдки (слизь ползунов).md","x":1120,"y":11721,"width":360,"height":286}
 	],
 	"edges":[
 		{"id":"d62d0fba87ad7e2b","fromNode":"8f033596b3eebca0","fromSide":"bottom","toNode":"cf0fbf47b03e839e","toSide":"top"},
