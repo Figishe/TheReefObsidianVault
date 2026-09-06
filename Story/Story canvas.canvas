@@ -118,7 +118,7 @@
 		{"id":"cd13cc19512ca541","x":2159,"y":3436,"width":250,"height":60,"color":"1","type":"text","text":"## Нападение"},
 		{"id":"6bc0da5064a53268","x":1845,"y":3436,"width":250,"height":60,"color":"5","type":"text","text":"## Выжидание"},
 		{"id":"9eae021b157f3283","x":2205,"y":3640,"width":408,"height":239,"type":"file","file":"Конкуренты (засада).md"},
-		{"id":"7a11fb69557e1a08","x":1895,"y":4000,"width":400,"height":400,"type":"file","file":"Конкуренты (переговоры в лагере).md"}
+		{"id":"7a11fb69557e1a08","x":1912,"y":4000,"width":495,"height":521,"type":"file","file":"Конкуренты (переговоры в лагере).md"}
 	],
 	"edges":[
 		{"id":"d62d0fba87ad7e2b","fromNode":"8f033596b3eebca0","fromSide":"bottom","toNode":"cf0fbf47b03e839e","toSide":"top"},
