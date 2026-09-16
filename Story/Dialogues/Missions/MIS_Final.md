@@ -708,8 +708,6 @@
 | Ка! | Не отправят тебя в долину рудников, не боись!                        |     |
 |     | *старт катсцены (MIS_Final_StartCutscene)*                           |     |
 
-
-## success_what_next
 # winch
 
 ## needs_repair
