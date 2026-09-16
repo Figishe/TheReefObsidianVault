@@ -174,7 +174,7 @@ disagree
 | Ка  | Но пока что обстоятельства не в мою пользу.                   | 4   |
 | Ка; | Но ничего, я ещё получу свою долю!                            | 5   |
 
-# assassination
+# assassination_proposal
 
 ## proposal_fear
 
