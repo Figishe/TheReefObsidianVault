@@ -3,4 +3,5 @@
 #☑️ расставить antistuck out of bounds домены для pc / npc
 #☑️ проходка по озвучке мира
 #☑️ все равно остались щели правее от тропы в лес
+#☑️ Отправить баг-репорт авторам Gothic Steam Workshop Launcher: `[OVERRIDES]` не применяются у TheReef с `--modinilanguages` (предполагаемая причина — обработчик читает только одиночный `modini`). Дальность временно исправлена в скриптах. Подробности и диагностика: [чат «Проверить VobFarClip в Steam-билде»](codex://threads/01a196ae-e742-7c01-93b1-6d1b5923b606). Репорт: https://steamcommunity.com/workshop/discussions/?appid=65540
 	
