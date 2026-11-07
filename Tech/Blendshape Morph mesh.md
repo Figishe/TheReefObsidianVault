@@ -1,6 +1,4 @@
 
-# Blendshape / Morph mesh
-
 В Gothic такая анимация собирается из `.ASC` (Blender export: `Kerrax ASCII Model`) + `.MMS` описания.
 
 ## Maya

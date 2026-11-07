@@ -27,4 +27,4 @@ GPT утверждает что можно и кастомные эффекты 
 
 ## Blendshape Waves
 
-Также можно попробовать собрать blendshape анимацию волн как morph mesh. Детали реализации morph mesh см в [[Animations#Blendshape / Morph mesh]]
+Также можно попробовать собрать blendshape анимацию волн как morph mesh. Детали реализации morph mesh см в [[Blendshape Morph mesh#Blendshape / Morph mesh]]
