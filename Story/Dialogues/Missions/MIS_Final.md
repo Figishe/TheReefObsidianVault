@@ -16,11 +16,11 @@
 
 | Кто | Реплика                                                                        | VO  |
 | --- | ------------------------------------------------------------------------------ | --- |
-| Ка? | Помнишь, я говорил про затонувший купеческий корабль?                          | 4   |
-| Ка  | Выходит, маги достали со дна не сундуки, а вот это.                            | 4   |
-| Я?  | Огромное каменное яйцо?                                                        | 4   |
-| Ка  | А кто сказал, что оно каменное? Может, внутри жемчужина с человеческую голову. | 5   |
-| Ба  | Внутри нет никаких сокровищ.                                                   | 5   |
+| Ка? | Pamiętasz, jak ci mówiłem o zatopionym statku handlowym? | |
+| Ка  | Wygląda na to, że magowie wyciągnęli z dna to coś zamiast skrzyń. | |
+| Я?  | Wielkie kamienne jajo? | |
+| Ка  | A kto powiedział, że jest z kamienia? Może w środku jest perła wielka jak ludzka głowa. | |
+| Ба  | W środku nie ma żadnych skarbów. | |
 
 ## intro_foliant_fear
 
@@ -28,25 +28,25 @@
 
 | Кто | Реплика                                                             | VO  |
 | --- | ------------------------------------------------------------------- | --- |
-| Ка! | Я же говорил! Маги вытащили из моря детёныша какой-то твари.        | 5   |
-| Ка  | В книге было про море и цепи. И что мы видим? Яйцо!                 | 4   |
-| Ба  | В книге были наблюдения мага, а не сказки о чудовищах.              | 5   |
-| Ка; | И маг единственный пережил крушение. Как знал, от чего надо бежать! | 4   |
+| Ка! | A nie mówiłem? Magowie wyciągnęli z morza młode jakiejś bestii. | |
+| Ка  | W księdze było o morzu i łańcuchach. I co tu mamy? Jajo! | |
+| Ба  | W księdze były zapiski maga. Bajki o potworach sam sobie dopowiadasz. | |
+| Ка; | I tylko mag przeżył katastrofę. Jakby wiedział, przed czym uciekać! | |
 
 ## intro_no_theory
 Если Канат не может выбрать ни intro_foliant_greed ни intro_foliant_fear
 
 | Кто | Реплика         | VO  |
 | --- | --------------- | --- |
-| Ка  | Вот же хрень.   | 3   |
-| Я   | На яйцо похоже. | 5   |
+| Ка  | Co to, do cholery, jest? | |
+| Я   | Wygląda jak jajo. | |
 ## intro_baron_answer
 
 | Кто | Реплика                                  | VO  |
 | --- | ---------------------------------------- | --- |
-| Ба! | Это артефакт, который мы должны вернуть. | 5   |
-| Ка? | Вот так просто? «Артефакт»?              | 4   |
-| Ба? | А чего ты ожидал?                        | 4   |
+| Ба! | To artefakt, który mamy odzyskać. | |
+| Ка? | I tyle? „Artefakt”? | |
+| Ба? | A czego się spodziewałeś? | |
 
 
 
@@ -58,12 +58,12 @@
 
 | Кто | Реплика                                                        | VO  |
 | --- | -------------------------------------------------------------- | --- |
-| Ка  | Обмотали цепями, свесили под корабль и тайно перевозили!       | 5   |
-| Ка  | Значит, это или оружие, или сокровище. А может, и то и другое. | 4   |
-| Ба  | Это военная тайна.                                             | 4   |
-| Я?  | Разве мы забрались не достаточно далеко, чтобы знать?          | 4   |
-| Ба  | Я уже сказал вам то, что необходимо для дела. Не больше.       | 4   |
-| Ка; | Ну конечно. Чтобы мы взяли свои гроши и замолчали.             | 4   |
+| Ка  | Opletli to łańcuchami, podwiesili pod statkiem i przewozili po kryjomu! | |
+| Ка  | Więc to broń albo skarb. Albo jedno i drugie. | |
+| Ба  | To tajemnica wojskowa. | |
+| Я?  | Zaszliśmy już chyba dość daleko, żeby się dowiedzieć? | |
+| Ба  | Powiedziałem wam tyle, ile trzeba do wykonania zadania. Ani słowa więcej. | |
+| Ка; | No jasne. Mamy wziąć swoje grosze i siedzieć cicho. | |
 
 ## reaction_fear
 
@@ -71,16 +71,16 @@
 
 | Кто | Реплика                                                              | VO  |
 | --- | -------------------------------------------------------------------- | --- |
-| Ка? | Кто вообще решил, что эту штуку надо тащить на цепи?                 | 5   |
-| Ба  | Королевские маги.                                                    | 4   |
-| Ка? | И чьё это яйцо? Морской твари?                                       | 4   |
-| Ба  | Это не живое существо.                                               | 4   |
-| Ка? | Откуда они знают? Нашли другое и дождались, пока оно вылупится?      | 4   |
-| Ба! | Не пори херни.                                                       | 3   |
-| Ка! | Херня сейчас висит над водой! А корабль, что её вёз, нанизан на риф! | 5   |
-| Ка? | А если тварь морская подняла волну потому, что у неё украли яйцо?    | 3   |
-| Ба  | Никакой твари нет.                                                   | 4   |
-| Ка; | Ну конечно. А корабль сам очутился на скале.                         | 5   |
+| Ка? | Kto w ogóle wpadł na pomysł, żeby ciągnąć to na łańcuchu? | |
+| Ба  | Królewscy magowie. | |
+| Ка? | A czyje to jajo? Jakiejś morskiej bestii? | |
+| Ба  | To nie jest żywe stworzenie. | |
+| Ка? | A skąd wiedzą? Znaleźli drugie i czekali, aż się wykluje? | |
+| Ба! | Nie pieprz głupot. | |
+| Ка! | Te głupoty wiszą teraz nad wodą! A statek, który je wiózł, nadział się na rafę! | |
+| Ка? | A jeśli morska bestia wzburzyła morze, bo ukradli jej jajo? | |
+| Ба  | Nie ma żadnej bestii. | |
+| Ка; | No jasne. Statek sam wlazł na skałę. | |
 
 ## reaction_neutral
 
@@ -88,12 +88,12 @@
 
 | Кто | Реплика                                      | VO  |
 | --- | -------------------------------------------- | --- |
-| Ка? | Так а что это за артефакт?                   | 4   |
-| Ба  | Это источник магической силы со дна моря.    | 3   |
-| Ка? | Это камень? Кристалл? Живое существо?        | 5   |
-| Ба  | Маг не смог определить его происхождение.    | 4   |
-| Ка  | То есть о нём почти ничего не известно.      | 5   |
-| Ба  | Известно достаточно для его транспортировки. | 5   |
+| Ка? | To co to za artefakt? | |
+| Ба  | Źródło magicznej mocy z dna morza. | |
+| Ка? | Kamień? Kryształ? Żywe stworzenie? | |
+| Ба  | Mag nie zdołał ustalić jego pochodzenia. | |
+| Ка  | Czyli prawie nic o nim nie wiadomo. | |
+| Ба  | Wiemy dość, żeby go przewieźć. | |
 
 --- 
 ## callback_valuables_greed
@@ -102,11 +102,11 @@
 
 | Кто | Реплика                                                                 | VO  |
 | --- | ----------------------------------------------------------------------- | --- |
-| Ка  | Среди обломков были и драгоценности.                                    | 3   |
-| Ка; | Но что-то никому до них даже дела не было.                              | 5   |
-| Ка; | Теперь понятно, почему. Настоящее сокровище всё это время висело здесь. | 4   |
-| Ба  | Ты сравниваешь безделушки с артефактом государственной важности.        | 4   |
-| Ка  | Я сравниваю цены. И разницу в том, сколько обещали нам.                 | 3   |
+| Ка  | We wraku były też kosztowności. | |
+| Ка; | Tylko jakoś nikogo nie obchodziły. | |
+| Ка; | Teraz już wiem dlaczego. Prawdziwy skarb cały czas wisiał tutaj. | |
+| Ба  | Porównujesz błyskotki z artefaktem o znaczeniu państwowym. | |
+| Ка  | Porównuję ceny. I widzę, jak mało nam obiecano. | |
 
 
 --- 
@@ -116,10 +116,10 @@
 
 | Кто | Реплика                                        | VO  |
 | --- | ---------------------------------------------- | --- |
-| Я?  | Почему его перевозили под водой?               | 5   |
-| Ба  | Только под водой артефакт остаётся стабильным. | 4   |
-| Ка; | Отлично, а мы стоим и болтаем у нестабильного! | 5   |
-| Ба  | Поэтому и надо действовать быстро.             | 5   |
+| Я?  | Dlaczego przewożono go pod wodą? | |
+| Ба  | Artefakt zachowuje się stabilnie tylko pod wodą. | |
+| Ка; | Świetnie. A my stoimy tu i gadamy, kiedy wisi nad wodą! | |
+| Ба  | Dlatego musimy działać szybko. | |
 
 ## question_break
 
@@ -127,14 +127,14 @@
 
 | Кто | Реплика                              | VO  |
 | --- | ------------------------------------ | --- |
-| Я?  | Что случится, если оболочка треснет? | 4   |
-| Ба  | Не знаю. Проверять не будем.         | 4   |
-| Ба  | Действовать будем очень аккуратно.   | 5   |
+| Я?  | Co się stanie, jeśli pęknie skorupa? | |
+| Ба  | Nie wiem. Obyśmy się nie dowiedzieli. | |
+| Ба  | Będziemy działać bardzo ostrożnie. | |
 |     | *если Канат в страхе*                |     |
-| Ка; | Может, вообще его не трогать тогда?  | 4   |
-| Ба! | Поздно отказываться от задания.      | 5   |
+| Ка; | To może w ogóle go nie ruszać? | |
+| Ба! | Za późno, żeby się wycofać. | |
 |     | *если Канат не в страхе*             |     |
-| Ка  | Боцман, на тебя вся надежда!         | 5   |
+| Ка  | Bosmanie, cała nadzieja w tobie! | |
 
 ## question_storm_cause
 
@@ -142,12 +142,12 @@
 
 | Кто | Реплика                                                                    | VO  |
 | --- | -------------------------------------------------------------------------- | --- |
-| Я?  | Шторм вызван артефактом?                                                   | 5   |
-| Ба  | Маг говорил, что артефакт способен на такое. Но лично я не знаю наверняка. | 5   |
-| Ба  | Да и он сам, честно говоря, метался между разными теориями.                | 5   |
+| Я?  | Czy to artefakt wywołał sztorm? | |
+| Ба  | Mag twierdził, że jest do tego zdolny. Ale ja nie mam pewności. | |
+| Ба  | Szczerze mówiąc, on sam co chwila zmieniał zdanie. | |
 |     | * если канат в страхе*                                                     |     |
-| Ка? | И теперь мы должны узнать вместо него?                                     | 3   |
-| Ба! | Мы должны вернуть его в воду. Это единственное правильное решение.         | 5   |
+| Ка? | I teraz my mamy to za niego sprawdzić? | |
+| Ба! | Mamy go opuścić z powrotem do wody. To jedyne rozsądne wyjście. | |
 
 
 
@@ -157,25 +157,25 @@
 
 | Кто | Реплика                                                                        | VO  |
 | --- | ------------------------------------------------------------------------------ | --- |
-| Я?  | Хорошо. Что нужно сделать?                                                     | 3   |
-| Ба  | Яйцо нужно медленно опустить в воду с помощью корабельной лебёдки.             | 4   |
-| Ба  | Без рывков, осторожно. Оно должно целиком уйти под воду.                       | 5   |
-| Я?  | После этого море успокоится?                                                   | 4   |
-| Ба  | Должно.                                                                        | 4   |
-| Ка? | А если не успокоится?                                                          | 4   |
-| Ба  | Тогда будем решать по обстоятельствам.                                         | 5   |
-| Я?  | Если получится, то что дальше?                                                 | 3   |
-| Ба  | Подведём сюда лодку. Обвяжем его верёвками и снимем с цепи.                    | 5   |
-| Ба  | Закрепим верёвки по обоим бортам. Артефакт пойдёт за лодкой, оставаясь в воде. | 4   |
-| Я   | Значит, мне обратно наверх.                                                    | 4   |
+| Я?  | Dobrze. Co trzeba zrobić? | |
+| Ба  | Trzeba powoli opuścić jajo do wody okrętową wciągarką. | |
+| Ба  | Ostrożnie, bez szarpania. Musi całe znaleźć się pod wodą. | |
+| Я?  | I wtedy morze się uspokoi? | |
+| Ба  | Powinno. | |
+| Ка? | A jeśli się nie uspokoi? | |
+| Ба  | Wtedy zobaczymy, co robić. | |
+| Я?  | A jeśli się uda, to co dalej? | |
+| Ба  | Podprowadzimy tu łódź. Owiążemy go linami i zdejmiemy z łańcucha. | |
+| Ба  | Przymocujemy liny do obu burt. Artefakt popłynie za łodzią, cały czas pod wodą. | |
+| Я   | Czyli wracam na górę. | |
 
 
 ## ladder_hint
 | Кто | Реплика                                                                       | VO  |
 | --- | ----------------------------------------------------------------------------- | --- |
-| Я?  | Как мне подняться к кораблю?                                                  | 4   |
-| Ка  | Если не хочешь лезть назад через пещеру - поднимайся по вантам.               | 5   |
-| Ка  | Ты увидишь лестницу, когда выйдешь из грота. Держится крепко - не сомневайся! | 5   |
+| Я?  | Jak mam się dostać na statek? | |
+| Ка  | Jeśli nie chcesz wracać przez jaskinię, wejdź po wantach. | |
+| Ка  | Jak wyjdziesz z groty, zobaczysz drabinkę. Trzyma się mocno, spokojnie! | |
 
 ## you_two
 
@@ -183,15 +183,15 @@
 
 | Кто | Реплика                                    | VO  |
 | --- | ------------------------------------------ | --- |
-| Я?  | А вы двое?                                 | 3   |
-| Ба  | Мы останемся здесь и проследим за цепью.   | 5   |
-| Ба  | Если она застрянет, остановим тебя криком. | 4   |
+| Я?  | A wy dwaj? | |
+| Ба  | Zostaniemy tutaj i będziemy pilnować łańcucha. | |
+| Ба  | Jeśli się zaklinuje, krzykniemy, żebyś przestał. | |
 
 ## status
 
 | Кто | Реплика                             | VO  |
 | --- | ----------------------------------- | --- |
-| Ба! | Боцман, лезь к лебёдке! Время идёт. | 5   |
+| Ба! | Bosmanie, do wciągarki! Czas leci. | |
 
 ## finish_greed
 
@@ -199,10 +199,10 @@
 
 | Кто | Реплика                                                          | VO  |
 | --- | ---------------------------------------------------------------- | --- |
-| Ка! | Постойте. Мы так и не решили, сколько теперь стоит наша работа.  | 3   |
-| Ба  | Решим после того, как вернёмся с целым грузом.                   | 4   |
-| Ка  | Сначала договоримся о долях. Потом Боцман полезет к лебёдке.     | 3   |
-| Ба  | Никаких долей не будет.                                          | 5   |
+| Ка! | Chwileczkę. Wciąż nie ustaliliśmy, ile teraz jest warta nasza robota. | |
+| Ба  | Ustalimy to, kiedy wrócimy z ładunkiem w całości. | |
+| Ка  | Najpierw ustalimy udziały. Potem Bosman pójdzie do wciągarki. | |
+| Ба  | Nie będzie żadnych udziałów. | |
 |     | *добавляются опции: finish_greed_hero_support и "*(промолчать)"* |     |
 
 ## finish_greed_hero_support
@@ -210,8 +210,8 @@
 
 | Кто | Реплика                                                                                                  | VO  |
 | --- | -------------------------------------------------------------------------------------------------------- | --- |
-| Я   | Работа и правда непростая. Мы не на такое соглашались.                                                   | 4   |
-| Ба; | Я не буду повторять ещё раз! Мы обсудим награду позже.                                                   | 4   |
+| Я   | To naprawdę trudna robota. Na coś takiego się nie umawialiśmy. | |
+| Ба; | Nie będę się powtarzał! O nagrodzie porozmawiamy później. | |
 |     | *добавляются опции: переход к тем же фразам что и в assassination_say_password, или просто "промолчать"* |     |
 
 
@@ -222,11 +222,11 @@
 
 | Кто | Реплика                                                                                        | VO  |
 | --- | ---------------------------------------------------------------------------------------------- | --- |
-| Ка? | Постойте! Может, отступим, пока не поздно?                                                     | 5   |
-| Ка! | Если оно успокаивается под водой, надо сбросить цепь на дно и забыть это всё как страшный сон. | 5   |
-| Ба  | Мы не уничтожим королевский артефакт из-за твоих страхов.                                      | 4   |
-| Ка? | А что, если море успокоится только тогда, когда мы уйдём и перестанем его трогать?             | 4   |
-| Ба  | Успокойся. Сейчас мы разберёмся с лебёдкой и дело останется за малым.                          | 4   |
+| Ка? | Chwileczkę! Może się wycofamy, póki jeszcze można? | |
+| Ка! | Jeśli pod wodą się uspokaja, zrzućmy łańcuch na dno i zapomnijmy o tym koszmarze. | |
+| Ба  | Twoje obawy to żaden powód, żeby zniszczyć królewski artefakt. | |
+| Ка? | A jeśli morze się uspokoi dopiero wtedy, gdy damy mu spokój i stąd pójdziemy? | |
+| Ба  | Spokojnie. Zajmiemy się wciągarką, a potem zostanie już tylko drobiazg. | |
 
 ## finish_neutral
 
@@ -234,10 +234,10 @@
 
 | Кто | Реплика                                    | VO  |
 | --- | ------------------------------------------ | --- |
-| Ка  | Ладно. Я прослежу, чтобы цепь не застряла. | 5   |
-| Ка  | Только опускай медленно.                   | 5   |
-| Я;  | Постараюсь вас не раздавить.               | 4   |
-| Ба! | Закончили. За дело.                        | 5   |
+| Ка  | Dobra. Dopilnuję, żeby łańcuch się nie zaklinował. | |
+| Ка  | Tylko opuszczaj powoli. | |
+| Я;  | Postaram się was nie zmiażdżyć. | |
+| Ба! | Koniec gadania. Do roboty. | |
 
 # final_smalltalk
 
@@ -282,51 +282,51 @@
 
 | Кто | Реплика                    | VO  |
 | --- | -------------------------- | --- |
-| Я   | Чайки орут.                | 4   |
-| Ка  | Орут, да.                  | 3   |
+| Я   | Mewy się drą. | |
+| Ка  | A drą się. | |
 |     | *Канат нападает на Барона* |     |
 ## baron_dead
 
 
 | Кто | Реплика                                                            | VO  |
 | --- | ------------------------------------------------------------------ | --- |
-| Ка  | Вот и всё.                                                         | 5   |
-| Я?  | И что теперь?                                                      | 4   |
-| Ка! | Сбросим тело в воду. Пусть кормит рыб.                             | 4   |
+| Ка  | I po wszystkim. | |
+| Я?  | I co teraz? | |
+| Ка! | Zrzucimy ciało do wody. Niech ryby mają ucztę. | |
 |     | *продолжение success_greed либо success_fear либо success_neutral* |     |
 ## reward_gone
 
 | Кто | Реплика                                                                                | VO  |
 | --- | -------------------------------------------------------------------------------------- | --- |
-| Ка? | А ты, выходит, не поверил обещаниям Барона снять с тебя обвинения?                     | 5   |
-| Я   | Да он просто использовал нас. Только не говори, что ты сам поверил в эти золотые горы. | 4   |
-| Ка  | Да, всё это крайне сомнительно. С каждой минутой будто всё больше вязли в этом болоте. | 4   |
+| Ка? | Czyli nie uwierzyłeś, że Baron oczyści cię z zarzutów? | |
+| Я   | Po prostu nas wykorzystał. Tylko mi nie mów, że uwierzyłeś w te góry złota. | |
+| Ка  | No tak, od początku coś tu śmierdziało. Z każdą chwilą grzęźliśmy w tym bagnie coraz głębiej. | |
 
 ## success_neutral
 
 | Кто | Реплика                                                      | VO  |
 | --- | ------------------------------------------------------------ | --- |
-| Ка? | Так и что теперь будем делать с этим яйцом?                  | 4   |
-| Ка  | А знаешь, решай ты. Я что-то запутался уже.                  | 4   |
-| Ка  | Штука явно ценная, но с ней вон и целый корабль не совладал. | 4   |
+| Ка? | To co teraz zrobimy z tym jajem? | |
+| Ка  | Wiesz co, ty zdecyduj. Sam już nie wiem. | |
+| Ка  | To coś musi być sporo warte, ale nawet cały statek sobie z tym nie poradził. | |
 |     | *success_neutral_drop or success_neutral_lower*              |     |
 
 ## success_neutral_drop
 
 | Кто | Реплика                                                                                | VO  |
 | --- | -------------------------------------------------------------------------------------- | --- |
-| Я!  | Сбросим эту штуку на дно, да и всё.                                                    | 5   |
-| Я;  | Посмотрим, правда ли эта штука успокоит море. Неохота тут выжидать погоды ещё три дня. | 4   |
-| Ка  | Воля твоя.                                                                             | 5   |
+| Я!  | Zrzućmy to na dno i po sprawie. | |
+| Я;  | Zobaczymy, czy to coś naprawdę uspokoi morze. Nie mam ochoty czekać tu kolejnych trzech dni na pogodę. | |
+| Ка  | Jak chcesz. | |
 |     | *катсцена аналогичная использованию лебедки на сброс*                                  |     |
 
 ## success_neutral_lower
 
 | Кто | Реплика                                                                               | VO  |
 | --- | ------------------------------------------------------------------------------------- | --- |
-| Я   | Спустим в воду, ровно как Барон хотел.                                                | 4   |
-| Я;  | Посмотрим, правда ли эта штука успокоит море. И правда ли её можно прицепить к лодке. | 4   |
-| Ка  | Воля твоя.                                                                            | 5   |
+| Я   | Opuścimy je do wody, tak jak chciał Baron. | |
+| Я;  | Zobaczymy, czy to coś naprawdę uspokoi morze. I czy da się je przyczepić do łodzi. | |
+| Ка  | Jak chcesz. | |
 |     | *катсцена аналогичная использованию лебедки на спуск*                                 |     |
 
 
@@ -335,12 +335,12 @@
 
 | Кто | Реплика                                               | VO  |
 | --- | ----------------------------------------------------- | --- |
-| Ка  | А эту хрень зацепим за лодку, как Барон хотел.        | 5   |
-| Ка! | Только осторожно!                                     | 4   |
-| Я?  | И куда её?                                            | 4   |
-| Ка  | Честно? Я пока сам не придумал.                       | 4   |
-| Я;  | Человека готов убить, а что с ней делать - не знаешь. | 5   |
-| Ка; | Да покупатель найдётся, ты не беспокойся!             | 4   |
+| Ка  | A to cholerstwo przyczepimy do łodzi, tak jak chciał Baron. | |
+| Ка! | Tylko ostrożnie! | |
+| Я?  | I dokąd je zabierzemy? | |
+| Ка  | Szczerze? Jeszcze nie wiem. | |
+| Я;  | Zabić człowieka byłeś gotów, a co z tym zrobić, to już nie wiesz. | |
+| Ка; | Kupiec się znajdzie, o to się nie martw! | |
 |     | *success_crime*                                       |     |
 
 ## success_fear
@@ -348,9 +348,9 @@
 
 | Кто | Реплика                                                   | VO  |
 | --- | --------------------------------------------------------- | --- |
-| Ка! | А эту хрень сбросим на дно!                               | 4   |
-| Ка  | Ничего хорошего она не принесёт.                          | 5   |
-| Ка  | Её из моря вытащили — там ей и место. Что бы это ни было. | 4   |
+| Ка! | A to cholerstwo zrzucimy na dno! | |
+| Ка  | Nic dobrego nam nie przyniesie. | |
+| Ка  | Wyciągnęli je z morza i tam jego miejsce. Czymkolwiek jest. | |
 |     | *success_crime*                                           |     |
 
 ## success_crime
@@ -358,13 +358,13 @@
 
 | Кто | Реплика                                                              | VO  |
 | --- | -------------------------------------------------------------------- | --- |
-| Я   | Натворили мы дел.                                                    | 4   |
-| Ка  | Барона не найдут. Свидетелей нет. О миссии никто не знает.           | 4   |
-| Я;  | Так меня за прошлые дела в порту снова схватят.                      | 3   |
-| Ка  | Ну, значит, в тот порт не пойдём.                                    | 5   |
-| Ка! | Да и ты натворил-то пустяк такой!                                    | 4   |
-| Ка? | Думаешь, будут теперь по всему королевству искать? Да кому ты нужен! | 5   |
-| Ка! | Не отправят тебя в долину рудников, не боись!                        | 4   |
+| Я   | Aleśmy narobili. | |
+| Ка  | Barona nie znajdą. Świadków nie ma. O misji nikt nie wie. | |
+| Я;  | A mnie znowu złapią w porcie za to, co tam wcześniej zrobiłem. | |
+| Ка  | To do tego portu nie popłyniemy. | |
+| Ка! | Zresztą to, co zrobiłeś, to drobiazg! | |
+| Ка? | Myślisz, że będą cię szukać po całym królestwie? A komu na tobie zależy? | |
+| Ка! | Nie poślą cię do Górniczej Doliny, głowa do góry! | |
 |     | *старт катсцены (MIS_Final_StartCutscene)*                           |     |
 |     |                                                                      |     |
 
@@ -372,16 +372,16 @@
 
 | Кто | Реплика                                | VO  |
 | --- | -------------------------------------- | --- |
-| Я   | Артефакт теперь на дне.                | 4   |
-| Ка! | Да и хрен с ним! Одной заботой меньше. | 4   |
+| Я   | Artefakt jest teraz na dnie. | |
+| Ка! | A niech go diabli! Jeden kłopot mniej. | |
 
 
 ## comment_egg_lowered
 | Кто | Реплика                                      | VO  |
 | --- | -------------------------------------------- | --- |
-| Я   | Теперь можно подогнать лодку к артефакту.    | 4   |
-| Ка; | Откреплять его с цепи - та ещё морока будет! | 4   |
-| Я;  | Как бы лодку не потопить...                  | 4   |
+| Я   | Teraz można podprowadzić łódź do artefaktu. | |
+| Ка; | Zdjęcie go z łańcucha to będzie niezła mordęga! | |
+| Я;  | Obyśmy tylko nie zatopili łodzi... | |
 
 
 
@@ -391,23 +391,23 @@
 
 | Кто | Реплика                        | VO  |
 | --- | ------------------------------ | --- |
-| Я   | Заклинило. Понадобится смазка. | 4   |
+| Я   | Zacięła się. Przyda się smar. | |
 
 ## lowered_reaction
 Если Барон жив, то он координирует спуск.
 
 | Кто | Реплика             | VO  |
 | --- | ------------------- | --- |
-| Ба! | Отлично! Спускайся! | 4   |
-| Ба! | Ещё!                | 5   |
-| Ба! | Давай ещё ниже!     | 5   |
-| Ба! | Спускай!            | 5   |
-| Ба! | Стоп!               | 5   |
+| Ба! | Świetnie! Schodź! | |
+| Ба! | Jeszcze! | |
+| Ба! | Jeszcze niżej! | |
+| Ба! | Opuszczaj! | |
+| Ба! | Stop! | |
 
 ## dropped_reaction
 | Кто | Реплика                | VO  |
 | --- | ---------------------- | --- |
-| Ба! | Ты что наделал? Идиот! | 3   |
+| Ба! | Coś ty narobił? Idioto! | |
 
 
 ## lowered_reaction_r
@@ -415,8 +415,8 @@
 
 | Кто | Реплика         | VO  |
 | --- | --------------- | --- |
-| Ка! | Ещё!            | 5   |
-| Ка! | Давай ещё ниже! | 5   |
-| Ка! | Спускай!        | 5   |
-| Ка! | Стоп!           | 5   |
-| Ка! | Отлично!        | 4   |
+| Ка! | Jeszcze! | |
+| Ка! | Jeszcze niżej! | |
+| Ка! | Opuszczaj! | |
+| Ка! | Stop! | |
+| Ка! | Świetnie! | |
