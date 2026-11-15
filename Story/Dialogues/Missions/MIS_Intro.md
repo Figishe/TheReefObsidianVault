@@ -2,80 +2,80 @@
 
 | Кто | Реплика                                                                       | VO  |
 | --- | ----------------------------------------------------------------------------- | --- |
-| С!  | Господин, я привёл преступника по вашему приказу!                             | 3   |
-| Я!  | Я не преступник!                                                              | 3   |
-| Б!  | Тишина! С тобой мы ещё поговорим.                                             | 3   |
-| Б.  | Капитану передай: штраф этого оборванца уплачен. Он искупит свою вину трудом. | 5   |
-| Б;  | Я как раз собираюсь на охоту. Кто-то же должен носить все тяжести.            | 3   |
-| С!  | Но господин, капитан собирался отправить его с утренним конвоем на рудники!   | 4   |
-| Б!  | Я сказал — он идёт со мной! Или капитан хочет оспорить моё слово? Свободен!   | 3   |
-| С.  | Слушаюсь!                                                                     | 3   |
-| Я!  | Дайте мне всё объяснить! Я не преступник!                                     | 3   |
-| Б!  | Мне плевать, что ты там натворил. Это не имеет значения.                      | 3   |
+| С!  | Panie, przyprowadziłem przestępcę zgodnie z rozkazem! |  |
+| Я!  | Nie jestem przestępcą! |  |
+| Б!  | Cisza! Z tobą jeszcze porozmawiam. |  |
+| Б.  | Przekaż kapitanowi, że grzywna za tego obdartusa została zapłacona. Odpokutuje pracą. |  |
+| Б;  | Właśnie wybieram się na polowanie. Ktoś musi dźwigać cały ten ciężar. |  |
+| С!  | Ależ panie, kapitan miał go wysłać do kopalni z porannym konwojem! |  |
+| Б!  | Powiedziałem, że idzie ze mną! Chyba że kapitan chce podważyć moje słowo? Odmaszerować! |  |
+| С.  | Rozkaz! |  |
+| Я!  | Proszę, niech mi pan pozwoli wyjaśnić! Nie jestem przestępcą! |  |
+| Б!  | Mam gdzieś, co tam nabroiłeś. To bez znaczenia. |  |
 # mission_intro
 
 | Кто | Реплика                                                                                                    | VO  |
 | --- | ---------------------------------------------------------------------------------------------------------- | --- |
-| Б!  | Как мне сообщил твой "приятель", ты — опытный боцман. И можешь провести лодку даже в шторм.                | 4   |
-| Я;  | Пожалуй, так и есть. Правда, в кандалах тяжеловато управлять судном.                                       | 4   |
-| Б.  | В твоём положении я бы не разбрасывался шутками. Впрочем, я могу облегчить твою участь.                    | 4   |
-| Б.  | Так уж вышло, что мне нужна помощь опытных моряков. А кандидатов тут не так много.                         | 3   |
-| Б.  | У меня к тебе предложение. Ты помогаешь мне провести лодку через рифы, а я — освобождаю тебя от обвинений. | 4   |
-| Б?  | Надеюсь, тебя устраивают такие условия?                                                                    | 3   |
+| Б!  | Twój „przyjaciel” mówił mi, że jesteś doświadczonym bosmanem. Podobno potrafisz przeprowadzić łódź nawet w sztormie. |  |
+| Я;  | Chyba tak. Tylko że w kajdanach ciężko się steruje. |  |
+| Б.  | Na twoim miejscu darowałbym sobie żarty. Mogę jednak ulżyć twojej doli. |  |
+| Б.  | Tak się składa, że potrzebuję pomocy doświadczonych marynarzy. A tu nie ma ich zbyt wielu. |  |
+| Б.  | Mam dla ciebie propozycję. Pomożesz mi przeprowadzić łódź przez rafy, a ja zdejmę z ciebie zarzuty. |  |
+| Б?  | Mam nadzieję, że odpowiadają ci te warunki? |  |
 
 ## hunt
 
 | Кто | Реплика                                                                                                                                             | VO  |
 | --- | --------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
-| Я?  | Лодку? Рифы? Мы охотимся на акул?                                                                                                                   | 4   |
-| Б!  | Охота - это легенда для остальных. Моя истинная цель отличается. Мне нужно пройти через рифы. Как я понял, ты способен провести лодку даже в шторм. | 4   |
+| Я?  | Łódź? Rafy? Polujemy na rekiny? |  |
+| Б!  | Polowanie to przykrywka. Mam inny cel. Muszę się przedostać przez rafy. Z tego, co słyszałem, potrafisz przeprowadzić łódź nawet w sztormie. |  |
 
 ## storm
 
 | Кто | Реплика                                                                                    | VO  |
 | --- | ------------------------------------------------------------------------------------------ | --- |
-| Я?  | Но зачем идти на лодке в шторм? Я всякое видал, но если есть возможность обождать на суше… | 4   |
-| Б!  | Возможности нет. Мы отправляемся прямо сейчас. Я объясню все детали на месте.              | 4   |
+| Я?  | Ale po co wypływać łodzią w sztorm? Niejedno już widziałem, ale jeśli można przeczekać na lądzie... |  |
+| Б!  | Nie ma na to czasu. Ruszamy natychmiast. Na miejscu wyjaśnię ci szczegóły. |  |
 
 ## rigger
 
 | Кто | Реплика                                                                                                                            | VO  |
 | --- | ---------------------------------------------------------------------------------------------------------------------------------- | --- |
-| Я?  | Мой приятель? О ком ты?                                                                                                            | 4   |
-| Б.  | Марсовой по прозвищу Канат. Он уже ждёт у лодки. Именно он рекомендовал твою кандидатуру.                                          | 4   |
-| Б;  | Скажи ему спасибо. Если бы он не намекнул перехватить тебя у стражи — отправили бы на рудники. Времена сейчас такие, всем нелегко. | 4   |
+| Я?  | Mój przyjaciel? O kim mówisz? |  |
+| Б.  | Marynarz od olinowania, przezywają go Węzeł. Już czeka przy łodzi. To on cię polecił. |  |
+| Б;  | Podziękuj mu. Gdyby mi nie podsunął pomysłu, żeby cię odebrać straży, wysłaliby cię do kopalni. Takie czasy, nikomu nie jest lekko. |  |
 # mission_declined
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я; | Не то чтобы у меня было много вариантов… Но я предпочту отправиться на рудники. | вроде есть |
-| Б. | Как жаль, что наше знакомство было таким коротким. | вроде есть |
-| Б. | Я найду, кем тебя заменить. Но это уже совсем другая история. | вроде есть |
+| Я; | Niby nie mam wielkiego wyboru... Ale wolę trafić do kopalni. |  |
+| Б. | Szkoda, że tak krótko się znaliśmy. |  |
+| Б. | Znajdę kogoś na twoje miejsce. Ale to już zupełnie inna historia. |  |
 # mission_accepted
 
 | Кто | Реплика                                                                  | VO         |
 | --- | ------------------------------------------------------------------------ | ---------- |
-| Я;  | Не то чтобы у меня было много вариантов… Не спешу оказаться на рудниках. | 4          |
-| Б?  | Я могу считать это согласием?                                            | 4          |
-| Я.  | Да, я согласен.                                                          | 4          |
-| Б.  | Вот, я отметил на карте нашу цель. Продумай маршрут.                     | вроде есть |
-| Я;  | Это будет непросто. Но я в жизни рисковал и сильнее.                     | вроде есть |
-| Б!  | Тогда готовься, отчаливаем сейчас. Следуй за мной!                       | 4          |
+| Я;  | Niby nie mam wielkiego wyboru... Nie spieszno mi do kopalni. |  |
+| Б?  | Mam to uznać za zgodę? |  |
+| Я.  | Tak, zgadzam się. |  |
+| Б.  | Masz. Zaznaczyłem nasz cel na mapie. Wyznacz trasę. |  |
+| Я;  | Nie będzie łatwo. Ale w życiu zdarzało mi się ryzykować więcej. |  |
+| Б!  | W takim razie szykuj się, zaraz odbijamy. Za mną! |  |
 # rigger_hello
 
 | Кто | Реплика                                                                                                                        | VO  |
 | --- | ------------------------------------------------------------------------------------------------------------------------------ | --- |
-| Я.  | Канат! Так и знал, что это был ты.                                                                                             | 4   |
-| К;  | Конечно. Ты ведь мне должен за выпивку. Как ты отдашь долг, если будешь сидеть в темнице? Или того хуже - уплывёшь на Хоринис. | 4   |
-| К.  | Лодка выдержит, я проверил. Ты сам-то готов?                                                                                   | 5   |
-| Я;  | Всё весьма сумбурно. Но не похоже, чтобы у меня был выбор.                                                                     | 4   |
-| Б!  | Хватит болтать! Спускайте лодку! За дело!                                                                                      | 4   |
+| Я.  | Węźle! Wiedziałem, że to ty. |  |
+| К;  | No jasne. Wisisz mi przecież za picie. Jak mi oddasz, jak będziesz gnił w lochu? Albo, co gorsza, odpłyniesz do Khorinis. |  |
+| К.  | Łódź wytrzyma, sprawdziłem. A ty, gotowy? |  |
+| Я;  | Wszystko dzieje się trochę chaotycznie. Ale chyba nie mam wyboru. |  |
+| Б!  | Dość gadania! Spuśćcie łódź na wodę! Do roboty! |  |
 
 ## no_baron
 
 | Кто | Реплика                                              | VO  |
 | --- | ---------------------------------------------------- | --- |
-| Я.  | Канат! Так и знал, что это был ты.                   | 4   |
-| К?  | Конечно. А где барон?                                | 4   |
-| Я;  | Барон? А зачем нам барон? Погнали на лодке кататься! | 4   |
-| К!  | Погнали!                                             | 4   |
+| Я.  | Węźle! Wiedziałem, że to ty. |  |
+| К?  | No jasne. A gdzie Baron? |  |
+| Я;  | Baron? A po co nam Baron? Chodź, popływamy łodzią! |  |
+| К!  | No to w drogę! |  |

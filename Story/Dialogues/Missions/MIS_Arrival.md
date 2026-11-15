@@ -11,58 +11,58 @@
 
 | Кто | Реплика                                                                                                                                       | VO  |
 | --- | --------------------------------------------------------------------------------------------------------------------------------------------- | --- |
-| Я?  | Откуда ты знаешь о крушении? Кто-то выжил?                                                                                                    | 5   |
-| Б!  | У меня есть свои источники. А вам эти детали ни к чему. Ваша задача — помочь мне добраться до корабля раньше, чем до него доберутся мародёры. | 5   |
+| Я?  | Skąd wiesz o katastrofie? Ktoś przeżył? |  |
+| Б!  | Mam swoje źródła. Wam te szczegóły nie są do niczego potrzebne. Macie mi pomóc dotrzeć do statku, zanim zrobią to szabrownicy. |  |
 # arrival_cargo
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я? | Что за груз ты ищешь? | ok |
-| Б. | Вы сами увидите, когда мы доберёмся до корабля. Не хочу забивать вам голову такими нюансами. | ok |
-| Б. | Сейчас главная задача — найти сам корабль. Остальное обсудим позже. | ok |
+| Я? | Jakiego ładunku szukasz? |  |
+| Б. | Sami zobaczycie, kiedy dotrzemy do statku. Nie chcę wam zawracać głowy szczegółami. |  |
+| Б. | Na razie najważniejsze jest odnalezienie statku. Resztę omówimy później. |  |
 # arrival_status_follow
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К. | Идём за Бароном! | 4 |
-| Б. | Идём! Нам нужно выйти на дорогу. | 4 |
+| К. | Idziemy za Baronem! |  |
+| Б. | Chodź! Musimy wyjść na drogę. |  |
 # arrival_firewarans
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Б! | Не подходите к ящерицам! | 5 |
-| К; | Чёрт! Я-то не буду, но они сами подойдут! | 5 |
+| Б! | Nie podchodźcie do jaszczurów! |  |
+| К; | Cholera! Ja do nich nie podejdę, ale one do mnie tak! |  |
 # arrival_dead_fish
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я. | Дохлые рыбы... | 5 |
-| К. | Даже не верится. Вот это волна тут была! | 5 |
+| Я. | Zdechłe ryby... |  |
+| К. | Aż trudno uwierzyć. Ale tu musiała przejść fala! |  |
 # arrival_dead_shark
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я; | Ого! Вот это гадина морская! | 5 |
-| К? | Акула? | 5 |
+| Я; | O rany! Ale morska bestia! |  |
+| К? | Rekin? |  |
 # arrival_goal
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я! | Дальше морем не пройти — самоубийство. | 4 |
-| К? | Так и что дальше? В чём наша цель? | 4 |
-| Б! | Я ищу корабль, который потерпел крушение. На нём перевозили ценный груз. Мне нужно вернуть его. | 5 |
-| Я? | Корабль? А откуда ты знаешь, что он разбился здесь? | 3 |
-| Б! | У меня есть свои источники. А вам эти детали ни к чему. Ваша задача — помочь мне добраться до корабля раньше, чем до него доберутся мародёры. | 5 |
-| К. | Дальше у моря отвесные скалы. Если корабль разбился под ними - придётся спускаться по верёвкам. | 4 |
-| Б. | Отсюда пойдём по суше. Здесь когда-то проходил торговый путь. Потом землетрясение внесло… коррективы. | 4 |
-| Б. | По крайней мере частично старая дорога должна была сохраниться. Нам надо выйти на неё — и двигаться на запад. | 4 |
+| Я! | Morzem dalej nie popłyniemy. To samobójstwo. |  |
+| К? | No i co dalej? Jaki mamy cel? |  |
+| Б! | Szukam statku, który się rozbił. Wiózł cenny ładunek. Muszę go odzyskać. |  |
+| Я? | Statku? A skąd wiesz, że rozbił się akurat tutaj? |  |
+| Б! | Mam swoje źródła. Wam te szczegóły nie są do niczego potrzebne. Macie mi pomóc dotrzeć do statku, zanim zrobią to szabrownicy. |  |
+| К. | Dalej nad morzem są urwiska. Jeśli statek rozbił się u ich stóp, trzeba będzie zejść po linach. |  |
+| Б. | Stąd pójdziemy lądem. Kiedyś biegł tędy szlak handlowy. Potem trzęsienie ziemi wprowadziło... pewne poprawki. |  |
+| Б. | Przynajmniej część starej drogi powinna się zachować. Musimy na nią wyjść i ruszyć na zachód. |  |
 # arrival_rigger
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К? | Как тебе морская прогулка, а? Размялся? | 4 |
-| Я; | И не говори. Скажи спасибо, что мы ещё не кормим рыб. | 5 |
-| К; | Я в тебе и не сомневался. Стал бы я иначе рекомендовать именно ТЕБЯ Барону! | 5 |
-| Я; | Как видишь, мы пока живы. Но нам ещё предстоит обратный путь. | 4 |
-| К. | Об этом я пока предпочитаю не задумываться. | 4 |
-| Б! | Идёмте! От этих водорослей уже тошнит. | 5 |
+| К? | I jak ci się podobała morska przejażdżka? Rozruszałeś się trochę? |  |
+| Я; | Nawet mi nie mów. Ciesz się, że jeszcze nie karmimy ryb. |  |
+| К; | Ani przez chwilę w ciebie nie wątpiłem. Myślisz, że inaczej poleciłbym Baronowi akurat CIEBIE? |  |
+| Я; | Jak widzisz, na razie żyjemy. Ale jeszcze trzeba będzie wrócić. |  |
+| К. | Na razie wolę o tym nie myśleć. |  |
+| Б! | Chodźcie! Niedobrze mi już od tych wodorostów. |  |
