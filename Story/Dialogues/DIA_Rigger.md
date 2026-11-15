@@ -25,7 +25,7 @@
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К? | Вот это доспех! Байки про пиратов оказались правдой? | 4 |
+| К? | Ale zbroja! Czyli te bajki o piratach były prawdziwe? |  |
 
 ## alone
 

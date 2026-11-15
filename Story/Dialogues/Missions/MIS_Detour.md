@@ -2,215 +2,215 @@
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Б. | Ищите обходной путь. Я пока отдохну тут. | 5 |
-| К. | Нужно поискать обход завала. Пойдём. | 5 |
-| К. | Идём дальше. Нам нужно обогнуть эту скалу. | 4 |
+| Б. | Poszukajcie obejścia. Ja tu chwilę odpocznę. |  |
+| К. | Trzeba znaleźć drogę naokoło. Chodź. |  |
+| К. | Idziemy dalej. Musimy obejść tę skałę. |  |
 # above_the_abyss_status_road
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Б. | Идём дальше по дороге. | 4 |
-| К. | Идём вверх по дороге. | 4 |
+| Б. | Idziemy dalej drogą. |  |
+| К. | Idziemy drogą pod górę. |  |
 # road_rockslide_observe
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Б! | Не могу поверить. Не прошло и пяти минут. | 5 |
-| Б! | Эта дорога проклята. | 5 |
-| Я. | Наверняка завал можно обойти. | 3 |
-| Б! | Хочется в это верить. | 5 |
-| Б! | Чёрт, от этой погоды у меня раскалывается голова. | 4 |
-| Б! | Мне надо немного посидеть. Вы пока посмотрите, можно ли как-то обойти этот завал. | 4 |
+| Б! | Nie do wiary. Nawet pięć minut nie minęło. |  |
+| Б! | Ta droga jest przeklęta. |  |
+| Я. | Na pewno da się jakoś obejść rumowisko. |  |
+| Б! | Oby. |  |
+| Б! | Cholera, od tej pogody głowa mi pęka. |  |
+| Б! | Muszę trochę posiedzieć. Sprawdźcie w tym czasie, czy da się jakoś obejść rumowisko. |  |
 # road_rockslide_ideas_climb
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я? | Ты же сможешь перелезть завал? | 3 |
-| К. | Я мог бы забраться и тут, но часть верёвки уже пошла на мост. | 4 |
-| К. | Если корабль сел на рифы, нам понадобится ещё, чтобы спуститься к нему. | 4 |
-| К. | Вон там, вроде, есть путь вдоль скал. Проверим? | 4 |
+| Я? | Dasz radę przejść górą przez te głazy? |  |
+| К. | Mógłbym się tu wspiąć, ale część liny poszła już na most. |  |
+| К. | Jeśli statek osiadł na rafie, będziemy potrzebować reszty, żeby do niego zejść. |  |
+| К. | Tam chyba da się przejść wzdłuż skał. Sprawdzimy? |  |
 # road_rockslide_ideas_end
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Б; | Только без героизма! Я не хочу, чтобы один из вас сорвался в пропасть. | 4 |
+| Б; | Tylko bez bohaterstwa! Nie chcę, żeby któryś z was poleciał w przepaść. |  |
 # road_rockslide_ideas_path
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я. | Тогда идём искать обходную тропу. | 4 |
-| К. | Да, идём. Лучше не рисковать почём зря. | 5 |
-| К. | Только держись подальше от обрыва. На таких тропах земля сама уходит из-под ног. | 4 |
-| К. | Проверим быстро. Если проход есть, вернёмся. | 4 |
+| Я. | To chodźmy poszukać ścieżki naokoło. |  |
+| К. | Tak, chodźmy. Nie ma co ryzykować bez potrzeby. |  |
+| К. | Tylko trzymaj się z dala od urwiska. Na takich ścieżkach ziemia sama ucieka spod nóg. |  |
+| К. | Szybko sprawdzimy. Jeśli jest przejście, wrócimy. |  |
 # road_rockslide_ideas_climb2
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я? | Почему ты так бережёшь верёвку? | 4 |
-| Я. | Мы же можем перелезть завал, а потом забрать их, разве нет? | 4 |
-| К! | Берегу верёвку? А ничего, что я берегу и нас всех? | 4 |
-| К; | Это тебе не скала-монолит. Это завал! Там любая глыба может покатиться дальше, как только ты за неё схватишься. | 4 |
-| К! | Я и так чуть не сорвался, пока перелезал ущелье. Нужно отдохнуть. | 4 |
-| Б! | Он дело говорит. Не тратим силы попусту! | 4 |
-| Я; | Ладно, ладно, идём сначала поищем путь попроще. | 4 |
+| Я? | Czemu tak oszczędzasz linę? |  |
+| Я. | Przecież możemy przejść górą, a potem ściągnąć liny, prawda? |  |
+| К! | Oszczędzam linę? A może po prostu dbam o nas wszystkich? |  |
+| К; | To nie lita skała, tylko rumowisko! Każdy głaz może się stoczyć, kiedy tylko się go chwycisz. |  |
+| К! | Już raz o mało nie spadłem, kiedy przełaziłem przez wąwóz. Muszę odpocząć. |  |
+| Б! | Ma rację. Nie traćmy sił na darmo! |  |
+| Я; | Dobra, dobra. Poszukajmy najpierw łatwiejszej drogi. |  |
 # slope_approach
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К! | Впереди довольно покато! | 4 |
-| К. | Эта осыпь, кажется, наш единственный вариант. Вижу, там снизу можно пробраться дальше. | 4 |
-| Я; | Как бы тут не сорваться со скалы. | 4 |
-| К. | Не боись, не сорвёмся! Тут даже верёвка не нужна. | 4 |
-| К. | Давай я спущусь первым, а снизу тебя подстрахую. | 4 |
+| К! | Dalej robi się stromo! |  |
+| К. | Chyba nie mamy innego wyjścia niż zejść po tym piargu. Na dole widzę przejście. |  |
+| Я; | Żebyśmy tylko stąd nie spadli. |  |
+| К. | Bez obaw, nic nam nie będzie! Tu nawet lina niepotrzebna. |  |
+| К. | Zejdę pierwszy i ubezpieczę cię z dołu. |  |
 # slope_rigger_second
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К! | Берегись камней! | 4 |
+| К! | Uważaj na kamienie! |  |
 # slope_rigger_first
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К! | Айда! С ветерком! | 4 |
+| К! | No to z górki! |  |
 # slope_hero_first
 
 | Кто | Реплика                     | VO  |
 | --- | --------------------------- | --- |
-| К!  | Это ты смело! Подожди меня! | 4   |
+| К!  | Odważnie! Poczekaj na mnie! |  |
 # wreck_first_impression
 
 | Кто | Реплика                                                                                                     | VO  |
 | --- | ----------------------------------------------------------------------------------------------------------- | --- |
-| К?  | Чёрт! Это он?                                                                                               | 4   |
-| Я;  | Такое ни с чем не спутаешь.                                                                                 | 3   |
-| К!  | Да тут пол сотни метров! Это невозможно!                                                                    | 5   |
-| К!  | Шторм конечно был, но чтобы так! Это что за волна такая?                                                    | 4   |
-| К.  | Добраться до груза будет сложнее, чем я думал.                                                              | 5   |
-| К;  | Я вернусь назад за бароном. У меня появились к нему некоторые вопросы.                                      | 5   |
-| К?  | Ты пока пройди вперёд, ладно? Погода портится. Нам точно понадобится место для лагеря с крышей над головой. | 3   |
-| Я.  | Хорошо, я поищу, где разбить лагерь.                                                                        | 4   |
+| К?  | Cholera! To ten statek? |  |
+| Я;  | Nie sposób go pomylić z niczym innym. |  |
+| К!  | To z pięćdziesiąt metrów! Nie ma mowy! |  |
+| К!  | Sztorm był, jasne, ale żeby aż tak? Co to musiała być za fala? |  |
+| К.  | Trudniej będzie dostać się do ładunku, niż myślałem. |  |
+| К;  | Wrócę po Barona. Mam do niego parę pytań. |  |
+| К?  | Ty idź trochę dalej, dobra? Pogoda się psuje. Przyda nam się miejsce na obóz z dachem nad głową. |  |
+| Я.  | Dobra, poszukam miejsca na obóz. |  |
 # camp_observe
 
 | Кто | Реплика                             | VO  |
 | --- | ----------------------------------- | --- |
-| Я;  | Можно остановиться под тем навесом. | 4   |
+| Я;  | Można się zatrzymać pod tamtą wiatą. |  |
 
 
 # camp_bench_wait
 
 | Кто | Реплика                                                              | VO  |
 | --- | -------------------------------------------------------------------- | --- |
-| Я   | Неплохое место для лагеря. Может, посидеть, подождать тут остальных? | 4   |
+| Я   | Niezłe miejsce na obóz. Może usiądę i poczekam na resztę? |  |
 # camp_cinematic_fire
 
 | Кто | Реплика                      | VO  |
 | --- | ---------------------------- | --- |
-| Ба! | Остановимся здесь. Тут сухо. |     |
-| Ка  | Я разведу огонь.             |     |
-| Ба! | А теперь — обсудим план!     |     |
+| Ба! | Zatrzymamy się tutaj. Jest sucho. |  |
+| Ка  | Rozpalę ogień. |  |
+| Ба! | A teraz ustalmy plan! |  |
 |     |                              |     |
 
 # starts_raining
 
 | Кто | Реплика                                                      | VO  |
 | --- | ------------------------------------------------------------ | --- |
-| Я   | Погода портится. Надеюсь, остальные уже добрались до лагеря. | 4   |
+| Я   | Pogoda się psuje. Mam nadzieję, że reszta dotarła już do obozu. |  |
 
 
 # camp_reached
 
 | Кто | Реплика                                                                                                            | VO  |
 | --- | ------------------------------------------------------------------------------------------------------------------ | --- |
-| Б!  | Думаю, всем и так ясно, что в такую погоду мы туда не полезем. Это верная смерть.                                  | 4   |
-| Б!  | Это не значит, что можно расслабиться! Даже если дождь будет идти сутки - мы переждём его.                         | 4   |
-| Б.  | Канат, осмотри скалу у рифа. Только без глупостей.                                                                 | 3   |
-| К.  | Посмотрю, где можно прокинуть верёвки. Камни уже мокрые, но хоть пойму, за что там цепляться.                      | 3   |
-| Б.  | Боцман, к тебе другая просьба. У меня голова раскалывается от этой погоды. Найдёшь целебные травы — принесёшь мне. | 3   |
-| Б!  | Есть вопросы?                                                                                                      | 4   |
+| Б!  | Chyba dla wszystkich jest jasne, że przy takiej pogodzie tam nie wejdziemy. To pewna śmierć. |  |
+| Б!  | Ale to nie znaczy, że możemy odpuścić! Choćby lało całą dobę, przeczekamy. |  |
+| Б.  | Węźle, obejrzyj skałę przy rafie. Tylko bez głupot. |  |
+| К.  | Sprawdzę, gdzie da się zaczepić liny. Skały już mokre, ale przynajmniej zobaczę, czego można się chwycić. |  |
+| Б.  | Bosmanie, do ciebie mam inną prośbę. Głowa mi pęka od tej pogody. Znajdziesz zioła uzdrawiające, to mi je przynieś. |  |
+| Б!  | Jakieś pytania? |  |
 
 ## stay_here
 
 | Кто | Реплика                                                          | VO  |
 | --- | ---------------------------------------------------------------- | --- |
-| Я?  | Значит, остаёмся здесь?                                          | 4   |
-| К.  | Здесь можно скинуть снаряжение и укрыться от дождя.              | 3   |
-| К!  | И пожарить мясо! Чёрт, как же хочется жрать.                     | 5   |
-| Б!  | Сначала - дело, мясо потом! Мы не пировать сюда пришли.          | 5   |
-| Б.  | И да, мы остановимся здесь. Крыша, огонь - всё что сейчас нужно. | 3   |
+| Я?  | Czyli zostajemy tutaj? |  |
+| К.  | Tu możemy zrzucić sprzęt i schować się przed deszczem. |  |
+| К!  | I upiec mięso! Cholera, ale bym coś zeżarł. |  |
+| Б!  | Najpierw robota, mięso potem! Nie przyszliśmy tu ucztować. |  |
+| Б.  | Tak, zostajemy. Dach i ogień, tyle nam teraz trzeba. |  |
 
 
 ## rigger_goal
 
 | Кто | Реплика                                                               | VO  |
 | --- | --------------------------------------------------------------------- | --- |
-| Я?  | Канат, уверен, что сможешь туда забраться?                            | 2   |
-| К.  | Уверен — это громко сказано.                                          | 3   |
-| К.  | Первый рубеж - это скала, что ближе всего к рифу.                     | 4   |
-| К.  | Камни, конечно, уже мокрые. Но нужно хотя бы взглянуть на них вблизи. | 4   |
-| К!  | Если там есть хоть один сухой выступ, я его найду!                    | 3   |
+| Я?  | Węźle, na pewno dasz radę tam wejść? |  |
+| К.  | „Na pewno” to za dużo powiedziane. |  |
+| К.  | Najpierw trzeba się dostać na skałę najbliżej rafy. |  |
+| К.  | Skały oczywiście już mokre. Ale trzeba przynajmniej obejrzeć je z bliska. |  |
+| К!  | Jeśli jest tam choć jeden suchy występ, znajdę go! |  |
 
 ## hero_goal
 
 | Кто | Реплика                                                         | VO  |
 | --- | --------------------------------------------------------------- | --- |
-| Я.  | Какие травы тебе нужны?                                         | 4   |
-| Б!  | Целебные. Широкие зелёные листья, горький вкус. Ты видел такие. | 3   |
-| Б!  | Не заставляй меня объяснять, как ребёнку.                       | 4   |
-| Я.  | Я попробую найти их.                                            | 3   |
+| Я.  | Jakich ziół potrzebujesz? |  |
+| Б!  | Uzdrawiających. Szerokie zielone liście, gorzki smak. Widziałeś takie. |  |
+| Б!  | Nie każ mi tłumaczyć jak dziecku. |  |
+| Я.  | Spróbuję je znaleźć. |  |
 
 ## all_clear
 
 | Кто | Реплика        | VO  |
 | --- | -------------- | --- |
-| Я.  | Всё ясно.      | 5   |
-| Б!  | Тогда за дело! | 4   |
+| Я.  | Wszystko jasne. |  |
+| Б!  | To do roboty! |  |
 
 ## reef
 
 | Кто | Реплика                                                                            | VO  |
 | --- | ---------------------------------------------------------------------------------- | --- |
-| Я?  | Как корабль оказался на скале?                                                     | 2   |
-| Б!  | Видимо, волна была огромная и его туда забросило.                                  | 4   |
-| К;  | Слабо в это верится. Я много штормов повидал.                                      | 4   |
-| К;  | Мачты ломало, борта выворачивало, людей смывало. Но чтобы судно закинуло на скалу? | 4   |
-| Б!  | Я знаю не больше вашего! Меня тут не было.                                         | 5   |
-| Б!  | И это - не главное. Главное - добраться до груза.                                  | 5   |
+| Я?  | Jak statek znalazł się na skale? |  |
+| Б!  | Najwyraźniej wrzuciła go tam ogromna fala. |  |
+| К;  | Jakoś trudno mi w to uwierzyć. Widziałem niejeden sztorm. |  |
+| К;  | Łamało maszty, wyrywało burty, zmywało ludzi z pokładu. Ale żeby cały statek rzuciło na skałę? |  |
+| Б!  | Nie wiem więcej od was! Nie było mnie tutaj. |  |
+| Б!  | Zresztą najważniejsze jest to, żeby dotrzeć do ładunku. |  |
 
 ## cargo
 
 | Кто | Реплика                                                                                                 | VO  |
 | --- | ------------------------------------------------------------------------------------------------------- | --- |
-| Я?  | Так что за груз мы ищем?                                                                                | 4   |
-| Б!  | Для вашей задачи это сейчас не важно.                                                                   | 4   |
-| К!  | Чёрт, а мне кажется что это ох как важно!                                                               | 4   |
-| Б!  | Я тебе уже всё объяснил по пути сюда. И повторяться я не намерен.                                       | 5   |
-| Б!  | Хочешь больше золота? Ты его получишь, не сомневайся. Но не надо нервировать меня своими комментариями! | 4   |
+| Я?  | Więc jakiego ładunku szukamy? |  |
+| Б!  | Do roboty ta wiedza wam teraz niepotrzebna. |  |
+| К!  | Cholera, a moim zdaniem ta wiedza bardzo by się przydała! |  |
+| Б!  | Już ci wszystko wyjaśniłem po drodze. Nie zamierzam się powtarzać. |  |
+| Б!  | Chcesz więcej złota? Dostaniesz, bez obaw. Tylko daruj sobie te uwagi, działają mi na nerwy! |  |
 
 ## wreck_survivor
 
 | Кто | Реплика                                                                              | VO  |
 | --- | ------------------------------------------------------------------------------------ | --- |
-| Я?  | Как ты узнал, что корабль разбился здесь?                                            | 5   |
-| Б!  | Если тебе это так важно - один человек из экипажа выжил. Он и указал точку на карте. | 3   |
-| К;  | Не представляю, как можно выжить в таком крушении. И где же этот выживший?           | 4   |
-| Б!  | Его состояние тяжелое. И я не понимаю, зачем вам это вообще знать.                   | 4   |
+| Я?  | Skąd wiedziałeś, że statek rozbił się akurat tutaj? |  |
+| Б!  | Skoro tak ci na tym zależy, jeden członek załogi przeżył. To on wskazał miejsce na mapie. |  |
+| К;  | Nie wiem, jak można przeżyć taką katastrofę. Gdzie jest ten człowiek? |  |
+| Б!  | Jest w ciężkim stanie. I nie rozumiem, do czego wam w ogóle ta wiedza. |  |
 
 ## enough_questions
 
 | Кто | Реплика                                                                                        | VO  |
 | --- | ---------------------------------------------------------------------------------------------- | --- |
-| Б!  | Довольно. Я не нанимал вас чесать языками. Канат - к скале. Боцман - поищи мне трав от головы. | 4   |
+| Б!  | Dość. Nie płacę wam za gadanie. Węźle, idź obejrzeć skałę. Bosmanie, poszukaj mi ziół na głowę. |  |
 
 ## ending
 
 | Кто | Реплика                                      | VO  |
 | --- | -------------------------------------------- | --- |
-| Б!  | И оставьте меня в покое. Чёрт, как же трещит голова... | 5  |
+| Б!  | I dajcie mi spokój. Cholera, jak mi głowa pęka... |  |
 # observe_broken_trees
 
 | Кто | Реплика                      | VO  |
 | --- | ---------------------------- | --- |
-| К.  | Камнепад был совсем недавно! | 5   |
+| К.  | Kamienie osunęły się całkiem niedawno! |  |
 # slope_rigger_wait_below
 
 | Кто | Реплика | VO |

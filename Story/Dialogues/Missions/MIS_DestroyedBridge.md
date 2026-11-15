@@ -2,159 +2,159 @@
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Б! | Вижу впереди мост! К нему! | 4 |
+| Б! | Widzę przed nami most! Do niego! |  |
 # bridge_destroyed
 
 | Кто | Реплика                                               | VO  |
 | --- | ----------------------------------------------------- | --- |
-| Б!  | Чёрт! Ни метра не пройти по этой дороге.              | 5   |
-| К?  | И давно этот мост обвалился?                          | 4   |
-| Б!  | А какая разница? Давайте думать, как быть дальше.     | 5   |
-| К.  | Может, вернёмся к лодке да пройдём ещё немного морем? | 4   |
-| Я!  | Ты видишь эти скалы? Там даже негде причалить!        | 3   |
-| Б.  | Значит, морем не пройти. Ваши идеи?                   | 4   |
+| Б!  | Cholera! Tą drogą dalej nie przejdziemy. |  |
+| К?  | A dawno ten most się zawalił? |  |
+| Б!  | Co za różnica? Lepiej pomyślmy, co teraz zrobić. |  |
+| К.  | Może wrócimy do łodzi i kawałek dalej popłyniemy morzem? |  |
+| Я!  | Widzisz te skały? Tam nawet nie ma gdzie przybić! |  |
+| Б.  | Czyli morzem nie przejdziemy. Macie jakieś pomysły? |  |
 
 ## idea1
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я? | Может, ущелье получится обойти? | 4 |
-| Б. | Сильно сомневаюсь. Посмотри на карту. | 5 |
-| Я. | На карте здесь единственный путь.  | 4 |
-| Б. | Видишь? Если бы его так просто было обойти - тут бы вообще не строили мост. | 5 |
+| Я? | Może da się obejść wąwóz? |  |
+| Б. | Wątpię. Spójrz na mapę. |  |
+| Я. | Na mapie jest tylko jedna droga. |  |
+| Б. | Widzisz? Gdyby tak łatwo było go obejść, nikt by tu mostu nie stawiał. |  |
 
 ## idea2
 
 | Кто | Реплика                                | VO  |
 | --- | -------------------------------------- | --- |
-| Я?  | Может, перекинем бревно на ту сторону? | 3   |
-| Б.  | Не представляю, как это возможно.      | 4   |
-| Б!  | Оно же просто сорвётся в ущелье.       | 4   |
+| Я?  | Może przerzucimy pień na drugą stronę? |  |
+| Б.  | Nie widzę, jak mielibyśmy to zrobić. |  |
+| Б!  | Przecież poleci prosto w wąwóz. |  |
 
 
 ## idea3
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я? | Канат, может, придумаешь что-то с верёвками? | 3 |
-| Б! | Вот ты же хвалёный канатчик! Так используй свои верёвки! | 4 |
+| Я? | Węźle, może wymyślisz coś z linami? |  |
+| Б! | Taki z ciebie spec od lin! To zrób z nich użytek! |  |
 # bridge_idea
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К. | Думаю, я могу соорудить тут что-то вроде верёвочного моста. | 4 |
-| К. | Верёвки у нас достаточно. Правда вот доски придётся поискать. | 5 |
-| Б! | Так найдите их! Сходите назад по дороге, может там что есть. Но не задерживайтесь! | 5 |
+| К. | Myślę, że dałbym radę sklecić tu coś w rodzaju mostu linowego. |  |
+| К. | Lin mamy dość. Tylko desek trzeba będzie poszukać. |  |
+| Б! | To ich poszukajcie! Wróćcie kawałek drogą, może coś tam znajdziecie. Tylko się nie guzdrzcie! |  |
 # planks_ideas_where
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я? | Где будем искать доски? | 4 |
-| К. | Даже не знаю. | 4 |
-| К. | На побережье шторм вынес брёвна - но это не годится. Они вымокшие насквозь. | 5 |
-| К! | Верёвки такой вес не выдержат. Нам бы что-то сухое. | 4 |
-| К. | Пойдём, пройдёмся. По пути подумаем. | 4 |
+| Я? | Gdzie będziemy szukać desek? |  |
+| К. | Sam nie wiem. |  |
+| К. | Sztorm wyrzucił na brzeg trochę pni, ale się nie nadadzą. Przemokły na wylot. |  |
+| К! | Liny nie wytrzymają takiego ciężaru. Potrzebujemy czegoś suchego. |  |
+| К. | Chodź, przejdziemy się. Po drodze pomyślimy. |  |
 # planks_delivered
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я? | Что дальше? Помощь нужна? | 3 |
-| К. | Мне надо перелезть на другую сторону по скале и закрепить там верёвки. Это займёт время.  | 5 |
-| К; | Тут вы наврятли чем-то поможете. Расслабьтесь. Полюбуйтесь пейзажем. | 5 |
+| Я? | Co dalej? Pomóc ci? |  |
+| К. | Muszę się przedostać po skale na drugą stronę i zamocować tam liny. Trochę mi to zajmie. |  |
+| К; | Tu mi raczej nie pomożecie. Odpocznijcie. Popodziwiajcie widoki. |  |
 # destroyed_bridge_status_barn
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К. | Осмотри сарай, я пока умоюсь. | 4 |
+| К. | Zajrzyj do szopy, a ja się w tym czasie umyję. |  |
 # destroyed_bridge_status_grotto
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К. | Я в грот не полезу! Если хочешь, можешь осмотреть его сам. | 4 |
+| К. | Do groty nie wlezę! Jak chcesz, sam ją obejrzyj. |  |
 # destroyed_bridge_status_search
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К. | Надо где-то найти доски. Идём. | 5 |
-| Б. | Вам нужно найти материалы на верёвочный мост. | 4 |
+| К. | Musimy gdzieś znaleźć deski. Chodź. |  |
+| Б. | Musicie znaleźć materiały na most linowy. |  |
 
 
 # planks_observe_barn
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К. | Там какая-то хижина, левее от дороги! Давай осмотрим её. | 4 |
-| К; | Никто уже не обидится, если мы украдём там доску-другую. | 4 |
+| К. | Tam jest jakaś chata, po lewej od drogi! Zajrzyjmy do środka. |  |
+| К; | Nikt się już nie obrazi, jeśli zwędzimy stamtąd deskę czy dwie. |  |
 # planks_cape
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К? | Идём на мыс? Хорошая идея. | 5 |
-| К. | Там есть сквозной грот. Я слышал байки о том, как там укрывался один пират. | 5 |
-| К; | Может, он оставил и нам подарок? | 4 |
+| К? | Idziemy na cypel? Dobry pomysł. |  |
+| К. | Jest tam grota, którą można przejść na wylot. Słyszałem bajki, że ukrywał się w niej jakiś pirat. |  |
+| К; | Może i nam zostawił jakiś prezent? |  |
 # cape_grotto_enter
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К! | Береги голову! А то, знаешь, камень сверху отвалится и убьёт. | 5 |
-| К! | Не люблю я эти пещеры. Не дышится мне в них. То ли дело в шторм, да на мачте привязанным! | 5 |
-| К. | Я тут, пожалуй, подожду. Ты глянь, есть там чего или нет. | audacity |
-| Я; | Ладно, я зайду. А ты — берегись летучих мышей! | 4 |
+| К! | Uważaj na głowę! Jeszcze cię jakiś kamień z góry zabije. |  |
+| К! | Nie cierpię tych jaskiń. Nie ma w nich czym oddychać. Co innego sztorm, kiedy człowiek przywiąże się do masztu! |  |
+| К. | Ja tu chyba poczekam. Zobacz, czy coś tam jest. |  |
+| Я; | Dobra, wejdę. A ty uważaj na nietoperze! |  |
 # cape_grotto_planks_found
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я. | А тут и правда логово пирата! И есть доски. | 4 |
-| Я. | Тут есть доски. Интересно, чьё это логово?  | 4 |
+| Я. | To naprawdę kryjówka pirata! I są tu deski. |  |
+| Я. | Są tu deski. Ciekawe, czyja to kryjówka? |  |
 # planks_in_grotto
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К? | Ну как? | 5 |
-| Я. | Там и правда скрывался пират. Остались ящики, бочки. | 4 |
-| К? | На доски пойдёт. Готов тащить? | 5 |
+| К? | No i jak? |  |
+| Я. | Naprawdę ukrywał się tam pirat. Zostały po nim skrzynie i beczki. |  |
+| К? | Na deski się nadadzą. Gotów dźwigać? |  |
 # planks_barn
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К. | Тут источник! Без пресной воды не останемся. И наконец-то я смою эту чёртову соль с лица! | 4 |
-| К? | Загляни в сарай, есть там что? | 4 |
+| К. | Tu jest źródło! Słodkiej wody nam nie zabraknie. I wreszcie zmyję z twarzy tę cholerną sól! |  |
+| К? | Zajrzyj do szopy. Jest tam coś? |  |
 # barn_planks_found
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я. | Бочки и ящики. На доски сгодится. | 5 |
+| Я. | Beczki i skrzynie. Będą z tego deski. |  |
 # planks_in_barn
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К? | Ну что там? | 5 |
-| Я. | То что нужно. Старые ящики, бочки.  | 5 |
-| К. | Пойдёт на доски. Готов тащить? | 4 |
+| К? | No i co tam? |  |
+| Я. | To, czego nam trzeba. Stare skrzynie i beczki. |  |
+| К. | Będą z tego deski. Gotów dźwigać? |  |
 
 
 # planks_forest
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К? | Идём в лес? Ты уверен? | 4 |
-| К; | Мой топор, конечно, хорош, но эти столетние деревья мы не повалим, если ты об этом подумал. | 3 |
-| К; | А эти опавшие ветки... Они никуда не годятся. Это же труха!  | 4 |
-| К. | И чёрт его знает, кто водится в этом лесу. Давай оставим этот вариант напоследок. А сейчас пройдёмся по побережью. | 4 |
+| К? | Do lasu? Na pewno? |  |
+| К; | Topór mam porządny, ale tych stuletnich drzew nie zetniemy, jeśli o tym myślisz. |  |
+| К; | A te połamane gałęzie... Do niczego się nie nadają. To samo próchno! |  |
+| К. | I diabli wiedzą, co w tym lesie siedzi. Zostawmy go na koniec. Teraz przejdźmy się wzdłuż brzegu. |  |
 # planks_boat
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К? | Назад? Ты же не думаешь пустить лодку на доски? | 5 |
-| К! | Дружище, я ещё планирую вернуться отсюда! | 5 |
-| Я; | Ты что, я и подумать не мог! Просто осматриваюсь. | 5 |
-| К. | Ладно, как знаешь. Я тут подожду. | 5 |
+| К? | Wracamy? Chyba nie chcesz rozebrać łodzi na deski? |  |
+| К! | Przyjacielu, ja jeszcze zamierzam stąd wrócić! |  |
+| Я; | Coś ty, nawet mi to przez myśl nie przeszło! Tylko się rozglądam. |  |
+| К. | Dobra, jak chcesz. Poczekam tutaj. |  |
 # planks_too_far
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К. | Постой! Кажется, мы зашли слишком далеко. | 4 |
-| К. | Думаю, нужно искать ближе. | 5 |
+| К. | Stój! Chyba zaszliśmy za daleko. |  |
+| К. | Lepiej poszukać bliżej. |  |
 
 ## alert
 
@@ -165,62 +165,62 @@
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я. | Я нашёл, где взять доски. | 4 |
-| К? | Да? Я уж подумал, что ты сбежал! | 5 |
-| К. | Ладно, покажи, где они. И потащим к мосту. | 4 |
+| Я. | Wiem, skąd wziąć deski. |  |
+| К? | Tak? Już myślałem, że zwiałeś! |  |
+| К. | Dobra, pokaż gdzie. Zaniesiemy je do mostu. |  |
 
 # planks_deliver_ready
 
 | Кто | Реплика          | VO  |
 | --- | ---------------- | --- |
-| Я   | Готов, потащили. | 3   |
+| Я   | Gotów. Bierzmy się do noszenia. |  |
 
 # planks_deliver_pause
 
 | Кто | Реплика                           | VO     |
 | --- | --------------------------------- | ------ |
-| Я   | Хочу ещё немного осмотреться тут. | 4      |
-| Ка; | Как знаешь. Я подожду.            | 4 klik |
+| Я   | Chcę się tu jeszcze trochę rozejrzeć. |  |
+| Ка; | Jak chcesz. Poczekam. |  |
 
 # planks_deliver_reminder
 
 | Кто | Реплика                     | VO  |
 | --- | --------------------------- | --- |
-| Ка? | Ну что? Готов тащить доски? | 4 |
+| Ка? | No i co? Gotów dźwigać deski? |  |
 
 
 # planks_found_but_not_delivered
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Б! | Чего вы там так долго? | 4 |
-| Я. | Я нашёл доски. | 5 |
-| Б! | Да? Тогда почему они ещё не здесь? | 5 |
-| Я; | Спокойно, всё схвачено. Сейчас принесём. | 5 |
+| Б! | Co wy tam tak długo robicie? |  |
+| Я. | Znalazłem deski. |  |
+| Б! | Tak? To czemu ich tu jeszcze nie ma? |  |
+| Я; | Spokojnie, wszystko załatwione. Zaraz je przyniesiemy. |  |
 # observe_rope_bridge
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я; | Ну вот, пропустил всё самое интересное. | 4 |
+| Я; | No proszę, przegapiłem całą zabawę. |  |
 # bridge_overcome
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Б! | Не расслабляйтесь! Мы ещё не на месте. | 4 |
-| Б. | Ещё непонятно, насколько сложным будет спуск к кораблю. | 4 |
-| Я? | Надеюсь, у нас ещё достаточно верёвки. | 4 |
-| К. | Часть верёвки и правда ушла на мост. Но у меня ещё достаточно. | 4 |
-| Б. | Лучше бы её не расходовать каждые сто метров. | 4 |
-| К! | А что я тут сделаю? Не я же этот мост обвалил! | 4 |
-| Б! | Идём дальше! Впереди подъём. | 4 |
+| Б! | Nie rozluźniajcie się! Jeszcze nie dotarliśmy na miejsce. |  |
+| Б. | Wciąż nie wiemy, jak trudno będzie zejść do statku. |  |
+| Я? | Mam nadzieję, że zostało nam dość liny. |  |
+| К. | Trochę liny rzeczywiście poszło na most. Ale mam jeszcze sporo. |  |
+| Б. | Lepiej, żebyśmy nie zużywali jej co sto metrów. |  |
+| К! | A co ja na to poradzę? Przecież to nie ja zawaliłem ten most! |  |
+| Б! | Dalej! Przed nami podejście. |  |
 # delivering_planks_video
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К! | Чёрт! Они тяжелее, чем я думал. | 5 |
-| Я? | Так зачем ты взял сразу все? | 5 |
-| К. | Я не хочу ходить два раза. | 5 |
-| Я; | Ну тогда терпи и тащи. | 5 |
+| К! | Cholera! Cięższe, niż myślałem. |  |
+| Я? | To po co wziąłeś wszystkie naraz? |  |
+| К. | Nie będę chodził dwa razy. |  |
+| Я; | No to zaciśnij zęby i nieś. |  |
 
 # rope_bridge_earthquake
 

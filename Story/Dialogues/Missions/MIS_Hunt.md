@@ -2,108 +2,108 @@
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Б! | Похоже, мы тут встряли. | 4 |
-| Б. | Не будем терять времени. Пока он туда лезет — пойдём, поохотимся. | 3 |
-| Б; | Нам ещё чем-то обедать, а грызть вяленое мясо я не желаю. | 4 |
-| Б. | Поможешь мне освежевать тушу. | 4 |
-| Я; | Что ж, всё лучше чем сидеть без дела. | 4 |
-| Б. | Следуй за мной! | 5 |
+| Б! | Wygląda na to, że utknęliśmy. |  |
+| Б. | Nie traćmy czasu. Póki on tam włazi, pójdziemy na polowanie. |  |
+| Б; | Trzeba coś zjeść, a nie mam ochoty żuć suszonego mięsa. |  |
+| Б. | Pomożesz mi oprawić zwierzynę. |  |
+| Я; | Cóż, lepsze to niż siedzenie bezczynnie. |  |
+| Б. | Za mną! |  |
 # hunt_status_butch
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Б. | Разделай тушу и тащи к мосту. | 4 |
+| Б. | Opraw zwierzynę i zanieś mięso do mostu. |  |
 # hunt_status_follow
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Б. | Надо добыть зверя. Идём. | 5 |
-| К. | Идите на охоту. А я пока перелезу на ту сторону и закреплю верёвки. | 4 |
+| Б. | Trzeba upolować zwierzynę. Chodź. |  |
+| К. | Idźcie na polowanie. Ja w tym czasie przejdę na drugą stronę i zamocuję liny. |  |
 # molerat_hole
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Б? | Похоже, это нора кротокрысов. Имел с ними дело? | 5 |
-| Я. | Доводилось. | 4 |
-| Б. | С них можно добыть жир. Под пузом толстая прослойка. Пригодится, чтобы факела сделать. | 4 |
+| Б? | Wygląda na norę kretoszczurów. Miałeś już z nimi do czynienia? |  |
+| Я. | Zdarzało się. |  |
+| Б. | Można z nich pozyskać tłuszcz. Pod brzuchem mają grubą warstwę. Przyda się do wyrobu pochodni. |  |
 
 ## cleared
 
 | Кто | Реплика                                                                                | VO  |
 | --- | -------------------------------------------------------------------------------------- | --- |
-| Б.  | Этой добычи нам хватит сполна.                                                         | 4   |
-| Б?  | Освежевать туши сможешь?                                                               | 4   |
-| Я.  | Конечно.                                                                               | 4   |
-| Б.  | Тогда за дело. И тащи к мосту. А я пойду, посмотрю, как там твой приятель справляется. | 2   |
+| Б.  | Tyle zwierzyny nam w zupełności wystarczy. |  |
+| Б?  | Umiesz oprawić tusze? |  |
+| Я.  | Pewnie. |  |
+| Б.  | No to do roboty. Zanieś mięso do mostu. Pójdę sprawdzić, jak sobie radzi twój przyjaciel. |  |
 # hunt_shadowbeast_dead
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Б! | Ты с ума сошёл? Эта тварь легко могла нас убить! | 5 |
-| Я. | Но ведь не убила, да? | 5 |
-| Б. | Это невероятная удача. Без арбалета у нас не было бы ни единого шанса. | 5 |
+| Б! | Oszalałeś? Ta bestia mogła nas zabić! |  |
+| Я. | Ale nie zabiła, prawda? |  |
+| Б. | Mieliśmy niebywałe szczęście. Bez kuszy nie mielibyśmy żadnych szans. |  |
 # hunt_butcher_molerat
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я; | Бедная животина, отродясь тут людей не видала. | 5 |
-| Я; | Но мяско, да пожарить! | 4 |
-| Кр. | А ты, стало быть, людей повидал достаточно? | 4 |
-| Я? | Чего?.. | 4 |
-| Кр. | Ну так что? Стоило оно того? | 4 |
-| Я; | Ты вообще сдох. | 5 |
-| Кр. | Зато жил свободно. Грязно, голодно — но свободно. | 4 |
-| Кр. | А тобой командуют, как ручной шавкой.  | 4 |
-| Кр. | Один приказал — и ты уже роешься у меня в брюхе, пока он бережёт свои чистые ручки. | 4 |
-| Я; | Да что ты вообще можешь обо мне знать? Ты просто груда мяса и костей. Тварь без мозгов и сознания. | 4 |
-| Кр. | Ты — это я. Или я — это ты. Просто чуть позже... Приятного аппетита. | 5 |
+| Я; | Biedne zwierzę. Pewnie nigdy w życiu nie widziało człowieka. |  |
+| Я; | Ale mięsko będzie w sam raz na ogień! |  |
+| Кр. | A ty się już ludzi dość naoglądałeś? |  |
+| Я? | Co?.. |  |
+| Кр. | No i jak? Warto było? |  |
+| Я; | Przecież zdechłeś. |  |
+| Кр. | Za to żyłem wolny. W brudzie, o głodzie, ale wolny. |  |
+| Кр. | A tobą pomiatają jak kundlem. |  |
+| Кр. | Jeden rozkazał, a ty już grzebiesz mi w brzuchu, żeby on sobie rączek nie pobrudził. |  |
+| Я; | Co ty w ogóle możesz o mnie wiedzieć? Jesteś kupą mięsa i kości. Zwierzę bez rozumu i świadomości. |  |
+| Кр. | Ty to ja. Albo ja to ty. Tylko trochę później... Smacznego. |  |
 # hunt_butcher_shadowbeast
 
 | Кто | Реплика                                                                 | VO  |
 | --- | ----------------------------------------------------------------------- | --- |
-| Я;  | Вот же громадина… Скольких ты тут порвал?                               | 4   |
-| Мр. | Меньше, чем ты думаешь.                                                 | 4   |
-| Я?  | Чего?..                                                                 | 4   |
-| Мр. | Не смотри так. Смерть иногда делает существ разговорчивее.              | 4   |
-| Я;  | Для забитого зверя ты слишком дружелюбен.                               | 4   |
-| Мр. | Ты победил. Да и смерть - не худшее, что случается с хищником.          | 4   |
-| Я?  | И что же может быть хуже смерти?                                        | 4   |
-| Мр. | Жить без собственной воли. Убивать по чужому приказу.                   | 4   |
-| Мр. | И однажды понять, что от тебя самого ничего не осталось.                | 4   |
+| Я;  | Ale z ciebie bydlę... Ilu tu rozszarpałeś? |  |
+| Мр. | Mniej, niż myślisz. |  |
+| Я?  | Co?.. |  |
+| Мр. | Nie patrz tak. Po śmierci niektórzy robią się bardziej rozmowni. |  |
+| Я;  | Jak na zabitą bestię jesteś całkiem przyjazny. |  |
+| Мр. | Wygrałeś. A śmierć to nie najgorsze, co może spotkać drapieżnika. |  |
+| Я?  | A co może być gorsze od śmierci? |  |
+| Мр. | Żyć bez własnej woli. Zabijać na cudzy rozkaz. |  |
+| Мр. | I pewnego dnia zrozumieć, że nic już z ciebie nie zostało. |  |
 | Я.  | ...                                                                     | 4   |
-| Мр. | Ладно… Забирай мясо, шкуру, трофеи.                                     | 4   |
-| Мр. | Удачи тебе, человек. В ваших землях она нужна куда больше, чем в наших. | 5   |
+| Мр. | No dobrze... Bierz mięso, skórę i trofea. |  |
+| Мр. | Powodzenia, człowieku. W waszych stronach przyda ci się bardziej niż w naszych. |  |
 # jerky
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я? | А что не так с вяленым мясом? | v2 |
-| Б? | С ним всё в порядке. Но если есть возможность зажарить свежатины — то кто откажется? | v2 |
-| Б. | А вяленое мясо оставим на крайний случай. Кто знает, управимся ли до заката. | v2 |
+| Я? | A co jest nie tak z suszonym mięsem? |  |
+| Б? | Nic. Ale skoro można upiec świeże, to kto by odmówił? |  |
+| Б. | Suszone zostawimy na czarną godzinę. Kto wie, czy uwiniemy się przed zmrokiem. |  |
 # hunt_finally_meat
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Б. | Где ты пропадал? Нам надо двигаться дальше. | 4 |
-| Я; | Да вот, несу мясо. | 4 |
-| Б. | Отлично. Давай сюда. Позже разведём костёр. | 4 |
+| Б. | Gdzie się podziewałeś? Musimy ruszać dalej. |  |
+| Я; | Przyniosłem mięso. |  |
+| Б. | Świetnie. Dawaj. Później rozpalimy ognisko. |  |
 # hunt_finally_low_meat
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Б! | Где ты пропадал? И где добыча? | 4 |
-| Я; | Это всё мясо, что я донёс. | 4 |
-| Б? | Да уж, негусто. Волкам всё оставил? | 2 |
-| Б. | Ладно, неважно. Мы не пировать сюда пришли. | 4 |
+| Б! | Gdzie się podziewałeś? I gdzie zdobycz? |  |
+| Я; | To całe mięso, jakie udało mi się donieść. |  |
+| Б? | Marnie. Resztę zostawiłeś wilkom? |  |
+| Б. | Dobra, nieważne. Nie przyszliśmy tu ucztować. |  |
 # hunt_finally_no_meat
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Б! | Где ты пропадал? И где добыча? | 4 |
-| Я; | Я съел всё мясо… | 4 |
-| Б! | Ты дурак? Сырое? | 4 |
-| Я. | А что? Сковородки у нас все равно нет. | 4 |
-| Б; | Ты меня удивляешь. Следующего зверя будешь сам добывать. | 4 |
+| Б! | Gdzie się podziewałeś? I gdzie zdobycz? |  |
+| Я; | Zjadłem całe mięso... |  |
+| Б! | Zgłupiałeś? Na surowo? |  |
+| Я. | A co? I tak nie mamy patelni. |  |
+| Б; | Zaskakujesz mnie. Następną zwierzynę upolujesz sam. |  |
 # baron_hurry_up
 
 | Кто | Реплика | VO |
@@ -117,10 +117,10 @@
 
 | Кто | Реплика                                                                                               | VO  |
 | --- | ----------------------------------------------------------------------------------------------------- | --- |
-| Я;  | Какой у тебя большой арбалет!                                                                         | 3   |
-| Б.  | Люблю поохотиться. Это успокаивает. А потом можно с холодной головой делами заниматься.               | 3   |
-| Я?  | Можешь научить меня стрелять из арбалета?                                                             | 4   |
-| Б;  | Тебя? Не пойми неправильно, но ты ещё вчера был под стражей. А с такой игрушкой можно наворотить дел. | 4   |
+| Я;  | Ale masz wielką kuszę! |  |
+| Б.  | Lubię polować. To mnie uspokaja. Potem mogę zająć się interesami z chłodną głową. |  |
+| Я?  | Nauczysz mnie strzelać z kuszy? |  |
+| Б;  | Ciebie? Nie zrozum mnie źle, ale jeszcze wczoraj byłeś pod strażą. A taką zabawką można narobić kłopotów. |  |
 
 # cooked
 
@@ -130,17 +130,17 @@
 
 | Кто | Реплика                                     | VO  |
 | --- | ------------------------------------------- | --- |
-| Ба  | Вот ты где! Держи — сочная нога кротокрыса. | 4   |
-| Ба  | Только-только с огня.                       | 4   |
-| Я   | Благодарю.                                  | 5   |
+| Ба  | Tu jesteś! Masz, soczyste udko kretoszczura. |  |
+| Ба  | Prosto z ognia. |  |
+| Я   | Dzięki. |  |
 |     |                                             |     |
 |     |                                             |     |
 ## shadowbeast
 
 | Кто | Реплика                                     | VO  |
 | --- | ------------------------------------------- | --- |
-| Ба  | Вот ты где! Держи — мясо мракориса.         | 4   |
-| Ба; | Где ты ещё такое попробуешь?                | 5   |
-| Ба; | Получилось жестковатым, но зато какой вкус! | 4   |
-| Я   | Благодарю.                                  | 5   |
+| Ба  | Tu jesteś! Masz, mięso cieniostwora. |  |
+| Ба; | Gdzie jeszcze czegoś takiego spróbujesz? |  |
+| Ба; | Trochę twarde wyszło, ale za to co za smak! |  |
+| Я   | Dzięki. |  |
 |     |                                             |     |
