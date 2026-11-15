@@ -17,3 +17,6 @@
 #☑️ вставить ор чаек на побережье
 
 #☑️ Отправить баг-репорт авторам Gothic Steam Workshop Launcher: `[OVERRIDES]` не применяются у TheReef с `--modinilanguages` (предполагаемая причина — обработчик читает только одиночный `modini`). Дальность временно исправлена в скриптах. Подробности и диагностика: [чат «Проверить VobFarClip в Steam-билде»](codex://threads/01a196ae-e742-7c01-93b1-6d1b5923b606). Репорт: https://steamcommunity.com/workshop/discussions/?appid=65540
+
+#☑️ проверить замену / \ в change level trigger; и заменить на reefcoast если фикс фикс (вылезает ошибка на переходе с интро)
+#☑️ в main-pl сейчас вручную скопированы compiled zen, надо либо добавить эвристики при паковке и предупреждать либо не делать симлинк на worktree worlds; 
