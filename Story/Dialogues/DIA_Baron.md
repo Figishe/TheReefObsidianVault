@@ -3,18 +3,18 @@
 
 | Кто | Реплика                                                             | VO  |
 | --- | ------------------------------------------------------------------- | --- |
-| Б?  | Этот доспех. Где ты нашёл его?                                      | 4   |
-| Б.  | Вы же искали доски. Кого вы там ограбили?                           | 5   |
-| Я.  | Я нашёл пиратский тайник. И там в сундуке был этот доспех.          | 5   |
-| Б;  | Неплохая находка, хотя тебе и не по статусу носить их.              | 5   |
-| Б.  | Впрочем, мы не в городе. Отложим формальности, сейчас важно другое. | 4   |
+| Б?  | Ta zbroja. Gdzie ją znalazłeś?                                      |     |
+| Б.  | Mieliście szukać desek. Kogoście tam obrabowali?                    |     |
+| Я.  | Znalazłem piracką skrytkę. Ta zbroja była w skrzyni.                |     |
+| Б;  | Niezłe znalezisko, choć taka zbroja nie przystoi komuś o twojej pozycji. |     |
+| Б.  | Zresztą nie jesteśmy w mieście. Odłóżmy formalności, mamy teraz ważniejsze sprawy. |     |
 
 
 # camp_armor_status
 | Кто | Реплика                                                       | VO  |
 | --- | ------------------------------------------------------------- | --- |
-| Я.  | Он лежал в этой хижине.                                       | 3   |
-| Б;  | Тут был старый аванпост. Поразительно, что его не разграбили. | 3   |
+| Я.  | Leżała w tej chacie.                                          |     |
+| Б;  | Była tu kiedyś strażnica. Aż dziw, że jej nie splądrowano.    |     |
 
 # comment
 
@@ -23,25 +23,25 @@
 
 | Кто | Реплика                                                                                                        | VO  |
 | --- | -------------------------------------------------------------------------------------------------------------- | --- |
-| Я   | Я нашёл приказ о грузе.                                                                                        | 5   |
-| Ба? | И что?                                                                                                         | 5   |
-| Я   | Тут говорится, что груз — это военная тайна.                                                                   | 5   |
-| Ба; | Значит, так оно и есть.                                                                                        | 4   |
-| Ба  | Я же не просто так вам не говорю подробностей о нём.                                                           | 4   |
-| Ба  | Ты пойми, ничего личного. Тут платят не за лишние вопросы.                                                     | 3   |
-| Ба  | Если бы все болтали об этой перевозке — пираты бы разгромили корабль ещё раньше, чем он нарвался на эти скалы. | 4   |
+| Я   | Znalazłem rozkaz w sprawie ładunku.                                                                            |     |
+| Ба? | I co z tego?                                                                                                   |     |
+| Я   | Tu napisali, że ładunek to tajemnica wojskowa.                                                                 |     |
+| Ба; | Widocznie tak jest.                                                                                            |     |
+| Ба  | Mam powody, żeby nie mówić wam o szczegółach.                                                                  |     |
+| Ба  | Zrozum, to nic osobistego. Nie płacą nam za zadawanie pytań.                                                   |     |
+| Ба  | Gdyby wszyscy rozpowiadali o tym transporcie, piraci roznieśliby statek, zanim wpadł na te skały.              |     |
 |     |                                                                                                                |     |
 ## weather_report
 [[Запись штурмана о погоде]]
 
 | Кто | Реплика                                                               | VO  |
 | --- | --------------------------------------------------------------------- | --- |
-| Я   | Я нашёл записи штурмана.                                              | 4   |
-| Ба? | И?                                                                    | 4   |
-| Я   | Из них ясно, что если бы капитан прислушался к его предупреждениям... | 4   |
-| Ба! | Задним числом всем всё ясно!                                          | 4   |
-| Ба  | Не надо очернять капитана. Он был достойным человеком.                | 4   |
-| Ба  | Жаль, что погиб тут.                                                  | 4   |
+| Я   | Znalazłem notatkę nawigatora.                                         |     |
+| Ба? | I?                                                                    |     |
+| Я   | Wynika z niej, że gdyby kapitan posłuchał jego ostrzeżeń...           |     |
+| Ба! | Po fakcie każdy jest mądry!                                           |     |
+| Ба  | Nie szargaj imienia kapitana. To był porządny człowiek.               |     |
+| Ба  | Szkoda, że tu zginął.                                                 |     |
 ## winch_report
 [[Ведомость неисправности лебёдки]]
 

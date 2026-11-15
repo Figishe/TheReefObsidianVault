@@ -71,12 +71,12 @@
 
 | Кто | Реплика                                                | VO  |
 | --- | ------------------------------------------------------ | --- |
-| Я   | Я встретил отшельника.                                 | 3   |
-| Я   | Он живёт тут, неподалёку.                              | 5   |
-| Ка; | Надеюсь, он не претендует на груз с корабля.           | 4   |
-| Я   | Кажется, ему нет дела до наживы. Старик выжил из ума.  | 3   |
-| Я   | Постоянно что-то бормочет. Будто взволнован крушением. | 4   |
-| Ка  | Может, он видел, что произошло с кораблём.             | 4   |
+| Я   | Spotkałem pustelnika.                                  |     |
+| Я   | Mieszka tu niedaleko.                                  |     |
+| Ка; | Oby nie rościł sobie praw do ładunku ze statku.        |     |
+| Я   | Chyba mu nie zależy na zysku. Staruch postradał zmysły. |     |
+| Я   | Ciągle coś mamrocze. Jakby nie mógł się otrząsnąć po katastrofie. |     |
+| Ка  | Może widział, co się stało ze statkiem.                |     |
 |     |                                                        |     |
 
 # alchemy
