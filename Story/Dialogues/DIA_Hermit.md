@@ -4,20 +4,20 @@
 
 | Кто | Реплика                         | VO  |
 | --- | ------------------------------- | --- |
-| О.  | Гости тут нечасто у меня.       | 3   |
-| О?  | Слышал? Слышал, как волна бьёт? | khe |
-| Я.  | Слышал, сильно бьёт. Шторм был. | 4   |
-| О!  | Был, был! Тут много чего было!  | 3   |
-| О?  | А ты - зачем пришёл? Надо что?  | khe |
+| О.  | Rzadko mam tu gości.            |     |
+| О?  | Słyszałeś? Słyszałeś, jak fala bije? |     |
+| Я.  | Słyszałem, mocno bije. Był sztorm. |     |
+| О!  | Był, był! Co tu się nie działo! |     |
+| О?  | A ty po co przyszedłeś? Czegoś ci trzeba? |     |
 
 # live_alone
 
 | Кто | Реплика                                    | VO  |
 | --- | ------------------------------------------ | --- |
-| Я?  | Ты живёшь тут один?                        | 4   |
-| О!  | Один, давно один. А ты вот не один пришёл! | 3   |
-| Я?  | Откуда ты знаешь?                          | 5   |
-| О.  | Смотреть надо на всё, да издалека!         | 5   |
+| Я?  | Mieszkasz tu sam?                          |     |
+| О!  | Sam, od dawna sam. A tyś nie przyszedł sam! |     |
+| Я?  | Skąd wiesz?                                |     |
+| О.  | Trzeba się wszystkiemu przyglądać. Z daleka! |     |
 
 
 
@@ -25,13 +25,13 @@
 
 | Кто | Реплика                                   | VO  |
 | --- | ----------------------------------------- | --- |
-| Я?  | Ты видел крушение?                        | 3   |
-| О!  | Я много чего видел! А что тебе мои глаза? | 4   |
-| Я.  | Просто хочу узнать, что тут произошло.    | 4   |
-| О?  | А как узнаешь, если тебя тут не было?     | 4   |
-| Я.  | Поэтому я и спрашиваю тебя.               | 4   |
-| О.  | А я тут был. Не там, не на корабле.       | 3   |
-| О!  | О корабле мертвецов теперь спрашивай!     | 3   |
+| Я?  | Widziałeś, jak statek się rozbił?         |     |
+| О!  | Wiele widziałem! A co ci po moich oczach? |     |
+| Я.  | Chcę tylko wiedzieć, co się tu stało.     |     |
+| О?  | A skąd masz wiedzieć, skoro cię tu nie było? |     |
+| Я.  | Dlatego cię pytam.                        |     |
+| О.  | A ja tu byłem. Nie tam, nie na statku.    |     |
+| О!  | O statek to teraz wypytuj umarłych!       |     |
 
 # shipwreck_mutter
 
@@ -50,23 +50,23 @@
 
 | Кто | Реплика                                                         | VO  |
 | --- | --------------------------------------------------------------- | --- |
-| Я   | Расскажи, как ты живёшь здесь.                                  | 4   |
-| От  | Как живу, как живу. Потихоньку.                                 | 4   |
-| Я?  | Ты всегда тут жил?                                              | 4   |
-| От  | Не всегда. И в городе жил. Магию там изучал.                    | 4   |
-| От! | Да вот люди-то жадные до магии!                                 | 4   |
-| Я?  | Жадные до магии?                                                | 4   |
-| От  | Только о корысти и думают. Им знание - лишь инструмент.         | 5   |
-| От  | Любой маг ведь королю подчиняется.                              | 4   |
-| От  | Кому-то и нормально. Решать не своей головой. А платить своей.  | 3   |
-| От  | А у меня голова своя, мне своей достаточно. С ней бы совладать. | 5   |
-| Я?  | Так ты ушёл из города?                                          | 4   |
-| От  | Ушёл я, ушёл, ушёл. Давно ушёл. Отстроил тут хозяйство.         | 3   |
-| От  | Тогда ещё по дороге тут караваны ходили. Торговали.             | 4   |
-| От  | Потом землю трясло, трясло. Камни, волны.                       | 5   |
-| От  | И всё. Перестали по ней ходить.                                 | 4   |
-| Я?  | И ты тут живёшь совсем один?                                    | 4   |
-| От  | А мне и так хорошо.                                             | 5   |
+| Я   | Opowiedz, jak ci się tu żyje.                                   |     |
+| От  | Jak mi się żyje, jak mi się żyje. Pomału.                       |     |
+| Я?  | Zawsze tu mieszkałeś?                                           |     |
+| От  | Nie zawsze. Mieszkałem też w mieście. Zgłębiałem tam magię.     |     |
+| От! | Tylko że ludzie są łasi na magię!                               |     |
+| Я?  | Łasi na magię?                                                  |     |
+| От  | Myślą tylko o zysku. Wiedza to dla nich tylko narzędzie.        |     |
+| От  | Każdy mag przecież podlega królowi.                             |     |
+| От  | Niektórym to pasuje. Ktoś za nich decyduje, a płacą własną głową. |     |
+| От  | A ja mam swoją głowę i starczy mi tej jednej. Byle nad nią zapanować. |     |
+| Я?  | Więc odszedłeś z miasta?                                        |     |
+| От  | Odszedłem, odszedłem, odszedłem. Dawno temu. Urządziłem się tutaj. |     |
+| От  | Jeszcze wtedy tą drogą jeździły karawany. Handlowały.           |     |
+| От  | Potem ziemia się trzęsła i trzęsła. Kamienie, fale.             |     |
+| От  | I tyle. Przestali tędy jeździć.                                 |     |
+| Я?  | I mieszkasz tu zupełnie sam?                                    |     |
+| От  | A mnie tak dobrze.                                              |     |
 # met_hermit
 
 | Кто | Реплика                                                | VO  |
@@ -86,47 +86,47 @@
 
 | Кто | Реплика                                                              | VO  |
 | --- | -------------------------------------------------------------------- | --- |
-| Я?  | Ты разбираешься в алхимии?                                           | 4   |
-| От? | Ну а как иначе?                                                      | 4   |
-| От  | Земля меня кормит и лечит, и сил даёт. И тебе могу настойку сварить. | 3   |
-| От  | Ты семена бука пройдись, поищи. Они любой экстракт усилят!           | 5   |
-| От  | Можно, конечно, и сырой мох жевать - если нравится.                  | 5   |
+| Я?  | Znasz się na alchemii?                                               |     |
+| От? | A jakże by inaczej?                                                  |     |
+| От  | Ziemia mnie żywi, leczy i daje mi siłę. Tobie też mogę uwarzyć miksturę. |     |
+| От  | Rozejrzyj się za nasionami czerwonego buka. Wzmocnią każdy wyciąg!   |     |
+| От  | Można też żuć surowy mech, jak kto lubi.                             |     |
 
 
 ## cook_me
 
 | Кто | Реплика      | VO  |
 | --- | ------------ | --- |
-| Я   | Свари мне... | 5   |
+| Я   | Uwarz mi...  |     |
 
 ## cook_str
 | Кто | Реплика    | VO  |
 | --- | ---------- | --- |
-| Я   | Зелье силы | 5   |
+| Я   | Miksturę siły |     |
 
 ## cook_dex
 | Кто | Реплика        | VO  |
 | --- | -------------- | --- |
-| Я   | Зелье ловкости | 5   |
+| Я   | Miksturę zręczności |     |
 
 ## not_enough_ingredients
 | Кто | Реплика                      | VO  |
 | --- | ---------------------------- | --- |
-| От  | Тут не хватает ингредиентов! | 4   |
+| От  | Brakuje składników!          |     |
 ## seek_moss
 
 | Кто | Реплика         | VO  |
 | --- | --------------- | --- |
-| От! | Мха ещё набери! | 3   |
+| От! | Nazbieraj jeszcze mchu! |     |
 
 ## seek_berry
 
 | Кто | Реплика                   | VO  |
 | --- | ------------------------- | --- |
-| От! | Ягод надо больше набрать! | 5   |
+| От! | Trzeba więcej jagód!      |     |
 
 ## seek_seeds
 
 | Кто | Реплика            | VO  |
 | --- | ------------------ | --- |
-| От! | Семена бука нужны. | 4   |
+| От! | Potrzeba nasion czerwonego buka. |     |

@@ -15,53 +15,53 @@
 
 | Кто | Реплика                                                              | VO  |
 | --- | -------------------------------------------------------------------- | --- |
-| Я   | О каких крыльях ты говоришь?                                         | 4   |
-| От! | Ловец ветра! Он из крыльев.                                          | 4   |
-| Я.  | Ловец ветра?                                                         | 4   |
-| От! | Да, да, показывает ветер! Но нужны крылья.                           | 4   |
-| От. | Старый истрепался. Никуда не годится.                                | 4   |
-| От! | А шершни опасные! Яд сильный!                                        | 4   |
-| Я?  | Ты делаешь эти штуки из крыльев шершней?                             | 5   |
-| От! | Да, из них! Берёшь да вырываешь крылья! Они тонкие, прочные.         | 4   |
-| Я;  | Никогда бы не подумал, что их крылья кому-то полезны.                | 4   |
-|     | *(учится добывать крылья шершней)*                                   |     |
-| От; | Всё полезно, что в рот полезло.                                      | 5   |
-| От! | У озера шершней полно. Прям вот рой!                                 | 5   |
-| От! | Но там паскудный ящер поселился. Проходу не даёт. Изжарит до костей. | 4   |
+| Я   | O jakich skrzydłach mówisz?                                          |     |
+| От! | Łapacz wiatru! Ze skrzydeł się go robi.                              |     |
+| Я.  | Łapacz wiatru?                                                       |     |
+| От! | Tak, tak, pokazuje, skąd wieje! Ale trzeba skrzydeł.                 |     |
+| От. | Stary się postrzępił. Do niczego się nie nadaje.                     |     |
+| От! | A krwiopijce są groźne! Mają silny jad!                              |     |
+| Я?  | Robisz to ze skrzydeł krwiopijców?                                   |     |
+| От! | Tak, z nich! Bierzesz i wyrywasz skrzydła! Cienkie są, ale mocne.    |     |
+| Я;  | Nie pomyślałbym, że komuś się przydadzą ich skrzydła.                |     |
+|     | *(uczy się pozyskiwać skrzydła krwiopijców)*                                   |     |
+| От; | Wszystko się zda, co się do gęby da.                                 |     |
+| От! | Nad jeziorem aż roi się od krwiopijców! Cały rój!                    |     |
+| От! | Tylko że paskudny jaszczur się tam zadomowił. Nie daje przejść. Spali cię na węgiel. |     |
 |     |                                                                      |     |
 ## deliver_wings
 
 | Кто | Реплика                                  | VO  |
 | --- | ---------------------------------------- | --- |
-| Я   | Я принёс тебе крылья шершней.            | 5   |
-| От  | Крылья? Да, да, крылья! Давай сюда!      | 5   |
-| От  | Будет новый ловец. Старый-то истрепался. | 4   |
+| Я   | Przyniosłem ci skrzydła krwiopijców.     |     |
+| От  | Skrzydła? Tak, tak, skrzydła! Dawaj tu!  |     |
+| От  | Będzie nowy łapacz. Bo stary się postrzępił. |     |
 ## firewaran_dead
 
 | Кто | Реплика                                                     | VO  |
 | --- | ----------------------------------------------------------- | --- |
-| Я   | Ящер больше тебя не побеспокоит.                            | 4   |
-| От? | А ты что, забил его? Забил?                                 | 4   |
-| Я   | Забил.                                                      | 4   |
-| От  | А я бы не посмел. Опасные же твари.                         | 4   |
-| От  | Выручил меня. К озеру ведь подход нужен. Благодарен я тебе. | 3   |
-| От  | Вот, держи, поправь здоровье.                               | 5   |
-| От! | Пей, пей, я плохого не предлагаю!                           | 4   |
-| От  | Из местных трав отвар.                                      | 4   |
+| Я   | Jaszczur już ci nie będzie przeszkadzał.                    |     |
+| От? | A co, zabiłeś go? Zabiłeś?                                  |     |
+| Я   | Zabiłem.                                                    |     |
+| От  | Ja bym się nie odważył. Groźne to bestie.                   |     |
+| От  | Pomogłeś mi. Muszę mieć jak dojść nad jezioro. Jestem ci wdzięczny. |     |
+| От  | Masz, podreperuj sobie zdrowie.                             |     |
+| От! | Pij, pij, nic złego ci nie daję!                            |     |
+| От  | Wywar z tutejszych ziół.                                    |     |
 
 ## herbs_tolerated
 
 | Кто | Реплика                                      | VO  |
 | --- | -------------------------------------------- | --- |
-| От  | Там взял, тут принёс. Равновесие, благодать. | 5   |
+| От  | Tam wziąłeś, tu przyniosłeś. Równowaga, błogość. |     |
 ## wings_reward_scroll
 
 | Кто | Реплика                                                 | VO  |
 | --- | ------------------------------------------------------- | --- |
-| От  | А я вот свиток написал. Телекинез. Держи, твоим будет.  | 4   |
-| От; | Если что силой не возьмётся — так хитростью достанется! | 3   |
-| От  | Думал шершня так тянуть - а тот рыпается, вырывается.   | 4   |
-| Я   | Благодарю. Может и пригодится мне.                      | 4   |
-| От! | Только не надо вот с ним носиться как безумец!          | 5   |
-| Я;  | Да я и подумать не мог...                               | 4   |
+| От  | A ja tu spisałem zwój. Telekineza. Masz, niech będzie twój. |     |
+| От; | Czego siłą nie weźmiesz, to sprytem zdobędziesz!        |     |
+| От  | Myślałem, że tak przyciągnę krwiopijcę, a on się szarpie i wyrywa. |     |
+| Я   | Dzięki. Może mi się przyda.                             |     |
+| От! | Tylko nie lataj z nim jak jakiś obłąkany!               |     |
+| Я;  | Nawet mi to do głowy nie przyszło...                    |     |
 
