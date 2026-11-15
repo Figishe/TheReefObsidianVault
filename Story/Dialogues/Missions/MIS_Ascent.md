@@ -18,11 +18,11 @@
 
 | Кто | Реплика                                                                      | VO  |
 | --- | ---------------------------------------------------------------------------- | --- |
-| Ка  | Смотри, как грузы раскидало.                                                 | 4   |
-| Ка? | Видишь, сколько ящиков? Может, всё ценное в них, и далеко лезть не придётся? | 4   |
-| Я;  | Думаешь, всё золото тебе под ноги насыпало?                                  | 4   |
-| Ка  | Думаю, надо осмотреть то, до чего можем дотянуться сразу.                    | 4   |
-| Ка  | Ладно, все равно лезть придётся. А тут так, может, пару монет прикарманим.   | 4   |
+| Ка  | Patrz, jak rozrzuciło ładunek. | |
+| Ка? | Widzisz, ile tu skrzyń? Może wszystkie kosztowności są w środku i nie trzeba będzie daleko włazić? | |
+| Я;  | Myślisz, że całe złoto wysypało ci się pod nogi? | |
+| Ка  | Myślę, że trzeba przejrzeć to, co mamy pod ręką. | |
+| Ка  | Dobra, i tak trzeba będzie włazić. Ale może tu przynajmniej zgarniemy parę monet. | |
 |     |                                                                              |     |
 ## to_middle
 
@@ -42,95 +42,95 @@
 
 | Кто | Реплика                                                           | VO  |
 | --- | ----------------------------------------------------------------- | --- |
-| Ка  | Да вот, думаю, как бы тут пролезть.                               | 3   |
-| Ка  | Под дождём на мачте привычно, а вот по скалам я так ещё не лазал. | 4   |
+| Ка  | Zastanawiam się, którędy tędy przeleźć. | |
+| Ка  | Na maszt w deszczu nieraz się właziło, ale po takich skałach jeszcze nie. | |
 ## status_middle_baron
 
 | Кто | Реплика                                                   | VO  |
 | --- | --------------------------------------------------------- | --- |
-| Ба; | Спроси у своего приятеля - он же там с верёвками возится. | 2   |
-| Ба  | И спасибо, что принёс травы.                              | 4   |
+| Ба; | Spytaj swojego kompana. To on się tam uwija z linami. | |
+| Ба  | I dzięki za zioła. | |
 
 ## foliant_found
 
 | Кто | Реплика                                                                                   | VO  |
 | --- | ----------------------------------------------------------------------------------------- | --- |
-| Ка  | Слушай, верёвки-то я сам прокину, не проблема. Я просто с тобой поговорить хотел наедине. | 2   |
-| Я?  | Что такое?                                                                                | 3   |
-| Ка  | Видишь, тут тоже грузы с корабля? Я, когда залез сюда, осмотрел их.                       | 4   |
-| Ка  | И нашел вот эту книгу!                                                                    | 4   |
+| Ка  | Słuchaj, z linami sam sobie poradzę. Chciałem tylko pogadać z tobą na osobności. | |
+| Я?  | O co chodzi? | |
+| Ка  | Widzisz? Tu też są rzeczy ze statku. Jak się tu wdrapałem, przejrzałem ładunek. | |
+| Ка  | I znalazłem tę księgę! | |
 
 ## foliant_give
 
 | Кто | Реплика                                                         | VO  |
 | --- | --------------------------------------------------------------- | --- |
-| Я   | Что за книга? Дай посмотреть.                                   | 3   |
-| Ка  | Держи.                                                          | 5   |
-| Ка  | Не хочу разводить панику, но у меня мурашки от этих рун.        | 4   |
-| Ка  | Я в магии ничего не смыслю. И всегда её обходил стороной.       | 5   |
-| Ка  | А тут - прямо посреди грузов - эта книга!                       | 5   |
-| Ка? | И что мне об этом думать? Вот что ТЫ думаешь?                   | 4   |
-| Ка? | Можешь сходить, узнать у Барона, что это значит?                | 4   |
-| Ка  | Я сам спрашивать не хочу на эмоциях. Подумает ещё, что я боюсь. | 5   |
+| Я   | Co to za księga? Pokaż. | |
+| Ка  | Trzymaj. | |
+| Ка  | Nie chcę siać paniki, ale od tych run mam ciarki. | |
+| Ка  | Na magii się nie znam. Zawsze trzymałem się od niej z daleka. | |
+| Ка  | A tu, w samym środku ładunku, taka księga! | |
+| Ка? | Co mam o tym myśleć? A ty co o tym myślisz? | |
+| Ка? | Możesz pójść do Barona i zapytać, co to znaczy? | |
+| Ка  | Wolę go sam nie pytać, póki się nie uspokoję. Jeszcze pomyśli, że pękam. | |
 
 ## why_foliant_scary
 
 | Кто | Реплика                                                                                       | VO  |
 | --- | --------------------------------------------------------------------------------------------- | --- |
-| Я?  | Что такого в этой книге?                                                                      | 4   |
-| Ка! | Вот именно - а что такого в этой книге? Я не знаю, ты не знаешь. Магические письмена!         | 2   |
-| Ка  | Барон тоже не дурак. Он будто знает, что ситуация под его полным контролем.                   | 5   |
-| Ка? | Что, если на корабле магический капкан? Что, если только заклинание из книги позволит пройти? | 4   |
-| Ка  | Мы не знаем, что там наверху. А Барон явно знает. И без него туда соваться опасно!            | 5   |
+| Я?  | Co takiego jest w tej księdze? | |
+| Ка! | No właśnie, co w niej jest? Ja nie wiem, ty nie wiesz. Magiczne pismo! | |
+| Ка  | Baron też nie jest głupi. Zachowuje się, jakby miał wszystko pod kontrolą. | |
+| Ка? | A jeśli na statku jest magiczna pułapka? Jeśli tylko zaklęcie z tej księgi pozwoli nam przejść? | |
+| Ка  | Nie wiemy, co jest na górze. A Baron najwyraźniej wie. Strach się tam pchać bez niego! | |
 ## foliant_dont_worry
 
 | Кто | Реплика                                                                         | VO  |
 | --- | ------------------------------------------------------------------------------- | --- |
-| Я   | Канат, это всего лишь какая-то учёная книга.                                    | 5   |
-| Я;  | Мало ли что там в ящиках ещё возили. Корабль же не из-за книги разбился.        | 4   |
-| Ка? | Думаешь, обычная книга?                                                         | 4   |
-| Я   | Ну, не обычная, конечно. Маги что-то там написали. Но это не повод волноваться. | 4   |
-| Ка  | Хочется в это верить.                                                           | 5   |
+| Я   | Węźle, to tylko jakaś uczona księga. | |
+| Я;  | Kto wie, co jeszcze wieźli w tych skrzyniach. Przecież statek nie rozbił się przez księgę. | |
+| Ка? | Myślisz, że to zwykła księga? | |
+| Я   | Może nie całkiem zwykła. Magowie coś tam napisali. Ale nie ma się czym martwić. | |
+| Ка  | Chciałbym w to wierzyć. | |
 ## is_rigger_scared
 
 | Кто | Реплика                                                                                   | VO  |
 | --- | ----------------------------------------------------------------------------------------- | --- |
-| Я?  | А ты боишься?                                                                             | 5   |
-| Ка! | Да не боюсь я! Просто я видал, на что маги способны.                                      | 5   |
-| Ка  | Может, какой-то маг этот корабль и погубил. Специально, чтобы никто не добрался до груза! | 4   |
-| Ка  | А мы лезем, как дураки, сами не знаем, куда и зачем!                                      | 4   |
+| Я?  | A ty się boisz? | |
+| Ка! | Wcale się nie boję! Po prostu widziałem, do czego magowie są zdolni. | |
+| Ка  | Może to jakiś mag rozbił ten statek. Specjalnie, żeby nikt nie dobrał się do ładunku! | |
+| Ка  | A my pchamy się jak głupcy i sami nie wiemy dokąd ani po co! | |
 |     | *Если герой рассказал что отшельник был магом*                                            |     |
-| Ка  | Кстати, ты же говорил что тот отшельник — он был магом.                                   | 4   |
-| Ка? | А что, если это его книга? А что, если это он погубил корабль?                            | 3   |
+| Ка  | Zaraz, mówiłeś przecież, że ten pustelnik był kiedyś magiem. | |
+| Ка? | A jeśli to jego księga? Jeśli to on rozbił statek? | |
 ## foliant_research_agree
 
 | Кто | Реплика                                     | VO  |
 | --- | ------------------------------------------- | --- |
-| Я   | Я разузнаю, что это за книга.               | 5   |
-| Ка  | Спасибо тебе. Не хочу я об этом думать сам. | 5   |
-| Ка  | Как чего узнаешь - возвращайся.             | 5   |
+| Я   | Dowiem się, co to za księga. | |
+| Ка  | Dzięki. Nie chcę sam łamać sobie nad tym głowy. | |
+| Ка  | Jak się czegoś dowiesz, wróć do mnie. | |
 
 ## level2_ropes_ready
 
 
 | Кто | Реплика                                                                                                       | VO  |
 | --- | ------------------------------------------------------------------------------------------------------------- | --- |
-| Ка  | У меня тут всё готово, чтобы подниматься на риф.                                                              | 4   |
-| Ка  | Только вот лестницу там закрепить не получится, будем подниматься на верёвках. Придётся вас подтянуть наверх. | 4   |
-| Я;  | Подтянуть? Не самый удобный способ.                                                                           | 5   |
-| Ка  | Времени делать ещё одну лестницу нет, темнеет. Да, придётся вас тянуть.                                       | 5   |
-| Ка  | Так что перед этим соберите всё необходимое вам на вершине!                                                   | 4   |
-| Ка! | По десять раз я не собираюсь вас тягать туда-сюда!                                                            | 4   |
-| Ка! | Собирайтесь. И пусть Барон тащит сюда свою задницу!                                                           | 4   |
+| Ка  | Wszystko gotowe, możemy się wspinać na rafę. | |
+| Ка  | Tylko drabiny tam nie zamocuję, więc pójdziemy po linach. Będę musiał was wciągnąć. | |
+| Я;  | Wciągnąć nas? Niezbyt wygodnie. | |
+| Ка  | Nie ma czasu na kolejną drabinę, robi się ciemno. Tak, będę was wciągał. | |
+| Ка  | Więc zabierzcie wszystko, co wam będzie potrzebne na górze! | |
+| Ка! | Nie będę was dziesięć razy ciągał tam i z powrotem! | |
+| Ка! | Zbierajcie się. I niech Baron ruszy tu tyłek! | |
 
 ## level2_lets_go
 
 
 | Кто | Реплика                                                          | VO  |
 | --- | ---------------------------------------------------------------- | --- |
-| Я   | Канат проложил путь наверх.                                      | 3   |
-| Я   | Он готов закинуть нас туда на верёвках.                          | 4   |
-| Ба! | Тогда что же мы медлим? Вперёд!                                  | 3   |
+| Я   | Węzeł wytyczył drogę na górę. | |
+| Я   | Może nas już wciągnąć po linach. | |
+| Ба! | Na co więc czekamy? Naprzód! | |
 |     | *Если не выполнено [[Похищение арбалета (возвращён Барону)]]*    |     |
 | Ба; | Szkoda tej kuszy. Ale trudno, po sprawie. |  |
 ## level2_ascent_ropes_video
@@ -138,51 +138,51 @@
 
 | Кто | Реплика                                         | VO  |
 | --- | ----------------------------------------------- | --- |
-| Ка? | Готов?                                          | 5   |
-| Ба! | Давай, поднимай!                                | 5   |
-| Ка! | Держись крепче! И ногами от скалы отталкивайся! | 5   |
-| Я!  | Канат, кидай верёвку!                           | -   |
-| Ка! | Лови!                                           | -   |
+| Ка? | Gotów? | |
+| Ба! | Dawaj, ciągnij! | |
+| Ка! | Trzymaj się mocno! I odpychaj się nogami od skały! | |
+| Я!  | Węźle, rzuć linę! | |
+| Ка! | Łap! | |
 
 ## level2_harpies_report
 
 | Кто | Реплика                                    | VO  |
 | --- | ------------------------------------------ | --- |
-| Ка  | Дальше я вперёд вас не полезу. Там гарпии. | 4   |
-| Ка! | Они меня одного раздерут.                  | 3   |
+| Ка  | Dalej przed wami nie pójdę. Tam są harpie. | |
+| Ка! | Samego rozszarpią mnie na strzępy. | |
 
 ## level2_harpies_no_crossbow
 
 | Кто | Реплика                                     | VO  |
 | --- | ------------------------------------------- | --- |
-| Ба  | Придётся пробиваться. Других вариантов нет. | 4   |
-| Ба  | Главное - не давайте им себя окружить.      | 3   |
+| Ба  | Przebijemy się. Nie mamy innego wyjścia. | |
+| Ба  | Tylko nie dajcie się otoczyć. | |
 |     |                                             |     |
 ## level2_harpies_crossbow
 
 | Кто | Реплика                                       | VO  |
 | --- | --------------------------------------------- | --- |
-| Ба! | Гарпии - не помеха.                           | 5   |
-| Ба; | Пара болтов - и они будут бултыхаться в море. | 4   |
-| Ба! | Вперёд! Держитесь за мной!                    | 5   |
+| Ба! | Harpie nas nie zatrzymają. | |
+| Ба; | Parę bełtów i będą się pluskać w morzu. | |
+| Ба! | Naprzód! Trzymajcie się za mną! | |
 
 ## level2_harpies_lets_attack
 
 | Кто | Реплика                                               | VO  |
 | --- | ----------------------------------------------------- | --- |
-| Ка! | Я первым не полезу туда. А вы уж между собой решайте. | 5   |
-| Ба  | Ладно, не лезь, никто тебя палками и не гонит.        | 4   |
-| Ба; | Ты, главное, верёвки береги.                          | 4   |
-| Ба? | Ну что?                                               | 4   |
+| Ка! | Ja tam pierwszy nie włażę. Sami się dogadajcie. | |
+| Ба  | Dobrze, zostań. Nikt cię tam kijem nie pędzi. | |
+| Ба; | Ty przede wszystkim pilnuj lin. | |
+| Ба? | No i co? | |
 
 ## level2_harpies_attack_hero_1st
 
 
 | Кто | Реплика                                     | VO  |
 | --- | ------------------------------------------- | --- |
-| Я   | Я пойду впереди.                            | 5   |
-| Ба; | Вот видите? Даже не пришлось тянуть жребий. | 5   |
-| Ба  | Мы пойдём следом.                           | 4   |
+| Я   | Pójdę przodem. | |
+| Ба; | Widzicie? Nawet nie trzeba było ciągnąć losów. | |
+| Ба  | Pójdziemy za tobą. | |
 
 
 
@@ -191,9 +191,9 @@
 
 | Кто | Реплика                                                  | VO  |
 | --- | -------------------------------------------------------- | --- |
-| Я   | Я тоже первым не хочу.                                   | 4   |
-| Ба? | Вы же не решили отказаться от миссии в последний момент? | 3   |
-| Ба  | Ладно, я пойду впереди. Не отставайте!                   | 4   |
+| Я   | Ja też nie chcę iść pierwszy. | |
+| Ба? | Chyba nie zamierzacie się wycofać w ostatniej chwili? | |
+| Ба  | Dobrze, pójdę przodem. Nie zostawajcie w tyle! | |
 
 
 
@@ -203,82 +203,82 @@
 
 | Кто | Реплика                                                                     | VO  |
 | --- | --------------------------------------------------------------------------- | --- |
-| Я   | Мы нашли эту книгу на скале.                                                | 3   |
-| Ба! | Дай сюда.                                                                   | 4   |
-| Ба  | Эта книга принадлежит магу и должна быть возвращена в замок.                | 4   |
-| Я;  | Магу? На корабле был маг?                                                   | 3   |
-| Ба  | Да, на корабле был маг. Если хочешь знать, только он и спасся при крушении. | 4   |
-| Ба  | По его же наводке мы и нашли место крушения.                                | 4   |
+| Я   | Znaleźliśmy tę księgę na skale. | |
+| Ба! | Daj mi ją. | |
+| Ба  | Ta księga należy do maga. Trzeba ją zwrócić do zamku. | |
+| Я;  | Do maga? Na statku był mag? | |
+| Ба  | Tak, na statku był mag. Skoro chcesz wiedzieć, tylko on przeżył katastrofę. | |
+| Ба  | To on wskazał nam miejsce, gdzie rozbił się statek. | |
 ## mage_alive
 
 | Кто | Реплика                                          | VO  |
 | --- | ------------------------------------------------ | --- |
-| Я   | Маг выжил?                                       | 3   |
-| Ба  | Маг выжил. Но его состояние тяжёлое.             | 4   |
-| Ба; | Думаешь, телепортация - это как щелчок пальцами? | 3   |
-| Ба  | Он полностью истощён.                            | 4   |
+| Я   | Mag przeżył? | |
+| Ба  | Przeżył, ale jest w ciężkim stanie. | |
+| Ба; | Myślisz, że do teleportacji wystarczy pstryknąć palcami? | |
+| Ба  | Jest zupełnie wyczerpany. | |
 ## magic_trap
 
 | Кто | Реплика                                                                     | VO  |
 | --- | --------------------------------------------------------------------------- | --- |
-| Я?  | Там, на корабле, магическая ловушка?                                        | 4   |
-| Ба! | Не пори чепухи.                                                             | 3   |
-| Я   | Ну, может, он наложил печать, чтобы груз не попал не в те руки.             | 3   |
-| Ба  | Ты не знаешь, о чём говоришь.                                               | 4   |
-| Ба  | Маг указал мне координаты. Если бы он наложил печать, то я бы знал об этом. | 5   |
+| Я?  | Czy na statku jest magiczna pułapka? | |
+| Ба! | Nie pleć bzdur. | |
+| Я   | Może nałożył pieczęć, żeby ładunek nie wpadł w niepowołane ręce. | |
+| Ба  | Nie wiesz, o czym mówisz. | |
+| Ба  | Mag podał mi współrzędne. Gdyby nałożył pieczęć, wiedziałbym o tym. | |
 ## magic_cargo
 
 | Кто | Реплика                                                 | VO  |
 | --- | ------------------------------------------------------- | --- |
-| Я?  | Мы ищем магический груз?                                | 3   |
-| Ба! | Мы ищем груз, который застрял на корабле.               | 5   |
-| Ба  | Большего я вам сказать не могу - это военная тайна.     | 5   |
-| Ба; | Магический он или нет - никак не влияет на нашу миссию. | 5   |
+| Я?  | Szukamy magicznego ładunku? | |
+| Ба! | Szukamy ładunku, który utknął na statku. | |
+| Ба  | Więcej nie mogę wam powiedzieć. To tajemnica wojskowa. | |
+| Ба; | Czy jest magiczny, czy nie, dla naszej misji to bez znaczenia. | |
 ## hermit_comment
 
 | Кто | Реплика                                              | VO  |
 | --- | ---------------------------------------------------- | --- |
-| Я?  | Можешь прочитать, что написано в этой книге?         | 3   |
-| Я   | Мы нашли её в месте крушения.                        | 3   |
-| От  | Книги, книги, книги.                                 | 3   |
-| От  | Много историй, да все вьются вокруг да около.        | 4   |
+| Я?  | Możesz przeczytać, co tu napisano? | |
+| Я   | Znaleźliśmy tę księgę na miejscu katastrofy. | |
+| От  | Księgi, księgi, księgi. | |
+| От  | Tyle opowieści, a wszystkie krążą wokół sedna. | |
 |     | *смотрит страницы книги*                             |     |
-| Я?  | Ну что там?                                          | 3   |
-| От  | Маги написали, маги.                                 | 5   |
-| От  | Тут из моря достать, там вернуть... В цепи заковать! | 4   |
-| От  | То ли правда, то ли одна лишь соль морская.          | 5   |
+| Я?  | No i co tam jest? | |
+| От  | Magowie to pisali, magowie. | |
+| От  | Tu wyłowić z morza, tam oddać... W łańcuchy zakuć! | |
+| От  | Może prawda, a może sama morska sól. | |
 
 
 ## chicken
 
 | Кто | Реплика                                  | VO  |
 | --- | ---------------------------------------- | --- |
-| Я   | Достать из моря?                         | 5   |
-| От! | Поднять! Спустить! Украсть!              | 4   |
-| От  | Не знаю. Непонятно. Они и сами не знали? | 4   |
-| От! | Будто курочка снесла. Ко-ко-ко.          | 4   |
+| Я   | Wyłowić z morza? | |
+| От! | Wyciągnąć! Opuścić! Ukraść! | |
+| От  | Nie wiem. Niejasne. Może sami nie wiedzieli? | |
+| От! | Jakby kurka zniosła. Ko, ko, ko. | |
 
 ## chains
 
 | Кто | Реплика                               | VO  |
 | --- | ------------------------------------- | --- |
-| Я   | В цепи заковать?                      | 3   |
-| От! | В цепи, в цепи! Как узника!           | 5   |
-| Я?  | В книге говорится про живое существо? | 5   |
-| От; | Живое, неживое - это как посмотреть.  | 3   |
-| От? | Снаружи ли, изнутри ли?               | khe |
+| Я   | Zakuć w łańcuchy? | |
+| От! | W łańcuchy, w łańcuchy! Jak więźnia! | |
+| Я?  | W księdze jest mowa o żywym stworzeniu? | |
+| От; | Żywe czy martwe, zależy, jak spojrzeć. | |
+| От? | Z zewnątrz czy od środka? | |
 
 ## absurd
 
 | Кто | Реплика                                              | VO  |
 | --- | ---------------------------------------------------- | --- |
-| Я   | Ясно, ничего вразумительного.                        | 4   |
-| От? | А кто кого вразумить пытается?                       | khe |
-| От! | Ты книгу принёс мне. И что она мне говорит?          | 3   |
-| От  | Чужие мысли, чужие попытки понять.                   | 3   |
-| От  | Причём тут я? Моё дело - быт вести.                  | 4   |
-| От  | Моё дело - наблюдать издалека. Устал я.              | 4   |
-| От  | Забирай книгу. Пусть она другим языком рассказывает. | 5   |
+| Я   | Jasne. Nic z tego nie da się zrozumieć. | |
+| От? | A kto tu komu próbuje coś wytłumaczyć? | |
+| От! | Przyniosłeś mi księgę. I co ona mi mówi? | |
+| От  | Cudze myśli, cudze próby zrozumienia. | |
+| От  | A co ja mam do tego? Mam swoje sprawy. | |
+| От  | Mogę sobie popatrzeć z daleka. Zmęczyłem się. | |
+| От  | Zabierz księgę. Niech przemówi innym językiem. | |
 
 ## mutter
 
@@ -300,70 +300,70 @@
 
 | Кто | Реплика                                                                                                                     | VO  |
 | --- | --------------------------------------------------------------------------------------------------------------------------- | --- |
-| Я   | Я спросил Барона о фолианте.                                                                                                | 3   |
-| Ка? | И что он сказал? Ничего?                                                                                                    | 4   |
-| Я   | Ну, он забрал его у меня. Говорит, это собственность мага.                                                                  | 5   |
-| Ка; | Почему-то я и не сомневался, что так будет. А что за маг?                                                                   | 4   |
-| Я   | Маг, который был на корабле и которому удалось спастись в последний момент.                                                 | 4   |
-| Я   | Барон говорит, маг ему и указал на место крушения.                                                                          | 4   |
-| Ка  | Может, оно и так. Иначе непонятно, откуда вообще Барон знал про крушение.                                                   | 5   |
-| Я   | По крайней мере, Барон успокоил меня насчёт магических капканов.                                                            | 3   |
-| Я   | Маг подчиняется ему. Он указал место крушения, и, очевидно, он бы предупредил о магических капканах, которые сам расставил. | 4   |
-| Ка? | Что же этот маг тогда сам не пошёл с нами сюда?                                                                             | 5   |
-| Я   | Он выжил, но он истощён. Телепортация дорого ему стоила.                                                                    | 5   |
-| Ка  | Ладно, если маг подчиняется Барону, то всё не так плохо.                                                                    | 5   |
-| Ка  | Это лучше, чем неизвестный маг в истории про странное кораблекрушение.                                                      | 4   |
+| Я   | Pytałem Barona o foliał. | |
+| Ка? | I co powiedział? Nic? | |
+| Я   | Zabrał mi go. Mówi, że należy do maga. | |
+| Ка; | Jakoś wcale mnie to nie dziwi. A co to za mag? | |
+| Я   | Był na statku i w ostatniej chwili zdołał się uratować. | |
+| Я   | Baron twierdzi, że to mag wskazał mu miejsce katastrofy. | |
+| Ка  | Może i tak. Inaczej skąd Baron w ogóle wiedziałby o katastrofie? | |
+| Я   | Przynajmniej Baron rozwiał moje obawy co do magicznych pułapek. | |
+| Я   | Mag mu podlega. Wskazał miejsce katastrofy, więc chyba ostrzegłby go przed pułapkami, które sam zastawił. | |
+| Ка? | To czemu ten mag nie przyszedł tu z nami? | |
+| Я   | Przeżył, ale jest wyczerpany. Teleportacja kosztowała go sporo sił. | |
+| Ка  | Dobra, skoro mag podlega Baronowi, to jeszcze pół biedy. | |
+| Ка  | Wolę to niż jakiegoś nieznanego maga w historii o dziwnej katastrofie morskiej. | |
 
 ## quote_hermit
 
 | Кто | Реплика                                                                   | VO  |
 | --- | ------------------------------------------------------------------------- | --- |
-| Я   | Я спросил отшельника о фолианте.                                          | 3   |
-| Я   | Он посмотрел, что там написано.                                           | 3   |
-| Ка? | И что он сказал?                                                          | 4   |
-| Я   | Честно говоря, его ответы сложно понять.                                  | 4   |
-| Я   | Он сказал, что там описано, как что-то достали из моря и заковали в цепи. | 3   |
-| Ка? | Достали из моря?                                                          | 5   |
-| Ка! | Слушай, я начинаю понимать!                                               | 4   |
+| Я   | Pytałem pustelnika o foliał. | |
+| Я   | Zajrzał do księgi. | |
+| Ка? | I co powiedział? | |
+| Я   | Szczerze mówiąc, trudno go zrozumieć. | |
+| Я   | Powiedział, że opisano tam, jak coś wyłowiono z morza i zakuto w łańcuchy. | |
+| Ка? | Wyłowili z morza? | |
+| Ка! | Słuchaj, chyba zaczynam rozumieć! | |
 
 ## interpret_treasure_chest
 Если алчность Каната перевешивает, то толкование слов Отшельника его не пугает а только усиливает жажду наживы.
 
 | Кто | Реплика                                                                                             | VO  |
 | --- | --------------------------------------------------------------------------------------------------- | --- |
-| Ка  | Тут ведь в этих водах много лет назад затонул торговый корабль.                                     | 4   |
-| Ка  | Тогда все говорили, что он был гружён сокровищами.                                                  | 3   |
-| Ка; | Помнишь, все ещё облизывались в кабаке? Думали, вот бы занырнуть к нему да вытащить всё это золото. | 2   |
-| Ка! | Ну да, только никто на такую глубину не занырнёт!                                                   | 5   |
-| Ка? | Может, они смогли достать эти сокровища с помощью магии?                                            | 4   |
+| Ка  | Wiesz, w tych wodach przed laty zatonął statek handlowy. | |
+| Ка  | Wszyscy wtedy gadali, że był pełen skarbów. | |
+| Ка; | Pamiętasz, jak się na to w karczmie ślinili? Każdy chciał zanurkować i wyciągnąć to całe złoto. | |
+| Ка! | Tyle że nikt tak głęboko nie zanurkuje! | |
+| Ка? | Może udało im się wydobyć skarby za pomocą magii? | |
 |     | ***Если Канат видел ожерелье***                                                                     |     |
-| Ка? | И вот например то ожерелье — лишь малая часть?                                                      | 5   |
+| Ка? | A ten naszyjnik to tylko drobna część? | |
 |     | ***Если Канат видел перстень***                                                                     |     |
-| Ка  | И вот например тот перстень — он же купеческий!                                                     | 4   |
-| Ка  | Наверняка купцы с магами сговорились да достали сундуки со дна!                                     | 4   |
+| Ка  | I ten sygnet. Przecież należał do kupca! | |
+| Ка  | Na pewno kupcy dogadali się z magami i razem wyciągnęli skrzynie z dna! | |
 |     | ***вывод***                                                                                         |     |
-| Ка  | Но вот неудача - разбились! Да только корабль теперь не на дне, а вполне досягаем!                  | 4   |
-| Ка! | Ты только представь, сколько там золота тогда!                                                      | 4   |
+| Ка  | Tylko mieli pecha i się rozbili! Ale teraz statek jest w zasięgu ręki! | |
+| Ка! | Pomyśl tylko, ile tam musi być złota! | |
 ## interpret_chained_beast
 Если страх Каната перевешивает, толкование слов Отшельника только усиливает страх. В частности, **если Канат видел [[Приказ о неразглашении]]**.
 
 | Кто | Реплика                                                                                                          | VO  |
 | --- | ---------------------------------------------------------------------------------------------------------------- | --- |
-| Ка  | Сам подумай - маги, цепи, крушение. Что-то недоброе.                                                             | 4   |
-| Ка? | Они что, пытались заковать в цепи морскую бестию?                                                                | 4   |
-| Ка; | Непонятно, правда, как они собирались утаить ТАКОЙ груз.                                                         | 4   |
-| Ка? | Разве что они поймали детёныша бестии.                                                                           | 4   |
-| Ка! | Тогда понятно, как корабль закинуло так высоко. Взрослая тварь и не на такое способна.                           | 4   |
-| Ка? | Интересно, на что надеется Барон? На то что детёныш так и остался на корабле? И что мы его сами дотащим в замок? | 4   |
-| Ка  | К чёрту, что толку гадать. Он ведь все равно ничего не скажет прямо.                                             | 4   |
-| Ка! | Всё у него тайна, тайна. Пока сами не залезем - не узнаем!                                                       | 4   |
+| Ка  | Pomyśl sam: magowie, łańcuchy, katastrofa. To źle pachnie. | |
+| Ка? | Próbowali zakuć w łańcuchy morską bestię? | |
+| Ка; | Tylko jak zamierzali ukryć TAKI ładunek? | |
+| Ка? | Chyba że złapali młode tej bestii. | |
+| Ка! | To by tłumaczyło, jak statek wylądował tak wysoko. Dorosła bestia jest zdolna do gorszych rzeczy. | |
+| Ка? | Ciekawe, na co liczy Baron. Że młode wciąż siedzi na statku? I że sami je zaciągniemy do zamku? | |
+| Ка  | Do diabła z tym zgadywaniem. I tak niczego nie powie wprost. | |
+| Ка! | U niego wszystko jest tajemnicą. Sami się nie wdrapiemy, to się nie dowiemy! | |
 
 # hermit_was_a_mage
 
 | Кто | Реплика                                                 | VO  |
 | --- | ------------------------------------------------------- | --- |
-| Я   | Оказывается, отшельник был магом.                       | 4   |
-| Ка? | Как это — "был"?                                        | 5   |
-| Я   | Раньше изучал магию, а потом решил уйти жить на отшибе. | 4   |
+| Я   | Pustelnik był kiedyś magiem. | |
+| Ка? | Jak to „był”? | |
+| Я   | Kiedyś zgłębiał magię, a potem zaszył się na odludziu. | |
 |     | ***Если Канат уже нашел [[Магический фолиант]]***       |     |
-| Ка? | Так может ОН объяснит, о чём эта чёртова книга?         | 3   |
+| Ка? | To może ON wyjaśni, o czym jest ta cholerna księga? | |

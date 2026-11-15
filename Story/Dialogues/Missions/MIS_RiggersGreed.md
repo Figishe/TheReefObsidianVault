@@ -2,35 +2,35 @@
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К. | Ты многое пропустил, пока был под стражей. | 4 |
-| К. | Я расскажу тебе, что было в порту на неделе. Корабль Барона куда-то снаряжали. | 5 |
-| К; | Матросы, которых на него взяли, как-то неохотно рассказывали о рейсе. Да что уж там! Как будто им языки повырывали всем. | 2 |
-| К; | А одного в кабаке напоили — так он сказал, что им за трёхдневный рейс заплатили как за две недели! | 5 |
-| Я? | Интересно. Что же они такое перевозили? | 5 |
-| К; | А знаешь, что ещё интересно? Три дня с отплытия уже прошло. Корабль не вернулся. И я вот думаю — а не тот ли мы корабль ищем? | 5 |
+| К. | Dużo cię ominęło, gdy siedziałeś pod strażą. | |
+| К. | Opowiem ci, co się w tym tygodniu działo w porcie. Szykowali statek Barona do jakiegoś rejsu. | |
+| К; | Marynarze, których wzięli na pokład, niechętnie o tym gadali. Co ja mówię! Jakby im wszystkim języki powyrywali. | |
+| К; | Jednego upili w karczmie. Wygadał się, że za trzy dni rejsu zapłacili im jak za dwa tygodnie! | |
+| Я? | Ciekawe. Co oni takiego wieźli? | |
+| К; | A wiesz, co jeszcze ciekawsze? Od wypłynięcia minęły już trzy dni. Statek nie wrócił. I tak sobie myślę: czy to przypadkiem nie jego szukamy? | |
 # rigger_no_concerns
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я? | Тебя не смущает, что Барон взял именно нас? | 4 |
-| К. | Ты о том, готов ли я был пойти на дело, несмотря на то, что он неохотно раскрывает детали? | 4 |
-| К. | Знаешь, я тебе так скажу. За деньги - да. | 3 |
+| Я? | Nie dziwi cię, że Baron wybrał akurat nas? | |
+| К. | Pytasz, czy byłem gotów się w to wpakować, choć nie kwapił się zdradzać szczegółów? | |
+| К. | Powiem ci tak. Za pieniądze? Owszem. | |
 # rigger_payment
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я? | Как ты ввязался в эту авантюру? | 4 |
-| К. | Всё просто. Барон обещал мне кучу золота. | 4 |
-| К. | А всего-то надо верёвки прокинуть да путь проложить. | 4 |
+| Я? | Jak się wpakowałeś w tę awanturę? | |
+| К. | Prosta sprawa. Baron obiecał mi kupę złota. | |
+| К. | A mam tylko rozciągnąć liny i wytyczyć drogę. | |
 # scared_of_baron
 
 
 | Кто | Реплика                                                                     | VO  |
 | --- | --------------------------------------------------------------------------- | --- |
-| Ка? | Знаешь, что меня беспокоит?                                                 | 4   |
-| Ка? | Если это такая важная миссия — почему мы? Почему Барон не взял своих людей? | 4   |
-| Ка? | Он не доверяет им?                                                          | 5   |
-| Ка  | Всё это не просто так.                                                      | 5   |
+| Ка? | Wiesz, co mnie niepokoi? | |
+| Ка? | Skoro to taka ważna misja, to czemu my? Czemu Baron nie wziął swoich ludzi? | |
+| Ка? | Nie ufa im? | |
+| Ка  | To wszystko nie jest przypadkiem. | |
 |     |                                                                             |     |
 #☑️ аналог fool baron agree развилки но на страхе
 agree
@@ -41,28 +41,28 @@ disagree
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| К. | Слушай, приятель, мне всё меньше нравится, как Барон ведёт это дело. | 4 |
-| К. | Он знает больше, чем говорит. А мы лезем первыми, пока он там сзади со своим арбалетом наготове. | 4 |
-| К. | Мы и вдвоём доберёмся до корабля и заберём всё! Зачем он нам? | 4 |
-| Я! | Если ты не понял, он обещал мне свободу. Я не хотел бы остаток жизни провести в шахте, если план сорвётся. | 4 |
-| К! | Свободу? Так ты уже не под стражей! Бери свою долю да и всё! | 4 |
-| К? | Зачем тебе пустые обещания? Думаешь, ему есть до тебя дело? Думаешь, тебя не отправят на рудники, когда ты перестанешь быть нужен? | 4 |
+| К. | Słuchaj, kumplu, coraz mniej mi się podoba, jak Baron prowadzi tę sprawę. | |
+| К. | Wie więcej, niż mówi. A my pchamy się pierwsi, kiedy on stoi z tyłu z kuszą w pogotowiu. | |
+| К. | We dwóch też dotrzemy na statek i zgarniemy wszystko! Po co nam on? | |
+| Я! | Jakbyś nie zauważył, obiecał mi wolność. Jeśli plan się sypnie, nie chcę spędzić reszty życia w kopalni. | |
+| К! | Wolność? Przecież już cię nie pilnują! Bierz swoją dolę i tyle! | |
+| К? | Po co ci puste obietnice? Myślisz, że go obchodzisz? Myślisz, że nie poślą cię do kopalni, jak przestaniesz być potrzebny? | |
 
 ## agree
 
 | Кто | Реплика | VO |
 | --- | --- | --- |
-| Я. | Пожалуй, ты прав. | 4 |
-| К. | Я рад, что мы понимаем друг друга. | 4 |
-| К. | Не будем делать резких движений. Кто знает? Может, никакого корабля и вовсе нет? | 4 |
+| Я. | Chyba masz rację. | |
+| К. | Cieszę się, że się rozumiemy. | |
+| К. | Nie róbmy nic pochopnie. Kto wie? Może w ogóle nie ma żadnego statku? | |
 
 ## decline
 
 | Кто | Реплика                                                          | VO  |
 | --- | ---------------------------------------------------------------- | --- |
-| Я.  | Я предпочту синицу в руках.                                      | 4   |
-| К.  | Ладно, я понял твою позицию. Но ты поразмысли над моими словами. | 4   |
-| К.  | Ведь твоя синица - это лишь слово барона.                        | 4   |
+| Я.  | Wolę wróbla w garści. | |
+| К.  | Dobra, rozumiem. Ale przemyśl to, co ci powiedziałem. | |
+| К.  | W końcu cały twój wróbel w garści to tylko słowo Barona. | |
 
 # greed
 
@@ -70,80 +70,80 @@ disagree
 
 | Кто | Реплика                              | VO  |
 | --- | ------------------------------------ | --- |
-| Я!  | Смотри, какой перстень нашёл!        | 3   |
-| Ка? | Дорогая штуковина. Это где?          | 3   |
-| Я   | Тут, недалеко, среди обломков.       | 3   |
-| Ка  | Повезло. А я тут с верёвками вожусь. | 4   |
+| Я!  | Patrz, jaki sygnet znalazłem! | |
+| Ка? | Droga rzecz. Gdzie go znalazłeś? | |
+| Я   | Tu niedaleko, wśród szczątków. | |
+| Ка  | Szczęściarz. A ja się tu szarpię z linami. | |
 ## ring_corpse
 
 | Кто | Реплика                                              | VO  |
 | --- | ---------------------------------------------------- | --- |
-| Я   | Снял с мертвеца.                                     | 4   |
-| Ка  | Фу.                                                  | 4   |
-| Я;  | А что, ему-то больше не носить.                      | 3   |
-| Ка; | Не хочу думать, что мы тут пир на костях устраиваем. | 4   |
+| Я   | Zdjąłem go z trupa. | |
+| Ка  | Fuj. | |
+| Я;  | No co? Jemu już się nie przyda. | |
+| Ка; | Nie chcę myśleć, że się tu bogacimy na trupach. | |
 |     |                                                      |     |
 
 ## ring_equipped
 
 | Кто | Реплика                                     | VO  |
 | --- | ------------------------------------------- | --- |
-| Ка; | Постой-ка! Где это ты такой перстень нашёл? | 4   |
+| Ка; | Zaraz! Skąd masz taki sygnet? | |
 ## necklace_found
 
 | Кто | Реплика                               | VO  |
 | --- | ------------------------------------- | --- |
-| Я!  | Смотри, какое ожерелье нашёл!         | 4   |
-| Ка  | Настоящий жемчуг. Такое дорого стоит. | 4   |
+| Я!  | Patrz, jaki naszyjnik znalazłem! | |
+| Ка  | Prawdziwe perły. To musi być sporo warte. | |
 ## necklace_equipped
 
 | Кто | Реплика                    | VO  |
 | --- | -------------------------- | --- |
-| Ка? | Где ты нашёл это ожерелье? | 4   |
-| Я   | Среди обломков грузов.     | 4   |
+| Ка? | Gdzie znalazłeś ten naszyjnik? | |
+| Я   | Wśród resztek ładunku. | |
 ## necklace_stolen
 
 | Кто | Реплика                                                | VO  |
 | --- | ------------------------------------------------------ | --- |
-| Ба? | Это ожерелье — ты нашёл его среди грузов?              | 3   |
-| Ба? | Смотрю, ты не стесняешься щеголять в награбленном?     | 4   |
-| Я   | Это лучше, чем просто оставить его валяться там.       | 5   |
-| Ба  | Дело тут не в ожерельи, а в отношении к произошедшему. | 4   |
-| Ба  | Мне не важно, прикарманишь ты его или нет.             | 4   |
-| Ба! | Но хотя бы не выставляй этот факт напоказ.             | 5   |
+| Ба? | Ten naszyjnik znalazłeś wśród ładunku? | |
+| Ба? | Widzę, że bez wstydu paradujesz w zrabowanych błyskotkach. | |
+| Я   | To chyba lepsze, niż gdyby miał tam dalej leżeć. | |
+| Ба  | Chodzi o to, jak się zachowujesz po tym, co się stało. | |
+| Ба  | Wszystko mi jedno, czy go sobie przywłaszczysz. | |
+| Ба! | Miej przynajmniej tyle przyzwoitości, żeby się z tym nie obnosić. | |
 ## necklace_return
 
 | Кто | Реплика                                                  | VO  |
 | --- | -------------------------------------------------------- | --- |
-| Я   | Я нашёл это ожерелье среди грузов.                       | 4   |
-| Ба? | И подумал, что именно его я ищу? Нет, не всё так просто. | 5   |
-| Ба; | Я бы не стал рисковать жизнью ради какой-то побрякушки.  | 4   |
-| Ба  | Можешь оставить его себе. Продать. Мне всё равно.        | 4   |
+| Я   | Znalazłem ten naszyjnik wśród ładunku. | |
+| Ба? | I pomyślałeś, że właśnie tego szukam? Sprawa jest bardziej złożona. | |
+| Ба; | Nie ryzykowałbym życia dla jakiejś błyskotki. | |
+| Ба  | Możesz go zatrzymać. Sprzedać. Wszystko mi jedno. | |
 
 ## ring_stolen
 
 | Кто | Реплика                                                | VO  |
 | --- | ------------------------------------------------------ | --- |
-| Ба? | Постой-ка, этот перстень. Ты нашёл его среди обломков? | 5   |
-| Я   | Да, он был там.                                        | 4   |
-| Ба? | Ты же понимаешь, что это перстень знатного купца?      | 4   |
+| Ба? | Chwileczkę, ten sygnet... Znalazłeś go wśród szczątków? | |
+| Я   | Tak, tam leżał. | |
+| Ба? | Zdajesz sobie sprawę, że to sygnet znamienitego kupca? | |
 
 
 ## ring_return
 
 | Кто | Реплика                                              | VO  |
 | --- | ---------------------------------------------------- | --- |
-| Я   | Я нашёл этот перстень среди обломков.                | 5   |
-| Ба  | Ну-ка, покажи.                                       | 4   |
-| Ба  | Знакомая печать. Это перстень одного знатного купца. | 4   |
+| Я   | Znalazłem ten sygnet wśród szczątków. | |
+| Ба  | Pokaż no. | |
+| Ба  | Znam tę pieczęć. To sygnet pewnego znamienitego kupca. | |
 
 ## ring_story
 
 | Кто | Реплика                                                                     | VO  |
 | --- | --------------------------------------------------------------------------- | --- |
-| Ба? | Я знал его. А теперь он мёртв — погиб в этом крушении. Хороший был человек. | 3   |
-| Ба  | Давай перстень сюда. Я передам его вдове.                                   | 5   |
-| Ба; | Это реликвия их фамилии, а не какая-то безделушка на продажу.               | 5   |
+| Ба? | Znałem go. Zginął w tej katastrofie. Dobry był z niego człowiek. | |
+| Ба  | Daj mi sygnet. Przekażę go wdowie. | |
+| Ба; | To pamiątka rodowa. Takich rzeczy się nie sprzedaje. | |
 
 
 ## ask_to_share
@@ -152,35 +152,35 @@ disagree
 
 | Кто | Реплика                                                                        | VO  |
 | --- | ------------------------------------------------------------------------------ | --- |
-| Ка  | Слушай, ты уже прибрал к карману одну вещичку.                                 | 4   |
-| Ка  | А у меня вот нет времени тоже поискать что-то ценное вокруг. Я занят подъёмом. | 3   |
-| Ка? | Может, поделим пополам?                                                        | 4   |
+| Ка  | Słuchaj, wpadł ci już do kieszeni jeden drobiazg. | |
+| Ка  | Ja nie mam kiedy rozejrzeć się za czymś cennym. Zajmuję się drogą na górę. | |
+| Ка? | Może podzielimy się po połowie? | |
 
 ## share_loot
 
 | Кто | Реплика                                                        | VO  |
 | --- | -------------------------------------------------------------- | --- |
-| Я   | Почему бы и нет? Держи.                                        | 3   |
-| Ка! | Спасибо, дружище!                                              | 3   |
-| Ка; | Знаешь, если бы не Барон за спиной - мы бы и не такого урвали! | 4   |
-| Ка  | Но ничего, и его бдительность не вечна.                        | 4   |
+| Я   | Czemu nie? Trzymaj. | |
+| Ка! | Dzięki, kumplu! | |
+| Ка; | Wiesz, gdyby Baron nie stał nam za plecami, zgarnęlibyśmy o wiele więcej! | |
+| Ка  | Ale spokojnie, nie będzie wiecznie tak czujny. | |
 
 ## share_loot_decline_signet
 
 | Кто | Реплика                                   | VO  |
 | --- | ----------------------------------------- | --- |
-| Ка; | Перстень с мертвеца ты лучше себе оставь. |     |
-| Ка? | Ожерельем поделишься?                     |     |
+| Ка; | Sygnet z trupa lepiej sobie zatrzymaj. |     |
+| Ка? | Podzielisz się naszyjnikiem? |     |
 
 	
 ## keep_loot
 
 | Кто | Реплика                                                       | VO  |
 | --- | ------------------------------------------------------------- | --- |
-| Я   | Кто нашёл - того и добыча.                                    | 5   |
-| Ка! | Да если бы на меня не смотрел Барон - я бы и не такого урвал! | 4   |
-| Ка  | Но пока что обстоятельства не в мою пользу.                   | 4   |
-| Ка; | Но ничего, я ещё получу свою долю!                            | 5   |
+| Я   | Kto znalazł, tego zdobycz. | |
+| Ка! | Gdyby Baron nie patrzył mi na ręce, zgarnąłbym o wiele więcej! | |
+| Ка  | Na razie okoliczności mi nie sprzyjają. | |
+| Ка; | Ale spokojnie, jeszcze dostanę swoją dolę! | |
 
 # assassination_proposal
 
@@ -190,9 +190,9 @@ disagree
 
 | Кто | Реплика                                                                                     | VO  |
 | --- | ------------------------------------------------------------------------------------------- | --- |
-| Ка  | Послушай, я серьёзно обеспокоен.                                                            | 4   |
-| Ка  | Чем больше думаю над всем этим - тем больше кажется, что Барон ведёт нас в ловушку.         | 5   |
-| Ка  | Я бы не хотел доходить до крайностей. Но, видимо, либо мы его остановим, либо все погибнем. | 5   |
+| Ка  | Słuchaj, poważnie się niepokoję. | |
+| Ка  | Im dłużej o tym myślę, tym bardziej mi się zdaje, że Baron prowadzi nas w pułapkę. | |
+| Ка  | Wolałbym nie posuwać się do ostateczności. Ale wygląda na to, że albo go powstrzymamy, albo wszyscy zginiemy. | |
 |     | *proposal_ask*                                                                              |     |
 
 
@@ -202,18 +202,18 @@ disagree
 
 | Кто | Реплика                                                                    | VO  |
 | --- | -------------------------------------------------------------------------- | --- |
-| Ка  | Послушай, я тут взвесил все "за" и "против".                               | 4   |
-| Ка! | Те гроши, что Барон мне обещал... Да что уж там!                           | 4   |
-| Ка  | То, что он обещал тебе свободу — это ничто по сравнению с настоящей ценой. | 5   |
-| Ка; | Я бы не хотел доходить до крайностей, но либо мы договоримся...            | 5   |
-| Ка! | Либо придётся взять своё силой.                                            | 5   |
+| Ка  | Słuchaj, rozważyłem wszystkie za i przeciw. | |
+| Ка! | Te marne grosze, które obiecał mi Baron... Daj spokój! | |
+| Ка  | Obiecał ci wolność, ale to nic przy tym, ile naprawdę jest do wzięcia. | |
+| Ка; | Wolałbym nie posuwać się do ostateczności, ale albo się dogadamy... | |
+| Ка! | Albo weźmiemy, co nasze, siłą. | |
 |     | *proposal_ask*                                                             |     |
 ## proposal_ask
 
 
 | Кто | Реплика                                                       | VO  |
 | --- | ------------------------------------------------------------- | --- |
-| Ка? | Поэтому я спрошу прямо. В решающий момент ты поддержишь меня? | 3   |
+| Ка? | Zapytam więc wprost. Poprzesz mnie w decydującej chwili? | |
 |     | *выборы: agree/decline*                                       |     |
 
 
@@ -221,12 +221,12 @@ disagree
 
 | Кто | Реплика                                                                       | VO  |
 | --- | ----------------------------------------------------------------------------- | --- |
-| Я   | Я поддержу тебя.                                                              | 5   |
-| Ка! | Другого я и не ожидал.                                                        | 5   |
-| Ка  | Давай так — нам нужен пароль. Фраза, после которой мы готовы схватить оружие. | 5   |
-| Ка! | Предлагаю такую: "Чайки орут!"                                                | 5   |
-| Ка; | Он не поймёт, а у нас будет преимущество.                                     | 4   |
-| Я   | Чайки орут. Я запомню.                                                        | 4   |
+| Я   | Poprę cię. | |
+| Ка! | Tego się po tobie spodziewałem. | |
+| Ка  | Zróbmy tak. Potrzebujemy hasła. Na jego dźwięk obaj chwytamy za broń. | |
+| Ка! | Proponuję: „Mewy wrzeszczą!” | |
+| Ка; | Nie zrozumie, o co chodzi, a my zyskamy przewagę. | |
+| Я   | Mewy wrzeszczą. Zapamiętam. | |
 |     | *сюжетный флаг: игрок знает пароль*                                           |     |
 
 ## decline
@@ -234,7 +234,7 @@ disagree
 
 | Кто | Реплика                                                      | VO  |
 | --- | ------------------------------------------------------------ | --- |
-| Я   | Ты перегибаешь палку.                                        | 4   |
+| Я   | Przesadzasz. | |
 |     | *если Канат боится — decline_fear*                           |     |
 |     | *если Канат жадный — decline_greed*                          |     |
 |     | *доминирующий стат морали Каната снижается (в сторону нуля)* |     |
@@ -243,29 +243,29 @@ disagree
 
 | Кто | Реплика                                                                   | VO  |
 | --- | ------------------------------------------------------------------------- | --- |
-| Я   | Нет никакой ловушки. Есть корабль, до которого он бы без нас не добрался. | 4   |
-| Я   | Мы ему нужны.                                                             | 4   |
-| Ка? | Да? А будем ли нужны после того, как доберёмся до груза?                  | 5   |
+| Я   | Nie ma żadnej pułapki. Jest statek, do którego bez nas by nie dotarł. | |
+| Я   | Jesteśmy mu potrzebni. | |
+| Ка? | Tak? A będziemy mu potrzebni, kiedy już dotrzemy do ładunku? | |
 ## decline_greed
 
 | Кто | Реплика                                                               | VO  |
 | --- | --------------------------------------------------------------------- | --- |
-| Я;  | Не думаю, что стоит идти в открытый конфликт ради наживы.             | 5   |
-| Я   | Мне обещана свобода. Лично меня это устраивает.                       | 4   |
-| Ка! | Все эти обещания держатся на честном слове Барона.                    | 4   |
-| Ка? | Думаешь, он самый благородный человек в округе?                       | 5   |
-| Ка! | Мы можем рассчитывать только на то, что возьмём сами. Здесь и сейчас. | 4   |
+| Я;  | Nie sądzę, żeby warto było otwarcie z nim zadzierać dla łupu. | |
+| Я   | Obiecano mi wolność. Mnie to wystarczy. | |
+| Ка! | Za tymi wszystkimi obietnicami stoi tylko słowo Barona. | |
+| Ка? | Myślisz, że to najszlachetniejszy człowiek w okolicy? | |
+| Ка! | Możemy liczyć tylko na to, co sami weźmiemy. Tu i teraz. | |
 ## decline_think
 Завершающая реплика при отказе героя. Потом он сможет вернуться к согласию через thought_about.
 
 | Кто | Реплика                                                                       | VO  |
 | --- | ----------------------------------------------------------------------------- | --- |
-| Ка  | Ты подумай. Только дай знать. Хочу понимать, что я могу рассчитывать на тебя. | 5   |
+| Ка  | Przemyśl to. Tylko daj znać. Chcę wiedzieć, czy mogę na ciebie liczyć. | |
 
 ## thought_about
 Вдали от Барона, после decline вариантов.
 
 | Кто | Реплика                         | VO  |
 | --- | ------------------------------- | --- |
-| Я   | Я подумал над твоими словами... | 5   |
+| Я   | Przemyślałem to, co mówiłeś... | |
 |     | *Опции: agree, назад*           |     |
