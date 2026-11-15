@@ -6,56 +6,56 @@
 
 | Кто | Реплика                                                                                 | VO  |
 | --- | --------------------------------------------------------------------------------------- | --- |
-| Ба! | Вот же твари!                                                                           | 5   |
-| Ба! | Мой арбалет! Я не успел среагировать, а эта паскуда схватила его и полетела!            | 3   |
-| Ка! | Я видел! Когда услышал шум, побежал сюда и видел, как гарпия унесла его куда-то наверх! | 5   |
-| Ба! | Сверху на скалах — развалины старого форта. Думаю, они гнездятся там.                   | 4   |
-| Ба! | Наверняка и утащили туда!                                                               | 4   |
+| Ба! | Co za bestie! |  |
+| Ба! | Moja kusza! Nim zdążyłem zareagować, ta paskuda ją porwała i odleciała! |  |
+| Ка! | Widziałem! Usłyszałem hałas, przybiegłem i zobaczyłem, jak harpia leci z nią gdzieś na górę! |  |
+| Ба! | Tam, na skałach, są ruiny starego fortu. Chyba się tam gnieżdżą. |  |
+| Ба! | Na pewno tam ją zaniosły! |  |
 ## status
 Идет как вставка к статусу про ascent
 
 | Кто | Реплика                                                    | VO  |
 | --- | ---------------------------------------------------------- | --- |
-| Ба! | А если тебе нечем заняться — попробуй вернуть мой арбалет. | 4   |
-| Ба  | Я сам пока не в состоянии. Хотя чувствую себя уже лучше.   | 3   |
+| Ба! | A jeśli nie masz nic do roboty, spróbuj odzyskać moją kuszę. |  |
+| Ба  | Sam jeszcze nie dam rady. Chociaż już mi lepiej. |  |
 ## lucky
 
 | Кто | Реплика                                                      | VO  |
 | --- | ------------------------------------------------------------ | --- |
-| Ба! | Вот же твари! Чуть не унесли мой арбалет!                    | 4   |
-| Ка  | Наверняка слетелись после крушения. Гарпии такое любят.      | 4   |
-| Ба! | Сохраняйте бдительность! Мы не знаем, сколько их ещё тут.    | 5   |
-| Я   | Я тоже уже видел нескольких. Удалось прикончить.             | 4   |
-| Ба? | Так вошёл во вкус на охоте?                                  | 4   |
-| Ка; | Вы охотьтесь на кого хотите, но гарпий я есть точно не буду! | 5   |
+| Ба! | Co za bestie! O mało nie porwały mojej kuszy! |  |
+| Ка  | Pewnie zleciały się po katastrofie. Harpie lubią takie rzeczy. |  |
+| Ба! | Miejcie się na baczności! Nie wiemy, ile ich tu jeszcze jest. |  |
+| Я   | Też już parę widziałem. Udało mi się je wykończyć. |  |
+| Ба? | Tak ci się spodobało polowanie? |  |
+| Ка; | Polujcie sobie, na co chcecie, ale ja harpii na pewno jeść nie będę! |  |
 ## headache
 
 | Кто | Реплика                                               | VO  |
 | --- | ----------------------------------------------------- | --- |
-| Ба! | И без того голова раскалывается, а тут ещё эти твари! | 4   |
-| Ба? | Ты нашёл мне что-нибудь от головы?                    | 4   |
+| Ба! | I tak mi głowa pęka, a tu jeszcze te paskudy! |  |
+| Ба? | Znalazłeś coś na ból głowy? |  |
 ## return
 
 | Кто | Реплика                                                      | VO  |
 | --- | ------------------------------------------------------------ | --- |
-| Ба! | Мой арбалет! Ты нашел его!                                   | 5   |
-| Я   | Да, гарпии унесли его в старый форт. У них там гнездо.       | 4   |
-| Ба  | А ты смелый парень. Гарпии - серьёзные противники.           | 4   |
-| Я;  | Ну, я всякое в жизни повидал. Есть вещи и пострашнее гарпий. | 2   |
-| Ба  | Спасибо тебе. Без арбалета в таких местах опасно.            | 4   |
+| Ба! | Moja kusza! Znalazłeś ją! |  |
+| Я   | Tak, harpie zaniosły ją do starego fortu. Mają tam gniazdo. |  |
+| Ба  | Odważny z ciebie chłopak. Harpie to poważni przeciwnicy. |  |
+| Я;  | Trochę już w życiu widziałem. Są gorsze rzeczy niż harpie. |  |
+| Ба  | Dziękuję. Bez kuszy w takich miejscach łatwo o kłopoty. |  |
 
 # duty_proposal
 
 | Кто | Реплика                                                                                                 | VO  |
 | --- | ------------------------------------------------------------------------------------------------------- | --- |
-| Ба? | Слушай, а ты не хочешь пойти на службу в мой замок?                                                     | 5   |
-| Ба! | Я бы помог тебе устроиться. И жалованьем бы не обделил.                                                 | 4   |
-| Я;  | Я подумаю над этим предложением.                                                                        | 5   |
-| Ба  | Подумай, у тебя есть время.                                                                             | 4   |
-| Ба! | Но я тебе так скажу - заканчивай промышлять в порту непонятно чем.                                      | 3   |
-| Ба; | Ты толковый парень, а губишь свою жизнь. Ты же понимаешь, что тебя могли отправить в рудниковую долину? | 4   |
-| Я   | Я всё понимаю.                                                                                          | 5   |
-| Ба  | Хорошо, иди. Узнай, как там прогресс у Каната.                                                          | 3   |
+| Ба? | Słuchaj, może chciałbyś zaciągnąć się na służbę w moim zamku? |  |
+| Ба! | Znalazłbym ci zajęcie. I żołdu bym ci nie poskąpił. |  |
+| Я;  | Zastanowię się nad tą propozycją. |  |
+| Ба  | Zastanów się, masz czas. |  |
+| Ба! | Ale powiem ci jedno: skończ z tymi podejrzanymi interesami w porcie. |  |
+| Ба; | Rozgarnięty z ciebie chłopak, a marnujesz sobie życie. Wiesz, że mogli cię posłać do Górniczej Doliny? |  |
+| Я   | Wiem. |  |
+| Ба  | Dobrze, idź. Sprawdź, jak idzie Węzłowi. |  |
 
 
 # baron_unarmed
@@ -66,42 +66,42 @@
 
 | Кто | Реплика                                   | VO  |
 | --- | ----------------------------------------- | --- |
-| Я;  | Барон остался без своего арбалета.        | 5   |
-| Ка? | Я заметил. И что ты думаешь на этот счёт? | 5   |
+| Я;  | Baron został bez kuszy. |  |
+| Ка? | Zauważyłem. I co o tym myślisz? |  |
 
 ## fool
 Условие: герой подтверждал в [[_fit/Story/Dialogues/Missions/MIS_RiggersGreed|MIS_RiggersGreed]] правоту Каната насчёт того, что обдурить Барона мб неплохая мысль.
 
 | Кто | Реплика                                                 | VO  |
 | --- | ------------------------------------------------------- | --- |
-| Я;  | Теперь, когда он ослаб, мы можем навязать свои правила! | 5   |
-| Ка  | Верно. Но я бы повременил с этим.                       | 5   |
-| Ка  | Понимаешь, эта книга очень меня беспокоит...            | 4   |
+| Я;  | Teraz, kiedy osłabł, możemy narzucić mu swoje warunki! |  |
+| Ка  | Racja. Ale ja bym z tym zaczekał. |  |
+| Ка  | Wiesz, ten tom bardzo mnie niepokoi... |  |
 
 ## dangerous
 
 | Кто | Реплика                                                                      | VO  |
 | --- | ---------------------------------------------------------------------------- | --- |
-| Я   | Теперь, если гарпии нападут снова - нам всем придётся тяжело.                | 5   |
-| Ка  | Верно. Чёрт его знает, что там на корабле.                                   | 4   |
-| Ка  | Я уверен, что гарпии уже облюбовали его. И разорвут любого, кто приблизится. | 4   |
-| Ка  | В ближний бой ох как не хочется лезть!                                       | 4   |
+| Я   | Jeśli harpie znowu zaatakują, wszystkim nam będzie ciężko. |  |
+| Ка  | Racja. Cholera wie, co jest na statku. |  |
+| Ка  | Harpie na pewno się już tam zadomowiły. Rozszarpią każdego, kto się zbliży. |  |
+| Ка  | Jak pomyślę, że miałbym się z nimi bić wręcz... |  |
 
 ## search_crossbow
 | Кто | Реплика                              | VO  |
 | --- | ------------------------------------ | --- |
-| Я   | Думаешь, стоит поискать его арбалет? | 3   |
+| Я   | Myślisz, że warto poszukać jego kuszy? |  |
 
 ## opinion_neutral
 | Кто | Реплика                                                                                    | VO  |
 | --- | ------------------------------------------------------------------------------------------ | --- |
-| Ка  | Не знаю, сложно сказать, что хуже - опасные гарпии или Барон с арбалетом у тебя за спиной. | 4   |
-| Ка  | Ещё этот чёртов фолиант...                                                                 | 4   |
+| Ка  | Nie wiem. Trudno powiedzieć, co gorsze: groźne harpie czy Baron z kuszą za plecami. |  |
+| Ка  | I jeszcze ten cholerny foliał... |  |
 ## opinion_fear
 | Кто | Реплика                                                                          | VO  |
 | --- | -------------------------------------------------------------------------------- | --- |
-| Ка  | Барон с арбалетом за спиной мне не нравится. Но стая гарпий нравится ещё меньше. | 5   |
-| Ка  | На корабле чёрт его знает, что нас ждёт. Лучше туда лезть вооружёнными.          | 4   |
+| Ка  | Nie podoba mi się Baron z kuszą za plecami. Ale stado harpii podoba mi się jeszcze mniej. |  |
+| Ка  | Cholera wie, co nas czeka na statku. Lepiej wejść tam z bronią w ręku. |  |
 
 ## opinion_greed
 
@@ -109,5 +109,5 @@
 
 | Кто | Реплика                                                                                         | VO  |
 | --- | ----------------------------------------------------------------------------------------------- | --- |
-| Ка; | Барон с арбалетом за спиной мне не нравится. Барон без арбалета - не нравится чуть меньше.      | 5   |
-| Ка  | С гарпиями как-нибудь справимся. А дальше - сам подумай - слабость Барона только нам на пользу! | 4   |
+| Ка; | Nie podoba mi się Baron z kuszą za plecami. Bez kuszy trochę mniej mi przeszkadza. |  |
+| Ка  | Z harpiami jakoś sobie poradzimy. A potem sam pomyśl, słabość Barona może nam tylko wyjść na dobre! |  |
