@@ -114,7 +114,7 @@
 | Кто | Реплика                                                        | VO  |
 | --- | -------------------------------------------------------------- | --- |
 | Ка? | No więc co jest na tym łańcuchu? | |
-| Ба! | Ładunek, po który tu przyszliśmy. | |
+| Ба! | Tam jest ładunek, po który tu przyszliśmy. | |
 |     | *продолжение либо what_is_cargo_greed либо what_is_cargo_fear* |     |
 |     | *и в конце - need_descent секция*                              |     |
 

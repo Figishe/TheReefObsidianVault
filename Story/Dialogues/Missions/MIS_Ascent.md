@@ -48,7 +48,7 @@
 
 | Кто | Реплика                                                   | VO  |
 | --- | --------------------------------------------------------- | --- |
-| Ба; | Spytaj swojego kompana. To on się tam uwija z linami. | |
+| Ба; | Idź, pospiesz swojego kompana. To on się tam uwija z linami. | |
 | Ба  | I dzięki za zioła. | |
 
 ## foliant_found

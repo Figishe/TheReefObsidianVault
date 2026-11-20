@@ -112,12 +112,12 @@
 --- 
 ## question_transport
 
-> **Критерии:** опциональный вопрос
+> **Критерии:** опциональный вопрос + Read_CaptainChainLog
 
 | Кто | Реплика                                        | VO  |
 | --- | ---------------------------------------------- | --- |
-| Я?  | Dlaczego przewożono go pod wodą? | |
-| Ба  | Artefakt zachowuje się stabilnie tylko pod wodą. | |
+| Я?  | Dlaczego przewożono go za burtą? | |
+| Ба  | Żeby trzymać go pod wodą. Tylko tam artefakt zachowuje się stabilnie. | |
 | Ка; | Świetnie. A my stoimy tu i gadamy, kiedy wisi nad wodą! | |
 | Ба  | Dlatego musimy działać szybko. | |
 

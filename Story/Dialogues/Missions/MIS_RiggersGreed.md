@@ -32,9 +32,8 @@
 | Ка? | Nie ufa im? | |
 | Ка  | To wszystko nie jest przypadkiem. | |
 |     |                                                                             |     |
-#☑️ аналог fool baron agree развилки но на страхе
-agree
-disagree
+#❌ аналог fool baron agree развилки но на страхе
+- в конце первой главы еще нет такого страха
 
 
 # fool_baron
