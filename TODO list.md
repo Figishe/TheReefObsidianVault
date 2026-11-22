@@ -50,11 +50,13 @@
 #✅  подготовить QR на github pages landing https://figishe.github.io/Gothic1-Mod-TheReef/
 #☑️ инфографика с доступными языками и временем прохождения
 #☑️ сплеш заставка с тандыром внутри мода
-- https://stableaudio.com/workspace-next/apps/generate?project=drafts
 #☑️ выложить трейлер на youtube
 #☑️ добавить польские сабы к трейлеру
 #☑️ создать тему на worldofgothic
 #☑️ создать пост в g1 steam workshop
+
+
+# Open Source
+
 #☑️ выложить исходники 1.0 версии в открытый репо
 #☑️ добавить исходники диалогов в открытый репо (только часть obsidian submodule!)
-#☑️ перенести SFX wav в git
