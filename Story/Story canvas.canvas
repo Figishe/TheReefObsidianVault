@@ -44,7 +44,7 @@
 		{"id":"e3120cc22162dfd5","type":"file","file":"Story/Quests/Забрать и поделить.md","x":-3590,"y":1940,"width":460,"height":603,"color":"2"},
 		{"id":"5f3990bd89a878db","type":"file","file":"Story/Prologue/Подбор команды (Канат).md","x":245,"y":-3612,"width":561,"height":451},
 		{"id":"5df76e3131c63327","type":"file","file":"Story/Prologue/Второй шанс Барона.md","x":265,"y":-4314,"width":539,"height":601},
-		{"id":"37d07cfb389382a3","type":"file","file":"Подбор команды (Боцман).md","x":296,"y":-3111,"width":459,"height":501},
+		{"id":"37d07cfb389382a3","type":"file","file":"Story/Prologue/Подбор команды (Боцман).md","x":296,"y":-3111,"width":459,"height":501},
 		{"id":"1bb2e5f6af9ec7de","type":"text","text":"# ❓❓❓","x":610,"y":11819,"width":250,"height":60},
 		{"id":"47fd37a8fd8d22a8","type":"text","text":"### Цепь опущена","x":2264,"y":12314,"width":250,"height":60,"color":"4"},
 		{"id":"110568c8fc06e32a","type":"text","text":"### [[Барон]] сталкивает [[Канат|Каната]] со скалы","x":1830,"y":12075,"width":423,"height":53,"color":"3"},
